@@ -71,26 +71,6 @@ body {
 }
 .site-title a { color: inherit; text-decoration: none; }
 .site-title em { color: var(--accent); font-style: normal; font-weight: 500; }
-/* Beta badge. Temporary: remove this rule, the .beta-tag link in
-   SiteHeader.astro, and the #beta section in pages/about.astro together
-   when the collection stops being described as beta. */
-.site-title .beta-tag {
-  margin-left: 0.45rem;
-  padding: 0.15em 0.45em;
-  border: 1px solid var(--accent);
-  border-radius: 3px;
-  color: var(--accent);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  text-decoration: none;
-}
-.site-title .beta-tag:hover,
-.site-title .beta-tag:focus-visible {
-  background: var(--accent);
-  color: var(--bg);
-}
 .site-nav {
   display: flex;
   gap: 1.4rem;
@@ -125,6 +105,10 @@ body {
 }
 .site-footer a { color: var(--ink-soft); border-bottom: 1px solid var(--rule); text-decoration: none; }
 .site-footer a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.site-footer .family { flex-basis: 100%; color: var(--ink-soft); }
+.site-footer .family a { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 600; }
+.site-footer .family svg { flex: none; }
+.site-footer .family span { display: block; margin-top: 0.25rem; }
 
 /* PAGE CONTAINER (default narrow column) */
 main {
