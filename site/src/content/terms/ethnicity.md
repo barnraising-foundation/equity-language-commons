@@ -48,7 +48,9 @@ guidance:
     quote: "Include references to an individual's race or ethnicity only when it's relevant to the story. … When someone's race or ethnicity is relevant, avoid broad terms such as \"minority\". Instead, ask your source how they would prefer to be identified…"
     quote_loc: "Race and Ethnicity section"
     paraphrase: "The Global Center for Journalism & Trauma pairs the relevance test with self-identification: invoke ethnicity only when it matters, then drop catch-all terms like \"minority\" and ask the source how they prefer to be described, being as specific as possible."
-    confidence: "VERIFIED-ARCHIVED"  - org: "Sierra Club"
+    confidence: "VERIFIED-ARCHIVED"
+
+  - org: "Sierra Club"
     org_slug: "sierra-club"
     year: 2021
     entry_updated: null
