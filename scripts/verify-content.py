@@ -6,7 +6,10 @@ Per guidance entry on every term page:
       normalized text of the entry's local archive
   V2  confidence audit: VERIFIED-ARCHIVED + failed V1 = FAIL (label is a lie);
       PARTIAL + passed V1 = upgrade suggestion
-  V3  url liveness: HEAD→GET fallback on source_url (skip with --no-net)
+  V3  url liveness: HEAD→GET fallback on source_url (skip with --no-net).
+      OK / MOVED (answers from a different address; listed separately so a
+      redirect isn't mistaken for a dead link) / BOT-PROTECTED (host blocks
+      scripts, see BOT_PROTECTED; not fetched) / DEAD
   V4  cross-reference: org_slug must match a source page; year must match the
       source page year or a version_history year
 
@@ -23,6 +26,7 @@ import os
 import re
 import sys
 import unicodedata
+import urllib.parse
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -168,21 +172,37 @@ for f in glob.glob(f"{SOURCES}/*.md"):
 
 # ---------- url check ----------
 
+# Hosts that block scripted requests, so a script can't tell a working link
+# from a dead one. Their links are reported as BOT-PROTECTED, not DEAD.
+BOT_PROTECTED = {
+    # Imperva bot wall: a script gets a 302 back to the same URL plus a
+    # cookie, then a 403 challenge page. The Sierra Club PDF loads normally
+    # in a browser (checked by hand 2026-11-22); quotes are verified against
+    # the local archive copy instead.
+    "www.sierraclub.org",
+}
+
+
 def url_alive(url):
+    """Returns (verdict, detail): OK, MOVED, BOT-PROTECTED or DEAD."""
+    if urllib.parse.urlsplit(url).hostname in BOT_PROTECTED:
+        return "BOT-PROTECTED", "host blocks scripts; check by hand"
     for method in ("HEAD", "GET"):
         try:
             req = urllib.request.Request(url, method=method, headers={
                 "User-Agent": "Mozilla/5.0 (ELC verify-content)"})
             with urllib.request.urlopen(req, timeout=15) as r:
                 if r.status < 400:
-                    return True, r.status
+                    if r.geturl() != url:
+                        return "MOVED", f"{r.status} now at {r.geturl()}"
+                    return "OK", r.status
         except urllib.error.HTTPError as e:
             if method == "GET":
-                return False, e.code
+                return "DEAD", e.code
         except Exception as e:
             if method == "GET":
-                return False, str(e)[:60]
-    return False, "unreachable"
+                return "DEAD", str(e)[:60]
+    return "DEAD", "unreachable"
 
 
 # ---------- main loop ----------
@@ -315,14 +335,13 @@ for path in term_files:
         if url and not NO_NET:
             if url not in checked_urls:
                 checked_urls[url] = url_alive(url)
-            ok, code = checked_urls[url]
+            verdict, code = checked_urls[url]
             # 401/403 on a login-gated/paywalled source is expected
-            if not ok and str(code) in ("401", "403") and any(
+            if verdict == "DEAD" and str(code) in ("401", "403") and any(
                     p.get("gated") for p in source_pages.get(org_slug, [])):
-                ok = True
+                verdict = "OK"
                 code = f"{code} (gated — expected)"
-            results.append({**rec, "check": "V3",
-                            "verdict": "OK" if ok else "DEAD",
+            results.append({**rec, "check": "V3", "verdict": verdict,
                             "detail": f"{code} {url}"})
 
         # V4 cross-reference
@@ -350,6 +369,7 @@ def count(check, verdict):
 bad = [r for r in results if r["verdict"] in
        ("MISS", "FAIL", "DEAD", "NO-ARCHIVE", "YEAR-MISMATCH", "TRUNCATED")]
 upgrades = [r for r in results if r["verdict"] == "UPGRADE"]
+moved = [r for r in results if r["check"] == "V3" and r["verdict"] == "MOVED"]
 
 with open(f"{OUTDIR}/layer1-report.md", "w") as f:
     f.write("# Layer 1 verification report\n\n")
@@ -361,7 +381,9 @@ with open(f"{OUTDIR}/layer1-report.md", "w") as f:
             f"{count('V1','NO-ARCHIVE')} no-archive\n")
     f.write(f"- V2 confidence: {count('V2','FAIL')} FAIL, "
             f"{len(upgrades)} upgrade suggestions\n")
-    f.write(f"- V3 urls: {count('V3','OK')} OK, {count('V3','DEAD')} dead\n")
+    f.write(f"- V3 urls: {count('V3','OK')} OK, {count('V3','DEAD')} dead, "
+            f"{len(moved)} moved, {count('V3','BOT-PROTECTED')} "
+            "bot-protected (not checkable by script)\n")
     f.write(f"- V4 cross-ref: {count('V4','FAIL')} FAIL, "
             f"{count('V4','YEAR-MISMATCH')} year mismatches\n\n")
     if bad:
@@ -369,6 +391,10 @@ with open(f"{OUTDIR}/layer1-report.md", "w") as f:
         for r in bad:
             f.write(f"- **{r['check']} {r['verdict']}** `{r['page']}` "
                     f"({r['org_slug']}): {r['detail']}\n")
+    if moved:
+        f.write("\n## Moved links (update the address)\n\n")
+        for r in moved:
+            f.write(f"- `{r['page']}` ({r['org_slug']}): {r['detail']}\n")
     if upgrades:
         f.write("\n## Upgrade suggestions (PARTIAL → VERIFIED-ARCHIVED)\n\n")
         for r in upgrades:

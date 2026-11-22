@@ -1,81 +1,147 @@
 # Layer 1 verification report
 
-- V1 quote-in-archive: 461 OK, 0 MISS, 0 truncated, 38 loose-match, 21 gapped(extraction noise), 100 human-verified, 0 no-archive
+- V1 quote-in-archive: 455 OK, 0 MISS, 0 truncated, 37 loose-match, 21 gapped(extraction noise), 97 human-verified, 0 no-archive
 - V2 confidence: 0 FAIL, 0 upgrade suggestions
-- V3 urls: 462 OK, 72 dead
+- V3 urls: 325 OK, 0 dead, 137 moved, 68 bot-protected (not checkable by script)
 - V4 cross-ref: 0 FAIL, 0 year mismatches
 
-## Findings
 
-- **V3 DEAD** `ableism` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `accessible` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `african-american` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `ageism` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `aging` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `alien` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `american-indian` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `arab` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `asexual` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `asian-american` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `autism` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `bipoc` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `bisexual` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `black` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `cisgender` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `classism` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `crazy` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `cripple` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `depression` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `disability` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `ethnicity` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `felon` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `gay` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `handicapped` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `hispanic` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `homophobia` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `illegal-alien` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `illegal-immigrant` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `immigrant` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `indian-country` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `indian` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `indigenous` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `indigenous` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `indigenous` (un-cobo-1972): 404 https://daccess-ods.un.org/access.nsf/get?open&DS=E/CN.4/SUB.2/L.566&Lang=E
-- **V3 DEAD** `inmate` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `insane` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `intersex` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `lame` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `latino` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `latinx` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `latinx` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `lesbian` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `little-person` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `mental-health` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `minority` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `muslim` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `native-american` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `offender` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `people-of-color` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `people-with-disabilities` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `poor` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `pronouns` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `queer` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `racism` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `refugees` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `reservation` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `reservation` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `reverse-racism` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `slavery` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `special-needs` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `stereotypes` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `systemic-racism` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `transgender` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `transgendered` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `transsexual` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `tribe` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `tribe` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `undocumented-immigrant` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `urban` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `wheelchair` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `white-supremacy` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
-- **V3 DEAD** `white` (sierra-club): 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf
+## Moved links (update the address)
+
+- `ableism` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `abnormal` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `accessible` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `addict` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `addict` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `addiction` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `addiction` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `ageism` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `agender` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `agender` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `aging` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `alcoholic` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `ally` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `american-indian` (ngc): 200 now at https://nativegov.org/resources/terminology-style-guide/ https://nativegov.org/resources/style-guide/
+- `asexual` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `asian` (ngc): 200 now at https://nativegov.org/resources/terminology-style-guide/ https://nativegov.org/resources/style-guide/
+- `autism` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `autism` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `bathroom-bill` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `biological-sex` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `biological-sex` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `bipoc` (ngc): 200 now at https://nativegov.org/resources/terminology-style-guide/ https://nativegov.org/resources/style-guide/
+- `bisexual` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `black` (ngc): 200 now at https://nativegov.org/resources/terminology-style-guide/ https://nativegov.org/resources/style-guide/
+- `blind` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `cisgender` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `cisgender` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `convict` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `crazy` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `cripple` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `deadname` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `deadname` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `deaf` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `deaf` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `depression` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `depression` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `differently-abled` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `disability` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `disabled` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `disabled` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `discrimination` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `elderly` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `ethnicity` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `female-to-male` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `female-to-male` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `first-nations` (ngc): 200 now at https://nativegov.org/resources/terminology-style-guide/ https://nativegov.org/resources/style-guide/
+- `gay` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `gender-affirming-care` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `gender-affirming-care` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `gender-binary` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `gender-identity-disorder` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `gender-identity` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `gender-identity` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `gender-nonconforming` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `gender` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `gender` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `genderqueer` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `ghetto` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `grooming` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `grooming` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `handicapped` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `handicapped` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `hermaphrodite` (diversity-style-guide): 200 now at https://www.diversitystyleguide.com/glossary/intersex-adj/ https://www.diversitystyleguide.com/glossary/intersex/
+- `hermaphrodite` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `homophobia` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `homosexual` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `indian-country` (ngc): 200 now at https://nativegov.org/resources/terminology-style-guide/ https://nativegov.org/resources/style-guide/
+- `indian` (ngc): 200 now at https://nativegov.org/resources/terminology-style-guide/ https://nativegov.org/resources/style-guide/
+- `indigenous` (ngc): 200 now at https://nativegov.org/resources/terminology-style-guide/ https://nativegov.org/resources/style-guide/
+- `indigenous` (ngc): 200 now at https://nativegov.org/resources/terminology-style-guide/ https://nativegov.org/resources/style-guide/
+- `indigenous` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `indigenous` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `indigenous` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `injury` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `injury` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `injury` (wordsaboutwar): 200 now at https://www.wordsaboutwar.org/ https://wordsaboutwar.org/
+- `inmate` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `insane` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `intersex` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `lame` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `latine` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `latinx` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `latinx` (ngc): 200 now at https://nativegov.org/resources/terminology-style-guide/ https://nativegov.org/resources/style-guide/
+- `little-person` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `mental-health` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `mental-illness` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `mental-illness` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `native-american` (ngc): 200 now at https://nativegov.org/resources/terminology-style-guide/ https://nativegov.org/resources/style-guide/
+- `native-american` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `nonbinary` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `nonbinary` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `people-of-color` (ngc): 200 now at https://nativegov.org/resources/terminology-style-guide/ https://nativegov.org/resources/style-guide/
+- `people-with-disabilities` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `pronouns` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `pronouns` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `prostitute` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `psychiatric-hospital` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `queer` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `refugees` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `refugees` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `reservation` (ngc): 200 now at https://nativegov.org/resources/terminology-style-guide/ https://nativegov.org/resources/style-guide/
+- `retarded` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `schizophrenic` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `schizophrenic` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `sex-change` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `sex-change` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `sexual-orientation` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `sexual-preference` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `special-needs` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `stereotypes` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `suicide` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `suicide` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `suicide` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `survivor` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `survivor` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `tranny` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `trans-woman` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `trans-woman` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `transgender` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `transgender` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `transgender` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `transgendered` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `transgendered` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `transition` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `transition` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `transsexual` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `transsexual` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `transvestite` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `tribe` (ngc): 200 now at https://nativegov.org/resources/terminology-style-guide/ https://nativegov.org/resources/style-guide/
+- `tribe` (gcjt): 200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism
+- `two-spirit` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `two-spirit` (nlgja): 200 now at https://www.nlgja.org/stylebook-on-lgbtq-terminology/ https://www.nlgja.org/stylebook/
+- `unhoused-homeless` (tja): 200 now at https://styleguide.transjournalists.org/ https://transjournalists.org/style-guide/
+- `unhoused-homeless` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `victim` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
+- `victim` (wfpusa): 200 now at https://wfpusa.org/ https://www.wfpusa.org/
+- `white` (ngc): 200 now at https://nativegov.org/resources/terminology-style-guide/ https://nativegov.org/resources/style-guide/

@@ -189,7 +189,7 @@ methodological_context:
   - org: "UN Permanent Forum on Indigenous Issues / José Martínez Cobo"
     org_slug: "un-cobo-1972"
     year: 1972
-    source_url: "https://daccess-ods.un.org/access.nsf/get?open&DS=E/CN.4/SUB.2/L.566&Lang=E"
+    source_url: "https://docs.un.org/en/E/CN.4/Sub.2/L.566"
     local_archive: null
     framework: "UN working definition of Indigenous populations"
     note: "The 1972 Martínez Cobo report is the canonical UN working definition cited by both NAJA and RET. Self-identification; historical continuity to pre-colonial societies; links to territories and resources; distinct social/economic/political/cultural systems. Used as definitional substrate across the corpus."
