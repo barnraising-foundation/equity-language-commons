@@ -6,7 +6,7 @@ export async function GET({ site }: { site: URL }) {
     getCollection("chapters"),
     getCollection("sources"),
   ]);
-  const paths = ["/", "/about/", "/chapters/", "/contribute/", "/glossary/", "/methodology/", "/sources/"];
+  const paths = ["/", "/about/", "/accessibility/", "/chapters/", "/contribute/", "/glossary/", "/methodology/", "/privacy/", "/sources/", "/terms-of-use/"];
   paths.push(...terms.filter((item) => !item.data.stub).map((item) => `/terms/${item.data.slug}/`));
   paths.push(...chapters.filter((item) => !item.data.stub).map((item) => `/chapters/${item.data.slug}/`));
   paths.push(...new Set(sources.map((item) => `/sources/${item.data.org_slug}/`)));
