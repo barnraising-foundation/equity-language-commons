@@ -244,10 +244,8 @@ main :is(p:not(.breadcrumb), .source-foot, .sources-list) a[href]:not(.btn, [rol
   max-width: 1080px;
   margin: 0 auto;
   padding: 0 1.5rem;
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.75rem 2rem;
+  display: grid;
+  gap: 0.45rem;
 }
 .site-footer a {
   color: var(--ink-soft);
@@ -262,6 +260,7 @@ main :is(p:not(.breadcrumb), .source-foot, .sources-list) a[href]:not(.btn, [rol
 .site-footer .family {
   flex-basis: 100%;
   color: var(--ink-soft);
+  margin-top: 0.8rem;
   padding-top: 1rem;
   border-top: 1px solid var(--rule);
 }
