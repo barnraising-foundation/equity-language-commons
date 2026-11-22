@@ -258,6 +258,14 @@ to frame issues*. Not brand identity (logos/fonts) or general editorial
 - `--ink-muted` (#706b62) is the shared muted text color and `--accent-soft` (#b2573a) the soft accent; keep both at 4.5:1 or better on every background they sit on. Links inside body prose are underlined (breadcrumbs are not). Full-site axe: 0 contrast failures, 0 link-in-text-block. Audit: `personal/accessibility-audit/2026-11-20-personal-sites.html`.
 - GitHub reports 29 dependabot vulnerabilities (12 high) on this repo as of 2026-11-20; not yet triaged (roadmap item, not a task).
 
+## Barnraising reskin (branch `elc-reskin`, 2026-11-22)
+
+- Concept A of three, picked by Jordan: Edward H. Potthast's *In the Surf* (Cleveland Museum of Art 2001.41.a, CC0, credited under the home hero) with the name on a card over it; `TallyBar.astro` on term pages (one segment per position, built from the guidance entries); raised source cards; round ELC letter seal (`Seal.astro`, `public/favicon.svg`).
+- Family parts in `src/styles/global.css`: self-hosted Figtree, Source Serif 4 and IBM Plex Mono (`public/fonts/`, OFL), civic neutrals with a dark mode, pill buttons with an ink primary. Old variable names (`--bg`, `--rule`, `--ink-soft` ...) are kept and remapped, so page styles did not need rewriting. Every text and badge pair is 4.5:1 or better in both themes.
+- Phones get a Menu button (`<details>` in `SiteHeader.astro`; the wide nav is hidden under 700px).
+- The launch video was re-rendered from the Hyperframes composition in `brag-output/composition/` (gitignored; the cream original is `index-cream-2026-09.html` there). Same timing as `launch.en.vtt`. Poster = its 13.6s frame. `scripts/og-card.html` now draws the share card from `site/public` fonts and the painting.
+- Not pushed: the repo is public and pushing to main deploys production. Private preview: https://launch-preview.equity-language-commons.pages.dev/ (Barnraising Access login).
+
 ## Deploy
 
 - **Production URL:** https://equitylanguagecommons.org/ (launched 2026-09-04). Cloudflare Pages preview remains at https://equity-language-commons.pages.dev/.
