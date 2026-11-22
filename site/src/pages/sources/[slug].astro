@@ -121,7 +121,7 @@ const { Content } = await render(source);
 
 <style>
   h1.source {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-size: 3.2rem; font-weight: 500;
     line-height: 1.05; margin: 0 0 0.3rem;
     letter-spacing: -0.01em;
@@ -138,7 +138,6 @@ const { Content } = await render(source);
     padding: 0.2rem 0.6rem;
     border-radius: 3px;
     font-size: 0.72rem;
-    text-transform: uppercase;
     letter-spacing: 0.06em;
     line-height: 1.4;
     font-weight: 500;
@@ -158,9 +157,8 @@ const { Content } = await render(source);
     font-size: 0.93rem;
   }
   .meta-grid dt {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-size: 0.78rem;
-    text-transform: uppercase;
     letter-spacing: 0.08em;
     color: var(--ink-muted);
     font-weight: 500;
@@ -173,9 +171,9 @@ const { Content } = await render(source);
   .version-item { padding: 1rem 0; border-bottom: 1px solid var(--rule-soft); }
   .version-item:last-child { border-bottom: none; }
   .version-head { display: flex; gap: 0.8rem; align-items: baseline; margin-bottom: 0.4rem; }
-  .version-year { font-family: "Charter", Georgia, serif; font-weight: 500; font-size: 1.05rem; }
+  .version-year { font-family: var(--serif); font-weight: 500; font-size: 1.05rem; }
   .version-label.current {
-    font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em;
+    font-size: 0.72rem; letter-spacing: 0.06em;
     color: var(--use-ink); background: var(--use-bg);
     padding: 0.1rem 0.5rem; border-radius: 3px; font-weight: 500;
   }
@@ -189,13 +187,13 @@ const { Content } = await render(source);
   .citing-term:last-child { border-bottom: none; }
   .citing-head { display: flex; gap: 0.8rem; align-items: baseline; margin-bottom: 0.6rem; flex-wrap: wrap; }
   .citing-term-name {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-weight: 500; font-size: 1.1rem;
     color: var(--accent); text-decoration: none;
     border-bottom: 1px dotted var(--accent-soft);
   }
   .citing-quote {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-style: italic; font-size: 1rem; line-height: 1.55;
     border-left: 3px solid var(--accent);
     padding-left: 1rem; margin: 0.6rem 0;

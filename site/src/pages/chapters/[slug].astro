@@ -76,7 +76,7 @@ const { Content } = await render(chapter);
               <strong>Positions across {t.guidance.length} sources:</strong>
               {recs.map((r: any) => <RecBadge value={r} />)}
             </div>
-            <a class="read-full" href={`/terms/${t.slug}/`}>Read the full {t.term} entry &rarr;</a>
+            <a class="read-full" href={`/terms/${t.slug}/`}>Read the full {t.term} entry</a>
           </div>
         );
       })}
@@ -86,17 +86,17 @@ const { Content } = await render(chapter);
 
 <style>
   h1.chapter {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-size: 3rem; font-weight: 500; line-height: 1.05;
     margin: 0 0 0.4rem; letter-spacing: -0.01em;
   }
   .chapter-meta {
     color: var(--ink-muted); font-size: 0.9rem;
-    text-transform: uppercase; letter-spacing: 0.06em;
+    letter-spacing: 0.06em;
     margin-bottom: 1.5rem;
   }
   .chapter-lede {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-size: 1.25rem;
     line-height: 1.55;
     color: var(--ink);
@@ -107,7 +107,7 @@ const { Content } = await render(chapter);
   .principles li { margin-bottom: 0.6rem; }
 
   h3.term-heading {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-size: 1.35rem; font-weight: 500;
     margin: 2rem 0 0.4rem; scroll-margin-top: 2rem;
   }

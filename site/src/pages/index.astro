@@ -22,7 +22,7 @@ const sourceOrganizations = new Set(sources.map((s) => s.data.org_slug));
   </p>
 
   <div class="actions">
-    <a class="btn primary" href="/glossary/">Browse the Glossary &rarr;</a>
+    <a class="btn primary" href="/glossary/">Browse the Glossary</a>
     <a class="btn" href="/chapters/race-ethnicity/">Open the Race &amp; Ethnicity chapter</a>
   </div>
 
@@ -77,7 +77,7 @@ const sourceOrganizations = new Set(sources.map((s) => s.data.org_slug));
 <style>
   .brand { color: var(--accent); font-style: normal; font-weight: 500; }
   .lede {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-size: 1.25rem;
     line-height: 1.55;
     color: var(--ink);
@@ -104,13 +104,13 @@ const sourceOrganizations = new Set(sources.map((s) => s.data.org_slug));
   .btn:hover { border-color: var(--accent); color: var(--accent); }
   .btn.primary {
     background: var(--accent);
-    color: #fffdf8;
+    color: var(--on-accent);
     border-color: var(--accent);
   }
   .btn.primary:hover {
     background: var(--accent-soft);
     border-color: var(--accent-soft);
-    color: #fffdf8;
+    color: var(--on-accent);
   }
   .film {
     margin: 0 0 3rem;
@@ -147,7 +147,7 @@ const sourceOrganizations = new Set(sources.map((s) => s.data.org_slug));
     gap: 0.2rem;
   }
   .stats strong {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-size: 2rem;
     font-weight: 500;
     color: var(--accent);

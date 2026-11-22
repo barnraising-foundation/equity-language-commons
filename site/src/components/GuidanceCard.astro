@@ -65,7 +65,7 @@ const entryUpdated = entry.entry_updated
         {" "}
         &middot;{" "}
         <a class="source-link" href={entry.source_url} rel="noopener">
-          source &rarr;
+          source
         </a>
       </>
     )}
@@ -89,7 +89,7 @@ const entryUpdated = entry.entry_updated
     margin-bottom: 0.6rem;
   }
   .source-org {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-size: 1.15rem;
     font-weight: 500;
     margin: 0;
@@ -114,7 +114,7 @@ const entryUpdated = entry.entry_updated
   }
   .source-meta .dot { color: var(--rule); margin: 0 0.4rem; }
   .source-quote {
-    font-family: "Charter", "Source Serif Pro", Georgia, serif;
+    font-family: var(--serif);
     font-style: italic;
     font-size: 1.05rem;
     line-height: 1.55;

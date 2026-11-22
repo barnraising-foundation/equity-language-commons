@@ -54,7 +54,7 @@ const sources = [...grouped.values()]
   }
   .source-row:last-child { border-bottom: none; }
   .org-name {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-weight: 500; font-size: 1.15rem; color: var(--accent);
     text-decoration: none; border-bottom: 1px dotted var(--accent-soft);
   }
@@ -65,7 +65,7 @@ const sources = [...grouped.values()]
     display: flex; flex-direction: column; gap: 0.35rem;
     align-items: flex-end;
     font-size: 0.72rem;
-    text-transform: uppercase; letter-spacing: 0.06em;
+    letter-spacing: 0.06em;
     text-align: right;
   }
   .chip {
@@ -75,9 +75,9 @@ const sources = [...grouped.values()]
     line-height: 1.4;
     white-space: nowrap;
     font-weight: 500;
-    background: var(--bg-card, #f5f1ea);
-    border: 1px solid var(--rule, #d8d2c4);
-    color: var(--ink-soft, #4a463c);
+    background: var(--bg-accent);
+    border: 1px solid var(--rule);
+    color: var(--ink-soft);
   }
   /* Phones: stack the access chips under the source name so long chips can wrap. */
   @media (max-width: 600px) {

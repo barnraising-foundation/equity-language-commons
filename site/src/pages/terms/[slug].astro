@@ -115,7 +115,7 @@ const description = data.seo_description ?? (n
           <p class="context-label">{c.label}</p>
           <p class="context-claim">{c.claim}</p>
           <p class="context-relevance">{c.relevance}</p>
-          {c.url && <a href={c.url} rel="noopener">View source &rarr;</a>}
+          {c.url && <a href={c.url} rel="noopener">View source</a>}
         </div>
       ))}
     </>
@@ -195,7 +195,7 @@ const description = data.seo_description ?? (n
 
 <style>
   h1.term {
-    font-family: "Charter", "Source Serif Pro", Georgia, serif;
+    font-family: var(--serif);
     font-size: 3.2rem; font-weight: 500;
     line-height: 1.05; margin: 0 0 0.4rem;
     letter-spacing: -0.01em;
@@ -203,7 +203,7 @@ const description = data.seo_description ?? (n
     hyphens: auto; overflow-wrap: break-word;
   }
   .pronunciation {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-style: italic; color: var(--ink-soft);
     font-size: 1.05rem; margin-bottom: 1.2rem;
   }
@@ -225,9 +225,9 @@ const description = data.seo_description ?? (n
   }
   .glance-table tr:last-child td { border-bottom: none; }
   .glance-table th {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-weight: 500; font-size: 0.78rem;
-    text-transform: uppercase; letter-spacing: 0.08em;
+    letter-spacing: 0.08em;
     color: var(--ink-muted); padding-bottom: 0.5rem;
   }
   .glance-table td.year { color: var(--ink-muted); font-variant-numeric: tabular-nums; width: 70px; }
@@ -248,7 +248,7 @@ const description = data.seo_description ?? (n
     margin-bottom: 1rem;
   }
   .context-label {
-    font-size: 0.78rem; text-transform: uppercase;
+    font-size: 0.78rem;
     letter-spacing: 0.08em; color: var(--ink-muted);
     margin-bottom: 0.4rem;
   }
@@ -262,7 +262,7 @@ const description = data.seo_description ?? (n
   }
   .xref-list li:last-child { border-bottom: none; }
   .xref-term {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-weight: 500; font-size: 1.05rem;
     color: var(--accent); text-decoration: none;
     border-bottom: 1px dotted var(--accent-soft);
@@ -271,14 +271,14 @@ const description = data.seo_description ?? (n
   .xref-relation {
     font-size: 0.78rem; color: var(--ink-muted);
     margin-left: 0.6rem;
-    text-transform: uppercase; letter-spacing: 0.05em;
+    letter-spacing: 0.05em;
   }
   .xref-note { margin: 0.3rem 0 0; font-size: 0.93rem; color: var(--ink-soft); }
   .xref-glossary-tag {
     font-size: 0.7rem; color: var(--ink-muted);
     margin-left: 0.5rem; padding: 0.05rem 0.4rem;
     border: 1px solid var(--accent-soft); border-radius: 3px;
-    text-transform: uppercase; letter-spacing: 0.05em;
+    letter-spacing: 0.05em;
   }
 
   .audience {

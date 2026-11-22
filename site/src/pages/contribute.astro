@@ -22,7 +22,7 @@ const NEW_ISSUE = `${REPO}/issues/new/choose`;
   <div class="paths">
     <article class="path">
       <h2>Suggest a term, source, or correction</h2>
-      <p class="path-meta">→ <strong>Open an issue on GitHub</strong> · easiest path · requires a free GitHub account</p>
+      <p class="path-meta"><strong>Open an issue on GitHub</strong> · easiest path · requires a free GitHub account</p>
       <p>Best for concrete suggestions you want tracked:</p>
       <ul>
         <li>A term we should add (e.g., "you cover ‘unhoused’ but not ‘houseless’")</li>
@@ -35,7 +35,7 @@ const NEW_ISSUE = `${REPO}/issues/new/choose`;
 
     <article class="path">
       <h2>Discuss interpretation, framing, or methodology</h2>
-      <p class="path-meta">→ <strong>Open a Discussion on GitHub</strong> · for open-ended questions · requires a free GitHub account</p>
+      <p class="path-meta"><strong>Open a Discussion on GitHub</strong> · for open-ended questions · requires a free GitHub account</p>
       <p>Best for conversations that don't have a single right answer:</p>
       <ul>
         <li>How a chapter's cross-cutting principles should be framed</li>
@@ -48,7 +48,7 @@ const NEW_ISSUE = `${REPO}/issues/new/choose`;
 
     <article class="path">
       <h2>Submit a change directly</h2>
-      <p class="path-meta">→ <strong>Open a pull request</strong> · for git-fluent contributors · requires a free GitHub account</p>
+      <p class="path-meta"><strong>Open a pull request</strong> · for git-fluent contributors · requires a free GitHub account</p>
       <p>If you're comfortable editing markdown and using git, you can submit a change directly via a pull request. The commons is built with Astro from markdown files in <code>site/src/content/terms/</code>, <code>site/src/content/sources/</code>, and <code>site/src/content/chapters/</code>. Each term page is a single <code>.md</code> file.</p>
       <p>For changes that touch editorial voice, please open an issue or discussion first so we can align on framing before you invest time.</p>
       <p><a class="btn" href={`${REPO}/blob/main/CONTRIBUTING.md`}>Read CONTRIBUTING.md ↗</a></p>
@@ -56,7 +56,7 @@ const NEW_ISSUE = `${REPO}/issues/new/choose`;
 
     <article class="path">
       <h2>Email instead</h2>
-      <p class="path-meta">→ <strong>Email the project directly</strong> · for when GitHub isn't the right fit</p>
+      <p class="path-meta"><strong>Email the project directly</strong> · for when GitHub isn't the right fit</p>
       <p>If your contribution doesn't fit any of the paths above, or you'd rather not use GitHub: you can send context by email. We read everything, and we'll move appropriate items into GitHub Issues ourselves so they're tracked publicly.</p>
       <p>Particularly welcome by email:</p>
       <ul>
@@ -106,7 +106,7 @@ const NEW_ISSUE = `${REPO}/issues/new/choose`;
 
 <style>
   .lede {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-size: 1.2rem;
     line-height: 1.5;
     color: var(--ink-soft);
@@ -130,7 +130,7 @@ const NEW_ISSUE = `${REPO}/issues/new/choose`;
   }
 
   .path h2 {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-size: 1.45rem;
     font-weight: 500;
     margin: 0 0 0.4rem;
@@ -172,13 +172,13 @@ const NEW_ISSUE = `${REPO}/issues/new/choose`;
   }
 
   h2 {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-weight: 500;
     margin-top: 2rem;
   }
 
   h3 {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-weight: 500;
     font-size: 1.2rem;
     margin-top: 1.6rem;
@@ -187,7 +187,7 @@ const NEW_ISSUE = `${REPO}/issues/new/choose`;
 
   ul li { line-height: 1.55; }
   code {
-    font-family: "SF Mono", Menlo, Consolas, monospace;
+    font-family: var(--mono);
     font-size: 0.88em;
     background: var(--bg-accent);
     padding: 0.1rem 0.35rem;

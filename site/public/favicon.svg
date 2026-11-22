@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="10" fill="#7a3528"/>
-  <path d="M17 15h31v8H27v7h18v8H27v7h22v8H17z" fill="#fffdf8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <circle cx="24" cy="24" r="24" fill="#a84c2a"/>
+  <circle cx="24" cy="24" r="20.5" fill="none" stroke="#ffffff" stroke-width="1.2" opacity=".55"/>
+  <text x="24" y="29.6" text-anchor="middle" font-family="Figtree, Helvetica, Arial, sans-serif" font-weight="800" font-size="14" fill="#ffffff">ELC</text>
 </svg>

@@ -1,4 +1,6 @@
 ---
+import Seal from "./Seal.astro";
+
 type NavItem = {
   href: string;
   label: string;
@@ -20,7 +22,7 @@ const path = Astro.url.pathname;
 <header class="site-header" data-pagefind-ignore>
   <div class="wrap">
     <p class="site-title">
-      <a href="/">Equity Language <em>Commons</em></a>
+      <a href="/"><Seal size={40} />Equity Language Commons</a>
     </p>
     <nav class="site-nav" aria-label="Primary">
       {NAV.map((item) => {
