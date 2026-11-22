@@ -78,7 +78,7 @@ const description = data.seo_description ?? (n
 
   {data.tags?.length > 0 && (
     <div class="tags">
-      {data.tags.map((tag) => <span class="tag">{tag}</span>)}
+      {data.tags.map((tag) => <span class="tag">{tag.replace(/-/g, " ")}</span>)}
     </div>
   )}
 

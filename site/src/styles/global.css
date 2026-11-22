@@ -158,6 +158,7 @@ time,
 
 /* SITE HEADER */
 .site-header {
+  position: relative;
   border-bottom: 1px solid var(--rule);
   background: var(--bg);
   padding: 0.85rem 0;
@@ -222,17 +223,28 @@ main :is(p:not(.breadcrumb), .source-foot, .sources-list) a[href]:not(.btn, [rol
   background: var(--accent-tint);
   color: var(--accent);
 }
+.menu { display: none; }
 @media (max-width: 700px) {
-  /* Phones: every destination visible, wrapped into short rows */
-  .site-nav {
-    gap: 0.1rem 0.2rem;
-    margin: 0 -0.75rem;
-    font-size: 0.9rem;
+  /* Phones: name and a Menu button on one row; the links open below it */
+  .site-header .wrap { flex-wrap: nowrap; }
+  .site-title { font-size: 1rem; }
+  .wide-nav { display: none; }
+  .menu { display: block; flex: none; }
+  .menu summary {
+    list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 0.45rem;
+    min-height: 44px; padding: 0.5rem 1rem; border-radius: 999px; font-weight: 700; font-size: 0.95rem;
+    box-shadow: inset 0 0 0 1.5px var(--line-strong); color: var(--ink);
   }
-  .site-nav a {
-    padding: 0.3rem 0.75rem;
-    min-height: 36px;
+  .menu summary::-webkit-details-marker { display: none; }
+  .menu summary::after { content: ""; width: 0.5rem; height: 0.5rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); }
+  .menu[open] summary::after { transform: translateY(2px) rotate(-135deg); }
+  .menu[open] summary { background: var(--bg-accent); }
+  .menu .site-nav {
+    position: absolute; left: 0.75rem; right: 0.75rem; margin-top: 0.6rem; z-index: 20;
+    flex-direction: column; gap: 0.1rem; padding: 0.5rem; border-radius: 16px;
+    background: var(--bg-card); border: 1px solid var(--rule); box-shadow: var(--shadow);
   }
+  .menu .site-nav a { min-height: 44px; padding: 0.5rem 0.9rem; font-size: 1rem; }
 }
 
 /* SITE FOOTER */

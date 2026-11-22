@@ -24,7 +24,7 @@ const path = Astro.url.pathname;
     <p class="site-title">
       <a href="/"><Seal size={40} />Equity Language Commons</a>
     </p>
-    <nav class="site-nav" aria-label="Primary">
+    <nav class="site-nav wide-nav" aria-label="Primary">
       {NAV.map((item) => {
         const current = item.match?.test(path);
         return (
@@ -34,5 +34,18 @@ const path = Astro.url.pathname;
         );
       })}
     </nav>
+    <details class="menu">
+      <summary>Menu</summary>
+      <nav class="site-nav" aria-label="Primary">
+        {NAV.map((item) => {
+        const current = item.match?.test(path);
+        return (
+          <a href={item.href} class={current ? "current" : undefined} aria-current={current ? "page" : undefined}>
+            {item.label}
+          </a>
+        );
+      })}
+      </nav>
+    </details>
   </div>
 </header>
