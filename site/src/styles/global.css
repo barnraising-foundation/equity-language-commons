@@ -482,3 +482,18 @@ a:hover {
     scroll-behavior: auto !important;
   }
 }
+
+/* Footer separators: Astro's HTML compression drops the spaces around them */
+.site-footer .sep { margin: 0 0.45em; color: var(--line-strong); }
+
+/* SEARCH: Pagefind's component UI, in the family tokens */
+.search-shell {
+  min-height: 26rem;
+  --pf-text: var(--ink); --pf-text-secondary: var(--ink-soft); --pf-text-muted: var(--ink-muted);
+  --pf-background: var(--bg-card); --pf-border: var(--line-strong); --pf-border-focus: var(--ink);
+  --pf-hover: var(--bg-accent); --pf-mark: var(--ink); --pf-skeleton: var(--bg-accent); --pf-skeleton-shine: var(--rule-soft);
+  --pf-outline-focus: var(--focus); --pf-outline-width: 3px;
+  --pf-font: var(--sans); --pf-input-height: 52px; --pf-input-font-size: 18px; --pf-border-radius: 14px;
+  --pf-searchbox-max-width: 100%; --pf-searchbox-dropdown-max-height: 30rem; --pf-dropdown-max-height: 28rem;
+  --pf-result-title-font-size: 17px; --pf-result-excerpt-font-size: 15px;
+}
