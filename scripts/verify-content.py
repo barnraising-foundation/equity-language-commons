@@ -4,6 +4,9 @@
 Per guidance entry on every term page:
   V1  quote-in-archive: every ellipsis-segment of the quote must appear in the
       normalized text of the entry's local archive
+      SUMMARY-ONLY: the archive is our own summary or notes (listed in
+      notes/verification/summary-archives.txt or marked archive_kind: summary),
+      so it can't verify a quote; this beats any human-verified override.
   V2  confidence audit: VERIFIED-ARCHIVED + failed V1 = FAIL (label is a lie);
       PARTIAL + passed V1 = upgrade suggestion
   V3  url liveness: HEAD→GET fallback on source_url (skip with --no-net).
@@ -28,6 +31,9 @@ import sys
 import unicodedata
 import urllib.parse
 import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from lib import is_summary_archive, listed_summaries  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TERMS = os.path.join(ROOT, "site/src/content/terms")
@@ -144,6 +150,7 @@ def resolve_archive(local_archive, org_slug):
 # pairs whose quotes were hand-verified against the source PDF/scrape even
 # though the extraction .md cannot exact-match them. Edit a page quote →
 # remove its row so it re-verifies.
+SUMMARIES = listed_summaries()
 OVERRIDES = set()
 _ov = os.path.join(OUTDIR, "layer1-verified-overrides.yml")
 if os.path.exists(_ov):
@@ -255,6 +262,10 @@ for path in term_files:
             if not arch:
                 results.append({**rec, "check": "V1", "verdict": "NO-ARCHIVE",
                                 "detail": local_archive})
+            elif is_summary_archive(arch, SUMMARIES):
+                results.append({**rec, "check": "V1", "verdict": "SUMMARY-ONLY",
+                                "detail": f"{os.path.basename(arch)} is a summary, "
+                                          "not source text"})
             else:
                 hay, hay_w = archive_text(arch)
                 # PDF extractions sometimes drop hyphens at line breaks
@@ -328,10 +339,11 @@ for path in term_files:
 
             # V2 confidence audit
             v1 = results[-1]["verdict"]
-            if conf == "VERIFIED-ARCHIVED" and v1 == "MISS":
+            if conf == "VERIFIED-ARCHIVED" and v1 in ("MISS", "SUMMARY-ONLY"):
                 results.append({**rec, "check": "V2", "verdict": "FAIL",
-                                "detail": "labeled VERIFIED-ARCHIVED but quote "
-                                          "not found in archive"})
+                                "detail": "labeled VERIFIED-ARCHIVED but "
+                                + ("its archive is a summary" if v1 == "SUMMARY-ONLY"
+                                   else "quote not found in archive")})
             elif conf == "PARTIAL" and v1 == "OK":
                 results.append({**rec, "check": "V2", "verdict": "UPGRADE",
                                 "detail": "PARTIAL but quote verifies — bump "
@@ -373,7 +385,8 @@ def count(check, verdict):
 
 
 bad = [r for r in results if r["verdict"] in
-       ("MISS", "FAIL", "DEAD", "NO-ARCHIVE", "YEAR-MISMATCH", "TRUNCATED")]
+       ("MISS", "FAIL", "DEAD", "NO-ARCHIVE", "YEAR-MISMATCH", "TRUNCATED",
+        "SUMMARY-ONLY")]
 upgrades = [r for r in results if r["verdict"] == "UPGRADE"]
 moved = [r for r in results if r["check"] == "V3" and r["verdict"] == "MOVED"]
 
@@ -384,7 +397,8 @@ with open(f"{OUTDIR}/layer1-report.md", "w") as f:
             f"{count('V1','LOOSE')} loose-match, "
             f"{count('V1','GAPPED')} gapped(extraction noise), "
             f"{count('V1','HUMAN-VERIFIED')} human-verified, "
-            f"{count('V1','NO-ARCHIVE')} no-archive\n")
+            f"{count('V1','NO-ARCHIVE')} no-archive, "
+            f"{count('V1','SUMMARY-ONLY')} summary-only (not checkable)\n")
     f.write(f"- V2 confidence: {count('V2','FAIL')} FAIL, "
             f"{len(upgrades)} upgrade suggestions\n")
     f.write(f"- V3 urls: {count('V3','OK')} OK, {count('V3','DEAD')} dead, "

@@ -67,13 +67,13 @@ guidance:
     org_slug: "wfpusa"
     year: 2022
     entry_updated: null
-    source_url: "https://www.wfpusa.org/"
+    source_url: "https://wfpusa.org/news/writing-with-dignity-agency-respect-for-people-we-serve-is-necessary/"
     local_archive: "source-guides/discovered/wfpusa-writing-with-dignity-2022.md"
     recommendation: "use-with-care"
     derived_from: []
-    quote: "Avoid Deficit Framing: Rarely use words like \"desperate,\" \"scared,\" or \"victim\" without direct attribution from the person themselves."
-    quote_loc: "Principle 5, \"Avoid Deficit Framing\""
-    paraphrase: "WFP USA's dignity-in-storytelling principles caution against applying \"victim\" (alongside \"desperate\" and \"scared\") to a person unless the person used the word about themselves: tying the term's use directly to self-identification."
+    quote: "Words like scared, desperate, poor, helpless, powerless and victim should be used rarely, cautiously, and only when we have objective data or sources to verify them."
+    quote_loc: "Words That Describe a Person’s Emotions or Temporary State of Being, item a"
+    paraphrase: "WFP USA lists \"victim\" with \"scared,\" \"desperate\" and \"helpless\" as words to use rarely, and only with facts or sources behind them. Writers can still use a word a person applies to their own feelings. It allows \"victim\" where circumstances clearly call for it, such as violent conflict or abuse, and warns against framing it as a permanent state."
     confidence: "VERIFIED-ARCHIVED"
   - org: "American Psychological Association"
     org_slug: "apa"
@@ -103,7 +103,7 @@ context_data: []
 external_references: []
 methodological_context: []
 audience_notes: []
-last_reviewed: 2026-05-27
+last_reviewed: 2026-11-22
 created: 2026-05-27
 contributors:
   - "jordan"
@@ -121,4 +121,4 @@ What ties both contexts together is that the person, not the writer, owns the la
 
 - **Journalists and editors.** In illness and disability stories, avoid "victim of [a condition]": state the facts ("she has ALS," not "ALS victim"). In stories about violence, ask the person whether they use "victim" or "survivor" rather than defaulting to either.
 - **Advocates and internal comms.** "Victim" can re-victimize and strip agency, and many prefer "survivor", but "survivor" is not universal either. Follow the person's own word, and use the paired "victim/survivor" only when you can't ask.
-- **Self-identification governs in the violence frame.** WFP USA and DSG state it directly: use the term a person uses for themselves and don't impose "victim" without their attribution. The disability-frame sources (NCDJ, SEIU, APA, SumOfUs) reach a compatible place by a different route: person-first alternatives to "victim of [a condition]" rather than an explicit self-id rule.
+- **Self-identification governs in the violence frame.** DSG states it directly: ask sources which term they prefer. The disability-frame sources (NCDJ, SEIU, APA, SumOfUs) reach a compatible place by a different route: person-first alternatives to "victim of [a condition]" rather than an explicit self-id rule.

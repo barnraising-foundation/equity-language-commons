@@ -5,12 +5,12 @@ work_title: "Writing with Dignity (article)"
 year: 2022
 copyright_holder: "World Food Program USA"
 license: "© World Food Program USA. Excerpted under fair use; original linked, not republished."
-source_url: "https://www.wfpusa.org/"
+source_url: "https://wfpusa.org/news/writing-with-dignity-agency-respect-for-people-we-serve-is-necessary/"
 local_archive: "source-guides/discovered/wfpusa-writing-with-dignity-2022.md"
 host_posture: "private-mirror-link-out"
 live_status: "live"
 added: 2026-05-17
-last_checked: 2026-06-07
+last_checked: 2026-11-22
 format: "markdown"
 ---
 

@@ -204,3 +204,33 @@ def off_term_entries(text: str, slug: str) -> list[tuple[str, str, str]]:
                    else "quote never names the term or an alias")
         out.append((org, problem, quote))
     return out
+
+
+# ---------- summary archives (verify-content V1) ----------
+
+SUMMARY_LIST = PROJECT_ROOT / "notes" / "verification" / "summary-archives.txt"
+
+
+def listed_summaries(path: Path = SUMMARY_LIST) -> set[str]:
+    """Basenames from notes/verification/summary-archives.txt."""
+    if not path.exists():
+        return set()
+    out = set()
+    for line in path.read_text().splitlines():
+        name = line.split("|")[0].strip()
+        if name and not name.startswith("#"):
+            out.add(name)
+    return out
+
+
+def is_summary_archive(path: str, listed: set[str]) -> bool:
+    """True when an archive file is our own summary or notes, not source text:
+    listed by basename, or marked 'archive_kind: summary' near the top."""
+    if Path(path).name in listed:
+        return True
+    try:
+        with open(path, errors="replace") as f:
+            head = f.read(600)
+    except OSError:
+        return False
+    return bool(re.search(r"^archive_kind:\s*summary\b", head, re.M))
