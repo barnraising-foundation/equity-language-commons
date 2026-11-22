@@ -223,22 +223,18 @@ main :is(p:not(.breadcrumb), .source-foot, .sources-list) a[href]:not(.btn, [rol
   color: var(--accent);
 }
 @media (max-width: 700px) {
-  /* One swipeable row on phones, so the page starts within the first screen */
+  /* Phones: every destination visible, three to a row */
   .site-nav {
-    margin: 0 -1.5rem;
-    padding: 0 1.5rem;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    scrollbar-width: none;
-    width: calc(100% + 3rem);
-  }
-  .site-nav::-webkit-scrollbar {
-    display: none;
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    justify-content: start;
+    gap: 0.1rem 0.2rem;
+    margin: 0 -0.75rem;
+    font-size: 0.9rem;
   }
   .site-nav a {
-    padding: 0.35rem 0.75rem;
-    white-space: nowrap;
-    flex: none;
+    padding: 0.3rem 0.75rem;
+    min-height: 36px;
   }
 }
 
