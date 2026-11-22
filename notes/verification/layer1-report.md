@@ -1,12 +1,12 @@
 # Layer 1 verification report
 
-- V1 quote-in-archive: 455 OK, 0 MISS, 0 truncated, 37 loose-match, 21 gapped(extraction noise), 97 human-verified, 0 no-archive
+- V1 quote-in-archive: 456 OK, 0 MISS, 0 truncated, 37 loose-match, 21 gapped(extraction noise), 97 human-verified, 0 no-archive
 - V2 confidence: 0 FAIL, 0 upgrade suggestions
-- V3 urls: 325 OK, 0 dead, 137 moved, 68 bot-protected (not checkable by script)
+- V3 urls: 325 OK, 0 dead, 137 moved, 69 bot-protected (not checkable by script)
 - V4 cross-ref: 0 FAIL, 0 year mismatches
 
 
-## Moved links (update the address)
+## Redirected links (check whether the move is permanent before updating)
 
 - `ableism` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/
 - `abnormal` (ncdj): 200 now at https://cronkite.asu.edu/ncdj/disability-language-style-guide https://ncdj.org/style-guide/

@@ -10,7 +10,7 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from lib import off_term_entries, passage_mentions, term_variants  # noqa: E402
+from lib import off_term_entries, passage_mentions, term_variants, yaml_dq  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -56,7 +56,16 @@ class Matching(unittest.TestCase):
 
     def test_yaml_escapes_decoded(self):
         v = term_variants("People With Disabilities", "people-with-disabilities", [])
-        self.assertTrue(passage_mentions(r"disabled\nCorrect:\npeople with disabilities", v))
+        self.assertTrue(passage_mentions(yaml_dq(r"disabled\nCorrect:\npeople with disabilities"), v))
+        self.assertTrue(passage_mentions(yaml_dq(r"Use Latin\u0078."), term_variants("Latinx", "latinx", [])))
+
+    def test_accents_fold(self):
+        self.assertTrue(passage_mentions("the Diné Nation", {"dine"}))
+
+    def test_y_to_ies_plural(self):
+        self.assertTrue(passage_mentions("disabilities", {"disability"}))
+        self.assertTrue(passage_mentions("allies", {"ally"}))
+        self.assertFalse(passage_mentions("alloys", {"ally"}))
 
 
 class Entries(unittest.TestCase):
@@ -70,6 +79,20 @@ class Entries(unittest.TestCase):
     def test_alias_counts(self):
         text = page("Latinx", "latinx", [("A", "Latine is newer.", None)], aliases=["Latine"])
         self.assertEqual(off_term_entries(text, "latinx"), [])
+
+    def test_inline_aliases_count(self):
+        text = page("Latinx", "latinx", [("A", "Latine is newer.", None)])
+        text = text.replace('slug: "latinx"', 'slug: "latinx"\naliases: ["Latine", "Latin@"]')
+        self.assertEqual(off_term_entries(text, "latinx"), [])
+
+    def test_unreadable_quote_format_is_reported(self):
+        text = page("Latinx", "latinx", [("A", "x", None)]).replace('quote: "x"', "quote: 'Use Latino.'")
+        self.assertIn("can't read", off_term_entries(text, "latinx")[0][1])
+
+    def test_comment_after_override_does_not_count(self):
+        text = page("Ally", "ally", [("A", "An action.", "ok")])
+        text = text.replace('override: "ok"', 'override: "ok"  # "fifteen extra characters"')
+        self.assertEqual(off_term_entries(text, "ally")[0][1], "override reason too short")
 
     def test_override_needs_a_real_reason(self):
         ok = page("Ally", "ally", [("A", "An action, not an identity.",

@@ -73,7 +73,6 @@ guidance:
     derived_from: []
     quote: "Avoid this antiquated term. See gender transition, sex reassignment."
     quote_loc: "Glossary entry, \"sex change\""
-    term_check_override: "The source's own entry for this term (Glossary entry, 'sex change'); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide's \"sex change\" entry calls it an antiquated term to avoid, cross-referencing \"gender transition\" and \"sex reassignment.\" Its gender-transition and sex-reassignment-surgery entries similarly warn against overemphasizing surgery and repeat the instruction to avoid \"sex change.\""
     confidence: "VERIFIED-ARCHIVED"
   - org: "SumOfUs"

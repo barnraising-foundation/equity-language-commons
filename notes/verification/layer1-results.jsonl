@@ -359,6 +359,8 @@
 {"page": "ethnicity", "org_slug": "racial-equity-tools", "year": "2023", "check": "V3", "verdict": "OK", "detail": "200 https://www.racialequitytools.org/glossary"}
 {"page": "ethnicity", "org_slug": "gcjt", "year": "2021", "check": "V1", "verdict": "OK", "detail": "gcjt-style-guide-trauma-2021.md"}
 {"page": "ethnicity", "org_slug": "gcjt", "year": "2021", "check": "V3", "verdict": "MOVED", "detail": "200 now at https://gcjt.org/resources/style-guide-trauma-informed-journalism https://dartcenter.org/resources/style-guide-trauma-informed-journalism"}
+{"page": "ethnicity", "org_slug": "sierra-club", "year": "2021", "check": "V1", "verdict": "OK", "detail": "sierra-club-equity-language-guide-2021.md"}
+{"page": "ethnicity", "org_slug": "sierra-club", "year": "2021", "check": "V3", "verdict": "BOT-PROTECTED", "detail": "host blocks scripts; check by hand https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf"}
 {"page": "ethnicity", "org_slug": "nabj", "year": "2022", "check": "V1", "verdict": "OK", "detail": "nabj-style-guide-2022-10.md"}
 {"page": "ethnicity", "org_slug": "nabj", "year": "2022", "check": "V3", "verdict": "OK", "detail": "403 (gated \u2014 expected) https://www.nabj.org/page/styleguide"}
 {"page": "ethnicity", "org_slug": "apa", "year": "2023", "check": "V1", "verdict": "OK", "detail": "apa-inclusive-language-2023-10.md"}

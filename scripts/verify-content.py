@@ -7,8 +7,8 @@ Per guidance entry on every term page:
   V2  confidence audit: VERIFIED-ARCHIVED + failed V1 = FAIL (label is a lie);
       PARTIAL + passed V1 = upgrade suggestion
   V3  url liveness: HEAD→GET fallback on source_url (skip with --no-net).
-      OK / MOVED (answers from a different address; listed separately so a
-      redirect isn't mistaken for a dead link) / BOT-PROTECTED (host blocks
+      OK / MOVED (answers from a different address after a redirect, which
+      may be temporary; listed separately so it isn't mistaken for a dead link) / BOT-PROTECTED (host blocks
       scripts, see BOT_PROTECTED; not fetched) / DEAD
   V4  cross-reference: org_slug must match a source page; year must match the
       source page year or a version_history year
@@ -392,7 +392,7 @@ with open(f"{OUTDIR}/layer1-report.md", "w") as f:
             f.write(f"- **{r['check']} {r['verdict']}** `{r['page']}` "
                     f"({r['org_slug']}): {r['detail']}\n")
     if moved:
-        f.write("\n## Moved links (update the address)\n\n")
+        f.write("\n## Redirected links (check whether the move is permanent before updating)\n\n")
         for r in moved:
             f.write(f"- `{r['page']}` ({r['org_slug']}): {r['detail']}\n")
     if upgrades:

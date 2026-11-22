@@ -51,7 +51,6 @@ guidance:
     derived_from: []
     quote: "Our work and writing about poverty should always seek to frame issues with an agency lens, rather than depicting people living in poverty as helpless. We should always maintain affected people as the agents in their own story …"
     quote_loc: "\"Empowering Language\" principle + \"Poverty & Economic Justice\" avoid/instead table"
-    term_check_override: "The DCFPI principle behind its avoid/instead table, which lists 'Poor/poorest'."
     paraphrase: "DCFPI's guide pairs an avoid/instead table: \"Poor/poorest\" maps to \"People with low incomes,\" \"Low-income,\" or \"People with incomes below the poverty line\", with an over-arching empowering-language principle: write about poverty with an agency lens, keep affected people as agents in their own story, and don't cast advocates as saviors."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Sierra Club"

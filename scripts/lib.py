@@ -8,6 +8,7 @@ scaffold-source-pages.py, and enrich-source-pages.py.
 
 from __future__ import annotations
 
+import json
 import re
 from pathlib import Path
 
@@ -126,39 +127,80 @@ def term_variants(term: str, slug: str, aliases: list[str]) -> set[str]:
     return out
 
 
+def _word_pat(word: str) -> str:
+    """One word plus an optional plural: -s, -es, or y -> ies."""
+    if len(word) > 2 and word.endswith("y") and word[-2] not in "aeiou":
+        return re.escape(word[:-1]) + r"(?:y|ys|ies)"
+    return re.escape(word) + r"(?:s|es)?"
+
+
+def yaml_dq(raw: str) -> str:
+    """Decode the body of a YAML double-quoted scalar (\\n, \\t, \\", \\uXXXX).
+    YAML's double-quoted escapes are a superset of JSON's for every form used
+    in this repo, so json does the work; anything it can't read is left as is."""
+    try:
+        return json.loads('"' + raw.replace("\n", " ") + '"')
+    except ValueError:
+        return raw.replace("\\n", " ").replace('\\"', '"')
+
+
 def passage_mentions(passage: str, variants: set[str]) -> bool:
-    """True when the passage names one of the variants as whole words.
-    Spaces inside a variant are optional ('two spirit' matches 'Two-Spirit'
-    and 'twospirit'); a plural -s/-es on any word is allowed ('persons with
-    a disability'). YAML escapes (\\n, \\") are decoded first."""
-    hay = fold_text(passage.replace("\\n", " ").replace('\\"', '"'))
+    """True when the (already decoded) passage names one of the variants as
+    whole words. Spaces inside a variant are optional ('two spirit' matches
+    'Two-Spirit' and 'twospirit'); any word may take a plural ('persons with
+    a disability', 'allies')."""
+    hay = fold_text(passage)
     for v in variants:
-        pat = r"(?:s|es)? ?".join(re.escape(w) for w in v.split())
-        if re.search(rf"(?<![a-z0-9@]){pat}(?:s|es)?(?![a-z0-9@])", hay):
+        pat = " ?".join(_word_pat(w) for w in v.split())
+        if re.search(rf"(?<![a-z0-9@]){pat}(?![a-z0-9@])", hay):
             return True
     return False
+
+
+_DQ = r'"((?:[^"\\]|\\.)*)"'
+
+
+def page_aliases(fm: str) -> list[str]:
+    """Aliases from either YAML form: a block list or an inline [..] list."""
+    out = []
+    am = re.search(r"^aliases:\n((?:[ \t]+-[ \t]+.*\n)+)", fm + "\n", re.M)
+    if am:
+        for line in re.findall(r"-[ \t]+(.*)", am.group(1)):
+            q = re.match(_DQ, line.strip())
+            out.append(yaml_dq(q.group(1)) if q else line.split(" #")[0].strip().strip("'"))
+    im = re.search(r"^aliases:[ \t]*\[(.*)\]", fm, re.M)
+    if im:
+        out += [yaml_dq(a) for a in re.findall(_DQ, im.group(1))]
+    return out
 
 
 def off_term_entries(text: str, slug: str) -> list[tuple[str, str, str]]:
     """Lint F8 for one term page. Returns (org, problem, quote) for each
     guidance entry whose quote never names the page's term or an alias and
-    has no term_check_override reason of 15+ characters."""
+    has no term_check_override reason of 15+ characters. A quote written in
+    a form this parser can't read (single-quoted, plain, block) is reported
+    rather than skipped."""
     fm = text.split("\n---\n")[0]
-    tm = re.search(r'^term:\s*"(.*)"', fm, re.M)
-    am = re.search(r"^aliases:\n((?:[ \t]+-[ \t]+.*\n)+)", fm + "\n", re.M)
-    aliases = ([a.strip().strip("\"'") for a in re.findall(r"-\s+(.*)", am.group(1))]
-               if am else [])
-    variants = term_variants(tm.group(1) if tm else "", slug, aliases)
+    tm = re.search(r"^term:\s*" + _DQ, fm, re.M)
+    variants = term_variants(yaml_dq(tm.group(1)) if tm else "", slug, page_aliases(fm))
     out = []
     for entry in re.split(r"\n  - org:", "\n" + fm)[1:]:
-        qm = re.search(r'^    quote:\s*"((?:[^"\\]|\\.)*)"', entry, re.M | re.S)
-        if not qm or passage_mentions(qm.group(1), variants):
-            continue
-        ov = re.search(r'^    term_check_override:\s*"(.*)"', entry, re.M)
-        if ov and len(ov.group(1).strip()) >= 15:
-            continue
         org = entry.splitlines()[0].strip().strip('"')
+        line = re.search(r"^    quote:[ \t]*(.*)$", entry, re.M)
+        if not line or line.group(1).strip() in ("null", "~"):
+            continue
+        qm = re.search(r"^    quote:[ \t]*" + _DQ, entry, re.M | re.S)
+        if not qm:
+            out.append((org, "quote is not a double-quoted string; F8 can't read it",
+                        line.group(1)))
+            continue
+        quote = yaml_dq(qm.group(1))
+        if passage_mentions(quote, variants):
+            continue
+        ov = re.search(r"^    term_check_override:[ \t]*" + _DQ, entry, re.M)
+        if ov and len(yaml_dq(ov.group(1)).strip()) >= 15:
+            continue
         problem = ("override reason too short" if ov
                    else "quote never names the term or an alias")
-        out.append((org, problem, qm.group(1)))
+        out.append((org, problem, quote))
     return out
