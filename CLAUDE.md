@@ -258,6 +258,12 @@ to frame issues*. Not brand identity (logos/fonts) or general editorial
 - `--ink-muted` (#706b62) is the shared muted text color and `--accent-soft` (#b2573a) the soft accent; keep both at 4.5:1 or better on every background they sit on. Links inside body prose are underlined (breadcrumbs are not). Full-site axe: 0 contrast failures, 0 link-in-text-block. Audit: `personal/accessibility-audit/2026-11-20-personal-sites.html`.
 - GitHub reports 29 dependabot vulnerabilities (12 high) on this repo as of 2026-11-20; not yet triaged (roadmap item, not a task).
 
+## Quote-is-about-this-term check (lint F8, 2026-11-22)
+
+- `lint-content.py` fails any guidance quote that never names the page's term, slug or an alias (logic: `scripts/lib.py` `off_term_entries`; tests: `python3 scripts/test_term_check.py`). Aliases count in both YAML forms. A legit exception gets `term_check_override: "<reason, 15+ chars>"` on the entry, typically "the source's own entry for this term; the definition doesn't repeat the headword." 97 entries carry one.
+- First run (105 flags) found 6 entries filed under the wrong term, all already on the right page: removed from asian-american, indigenous, ethnicity, multiracial. Multiracial is left with one source (Diversity Style Guide); keep / glossary / wait is Jordan's call.
+- `verify-content.py` V3 now says OK / MOVED / BOT-PROTECTED / DEAD. `www.sierraclub.org` is in `BOT_PROTECTED` (Imperva wall: scripts get a 302 to the same URL, then a 403; the PDF loads in a browser). The report's "Redirected links" lists 8 real moves not yet updated: NCDJ, NLGJA, GCJT (dartcenter → gcjt.org), TJA, NGC, plus three one-offs.
+
 ## Barnraising reskin (branch `elc-reskin`, 2026-11-22)
 
 - Concept A of three, picked by Jordan: Edward H. Potthast's *In the Surf* (Cleveland Museum of Art 2001.41.a, CC0, credited under the home hero) with the name on a card over it; `TallyBar.astro` on term pages (one segment per position, built from the guidance entries); raised source cards; round ELC letter seal (`Seal.astro`, `public/favicon.svg`).
