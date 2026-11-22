@@ -4,7 +4,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import Breadcrumb from "../../components/Breadcrumb.astro";
 import GuidanceCard from "../../components/GuidanceCard.astro";
 import RecBadge from "../../components/RecBadge.astro";
-import { REC_LABEL } from "../../lib/recommendations";
+import { REC_LABEL, type Recommendation } from "../../lib/recommendations";
 
 export async function getStaticPaths() {
   const terms = await getCollection("terms");
@@ -21,31 +21,31 @@ const { Content } = await render(term);
 // Cross-reference resolution: a related_terms slug links to its page when
 // one exists, to the page whose alias it is, or falls back to the term's
 // glossary entry: never a dead /terms/ link.
-const slugify = (s) =>
+const slugify = (s: string) =>
   s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
 const allTerms = await getCollection("terms");
 const pageSlugs = new Set(allTerms.map((t) => t.data.slug));
-const aliasTo = new Map();
+const aliasTo = new Map<string, string>();
 for (const t of allTerms) {
   for (const a of t.data.aliases ?? []) {
     const s = slugify(a);
     if (s && !pageSlugs.has(s) && !aliasTo.has(s)) aliasTo.set(s, t.data.slug);
   }
 }
-const xrefHref = (slug) =>
+const xrefHref = (slug: string) =>
   pageSlugs.has(slug)
     ? `/terms/${slug}/`
     : aliasTo.has(slug)
       ? `/terms/${aliasTo.get(slug)}/`
       : `/glossary/#${slug}`;
-const xrefIsGlossary = (slug) => !pageSlugs.has(slug) && !aliasTo.has(slug);
+const xrefIsGlossary = (slug: string) => !pageSlugs.has(slug) && !aliasTo.has(slug);
 
 // sort guidance chronologically (oldest first; readers see how the term has moved)
 const guidance = [...(data.guidance ?? [])].sort((a, b) => a.year - b.year);
 
 // Search-result description: the tally of what the guides actually say,
 // computed from the guidance entries so it can never drift from the page.
-const recCounts = new Map();
+const recCounts = new Map<Recommendation, number>();
 for (const g of guidance) recCounts.set(g.recommendation, (recCounts.get(g.recommendation) ?? 0) + 1);
 const tally = [...recCounts]
   .sort((a, b) => b[1] - a[1])

@@ -62,6 +62,21 @@ jobs:
           PUBLIC_GLITCHTIP_DSN: ${{ secrets.PUBLIC_GLITCHTIP_DSN }}
         run: npm run build
 
+      # --- Tests: nothing deploys unless these pass ---
+      - name: Typecheck
+        working-directory: site
+        run: npm run check
+
+      - name: Install test browsers
+        working-directory: site
+        run: npx playwright install --with-deps chromium firefox webkit
+
+      # axe (WCAG 2 A/AA) on every page, light and dark, in three browsers at three widths;
+      # plus the search-privacy and site-scaffold checks.
+      - name: End-to-end and accessibility tests
+        working-directory: site
+        run: npm run test:e2e
+
       # --- Deploy ---
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3

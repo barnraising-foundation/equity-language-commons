@@ -23,3 +23,7 @@ pnpm-debug.log*
 
 # Pagefind (built into public/ at build time)
 public/pagefind/
+
+# Playwright output
+test-results/
+playwright-report/
