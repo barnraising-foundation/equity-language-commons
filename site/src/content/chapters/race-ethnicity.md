@@ -7,7 +7,7 @@ cross_cutting_principles:
   - title: "Self-identification is primary"
     body: "Every guide in this chapter that addresses an individual identification question lands on the same rule: when an individual's preferred term is known, use it: regardless of what house style would default to. The default is the question of what to do *when* preference isn't known; it never overrides preference when preference is given."
   - title: "Prefer specific identifiers over umbrella terms"
-    body: "The umbrella terms in this chapter (BIPOC, people of color, AAPI, multiracial, Brown, minority) all carry the same caveat across the corpus: use a more specific identifier when one fits. 'Latinx small business owner' over 'BIPOC small business owner'; 'Korean American' over 'AAPI' when the specificity is available; 'Black communities' over 'urban communities' when that's the actual referent."
+    body: "The umbrella terms in this chapter (BIPOC, people of color, AAPI, Brown, minority) all carry the same caveat across the corpus: use a more specific identifier when one fits. 'Latinx small business owner' over 'BIPOC small business owner'; 'Korean American' over 'AAPI' when the specificity is available; 'Black communities' over 'urban communities' when that's the actual referent."
   - title: "Capitalization is political, and not yet settled"
     body: "Black is settled as capital-B across every active style guide in the corpus since June 2020. White divides the corpus: Sierra Club, NGC, and most U.S. news (following AP) lowercase white; NABJ, Washington Post, APA, and DSG capitalize White for symmetry. Brown tracks the same split. Both rules are coherent; both have constituencies. Pick one and document the reasoning."
   - title: "Date matters: old guides aren't wrong, they're earlier"
@@ -43,7 +43,6 @@ term_slugs:
   - "latino"
   - "latinx"
   - "minority"
-  - "multiracial"
   - "negro"
   - "people-of-color"
   - "racism"
@@ -58,7 +57,7 @@ term_slugs:
 
 ## What this chapter covers
 
-This chapter gathers the terms most progressive style guides treat as racial or ethnic identifiers, including umbrella terms (BIPOC, people of color, AAPI, multiracial, Brown, minority), specific-identity terms (Black, African American, Asian, Asian American, Arab, Latinx, Latine, Latino/a, Hispanic, white), subset identities (Chicanx, Afro-Latino), racially-coded euphemisms to avoid (urban, inner-city), non-preferred terms (Caucasian, minority), and the dated descriptor the corpus retired to proper names and historical reference (Negro).
+This chapter gathers the terms most progressive style guides treat as racial or ethnic identifiers, including umbrella terms (BIPOC, people of color, AAPI, Brown, minority), specific-identity terms (Black, African American, Asian, Asian American, Arab, Latinx, Latine, Latino/a, Hispanic, white), subset identities (Chicanx, Afro-Latino), racially-coded euphemisms to avoid (urban, inner-city), non-preferred terms (Caucasian, minority), and the dated descriptor the corpus retired to proper names and historical reference (Negro).
 
 It also carries the **structural vocabulary** the corpus uses to name how race operates: systemic racism and institutional racism (now on separate pages, matching the sources' scale distinction), colonialism, discrimination, and stereotypes, plus the person-first handling of enslavement. These concept terms are usable, standard language: the guides define them to be named, not avoided, and they connect this chapter to the parallel structural concepts (ableism, classism, ageism) elsewhere in the commons.
 

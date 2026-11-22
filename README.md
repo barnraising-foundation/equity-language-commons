@@ -77,7 +77,7 @@ The site also ships with:
 
 | Item | Status |
 |---|---|
-| Indexed commons terms | 139 |
+| Indexed commons terms | 138 |
 | Published chapters | 9 |
 | Source organizations | 37 |
 | Glossary Index | 1,154 primary entries |

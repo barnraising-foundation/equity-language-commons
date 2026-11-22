@@ -732,8 +732,6 @@
 {"page": "minority", "org_slug": "diversity-style-guide", "year": "2023", "check": "V3", "verdict": "OK", "detail": "200 https://www.diversitystyleguide.com/glossary/minority/"}
 {"page": "minority", "org_slug": "racial-equity-tools", "year": "2023", "check": "V1", "verdict": "HUMAN-VERIFIED", "detail": "racial-equity-tools-glossary-2023.md"}
 {"page": "minority", "org_slug": "racial-equity-tools", "year": "2023", "check": "V3", "verdict": "OK", "detail": "200 https://www.racialequitytools.org/glossary"}
-{"page": "multiracial", "org_slug": "diversity-style-guide", "year": "2023", "check": "V1", "verdict": "OK", "detail": "diversity-style-guide-2023-11.md"}
-{"page": "multiracial", "org_slug": "diversity-style-guide", "year": "2023", "check": "V3", "verdict": "OK", "detail": "200 https://www.diversitystyleguide.com/glossary/biracial/"}
 {"page": "muslim", "org_slug": "sierra-club", "year": "2021", "check": "V1", "verdict": "GAPPED", "detail": "sierra-club-equity-language-guide-2021.md :: Don't use geographic descriptors interchangeably with religi"}
 {"page": "muslim", "org_slug": "sierra-club", "year": "2021", "check": "V3", "verdict": "BOT-PROTECTED", "detail": "host blocks scripts; check by hand https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf"}
 {"page": "muslim", "org_slug": "nabj", "year": "2022", "check": "V1", "verdict": "OK", "detail": "nabj-style-guide-2022-10.md"}

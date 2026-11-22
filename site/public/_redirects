@@ -2,3 +2,6 @@
 # Individual term pages at /terms/<slug>/ remain unchanged.
 /terms /glossary/ 301
 /terms/ /glossary/ 301
+# Multiracial fell below the 3-guide bar (2026-11-22); its glossary row holds the verified excerpt.
+/terms/multiracial /glossary/#multiracial 301
+/terms/multiracial/ /glossary/#multiracial 301
