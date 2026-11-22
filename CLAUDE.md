@@ -262,7 +262,7 @@ to frame issues*. Not brand identity (logos/fonts) or general editorial
 
 - `lint-content.py` fails any guidance quote that never names the page's term, slug or an alias (logic: `scripts/lib.py` `off_term_entries`; tests: `python3 scripts/test_term_check.py`). Aliases count in both YAML forms. A legit exception gets `term_check_override: "<reason, 15+ chars>"` on the entry, typically "the source's own entry for this term; the definition doesn't repeat the headword." 97 entries carry one.
 - First run (105 flags) found 6 entries filed under the wrong term, all already on the right page: removed from asian-american, indigenous, ethnicity, multiracial. Multiracial is left with one source (Diversity Style Guide); keep / glossary / wait is Jordan's call.
-- `verify-content.py` V3 now says OK / MOVED / BOT-PROTECTED / DEAD. `www.sierraclub.org` is in `BOT_PROTECTED` (Imperva wall: scripts get a 302 to the same URL, then a 403; the PDF loads in a browser). The report's "Redirected links" lists 8 real moves not yet updated: NCDJ, NLGJA, GCJT (dartcenter → gcjt.org), TJA, NGC, plus three one-offs.
+- `verify-content.py` V3 now says OK / MOVED / BOT-PROTECTED / DEAD. `BOT_PROTECTED` holds `www.sierraclub.org` (Imperva wall: scripts get a 302 to the same URL, then a 403) and `gcjt.org` (Cloudflare challenge, 403); both were checked by hand in a browser on 2026-11-22 and load normally. The 7 redirected guides were updated to their final addresses on 2026-11-22 (NCDJ, NLGJA, GCJT, TJA, NGC, DSG intersex, Words about War). WFP USA stays at `www.wfpusa.org/`: it is the org homepage, not the "Writing with Dignity" article, so the real article address is still to find.
 
 ## Barnraising reskin (branch `elc-reskin`, 2026-11-22)
 

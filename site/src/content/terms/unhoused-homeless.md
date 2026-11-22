@@ -76,7 +76,7 @@ external_references:
   - org: "Trans Journalists Association"
     org_slug: "tja"
     year: 2026
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     references: "Homelessness Reporting Guide: The Homelessness Beat Reporters Collective"
     references_url: "https://www.documentcloud.org/documents/25930326-homelessness-reporting-guide/"
@@ -86,7 +86,7 @@ methodological_context:
   - org: "National Center on Disability and Journalism"
     org_slug: "ncdj"
     year: 2021
-    source_url: "https://ncdj.org/style-guide/"
+    source_url: "https://cronkite.asu.edu/ncdj/disability-language-style-guide"
     local_archive: "source-guides/discovered/ncdj-disability-style-guide-2021.md"
     framework: "person-first vs. identity-first"
     note: "NCDJ formally retired its person-first default in 2021 in favor of 'ask case-by-case.' Scoped to disability, but methodologically the same move DSG applies to unhoused/homeless. Named here as framing, not as a guidance entry."

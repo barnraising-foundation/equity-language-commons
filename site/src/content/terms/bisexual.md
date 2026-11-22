@@ -77,7 +77,7 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "use"
     quote: "bisexual (noun, adj.) No hyphen. As a noun, a person attracted to one's own gender and an additional one or more genders. As an adjective, of or relating to attraction to one's own gender and an additional one or more genders. Does not presume nonmonogamy."

@@ -74,7 +74,7 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "use-with-care"
     quote: "Fear, hatred or dislike of homosexuality, gay men and/or lesbians. … Restrict to relevant usage, such as in quotations, opinions or broad references to the concept. Use LGBTQ+ rights opponents or similar instead of homophobes when describing people who oppose LGBTQ+ people, rights or activism."

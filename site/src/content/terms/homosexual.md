@@ -67,7 +67,7 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "avoid"
     derived_from: []

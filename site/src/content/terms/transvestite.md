@@ -55,7 +55,7 @@ guidance:
     org_slug: "tja"
     year: 2026
     entry_updated: "2023-08-25"
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "avoid"
     derived_from: []

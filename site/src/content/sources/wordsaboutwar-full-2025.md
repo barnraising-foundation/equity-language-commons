@@ -5,7 +5,7 @@ work_title: "Words about War Matter (full)"
 year: 2025
 copyright_holder: "David Vine"
 license: "© David Vine. Guide invites reuse and adaptation with attribution; original linked, not republished."
-source_url: "https://wordsaboutwar.org/"
+source_url: "https://www.wordsaboutwar.org/"
 local_archive: "source-guides/discovered/wordsaboutwar-full-2025.pdf"
 host_posture: "private-mirror-link-out"
 live_status: "live"

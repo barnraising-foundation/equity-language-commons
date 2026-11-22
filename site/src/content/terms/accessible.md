@@ -43,7 +43,7 @@ guidance:
     org_slug: "ncdj"
     year: 2021
     entry_updated: null
-    source_url: "https://ncdj.org/style-guide/"
+    source_url: "https://cronkite.asu.edu/ncdj/disability-language-style-guide"
     local_archive: "source-guides/discovered/ncdj-disability-style-guide-2021.md"
     recommendation: "use"
     derived_from: []

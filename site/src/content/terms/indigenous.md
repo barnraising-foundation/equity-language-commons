@@ -37,7 +37,7 @@ guidance:
     org_slug: "ngc"
     year: 2021
     entry_updated: null
-    source_url: "https://nativegov.org/resources/style-guide/"
+    source_url: "https://nativegov.org/resources/terminology-style-guide/"
     local_archive: "source-guides/Native-Governance-Center-Style-Guide-published-2021-02.pdf"
     recommendation: "use"
     derived_from:
@@ -51,7 +51,7 @@ guidance:
     org_slug: "ngc"
     year: 2021
     entry_updated: null
-    source_url: "https://nativegov.org/resources/style-guide/"
+    source_url: "https://nativegov.org/resources/terminology-style-guide/"
     local_archive: "source-guides/Native-Governance-Center-Style-Guide-published-2021-02.pdf"
     recommendation: "use"
     derived_from:
@@ -130,7 +130,7 @@ guidance:
     org_slug: "gcjt"
     year: 2021
     entry_updated: null
-    source_url: "https://dartcenter.org/resources/style-guide-trauma-informed-journalism"
+    source_url: "https://gcjt.org/resources/gcjt-style-guide-trauma-informed-journalism"
     local_archive: "source-guides/discovered/gcjt-style-guide-trauma-2021.md"
     recommendation: "use"
     derived_from:
@@ -156,7 +156,7 @@ external_references:
   - org: "Trans Journalists Association"
     org_slug: "tja"
     year: 2026
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     references: "Reporting Guides from the Indigenous Journalists Association"
     references_url: "https://najanewsroom.com/reporting-guides/"
@@ -172,7 +172,7 @@ external_references:
   - org: "NLGJA"
     org_slug: "nlgja"
     year: 2025
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     references: "Uses 'Indigenous person in North America' construction within its Two-Spirit entry; no standalone Indigenous guidance."
     references_url: null

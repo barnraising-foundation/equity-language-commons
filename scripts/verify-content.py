@@ -180,6 +180,12 @@ BOT_PROTECTED = {
     # in a browser (checked by hand 2026-11-22); quotes are verified against
     # the local archive copy instead.
     "www.sierraclub.org",
+    # Cloudflare "Just a moment..." challenge (403) for scripts since
+    # 2026-11-22. Checked by hand in a browser 2026-11-22: the guide page
+    # loads (title "GCJT Style Guide for Trauma-Informed Journalism", dated
+    # June 22, 2021) and carries the cited quotes; quotes are also verified
+    # against the local archive copy.
+    "gcjt.org",
 }
 
 

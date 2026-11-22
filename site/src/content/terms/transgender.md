@@ -63,7 +63,7 @@ guidance:
     org_slug: "gcjt"
     year: 2021
     entry_updated: null
-    source_url: "https://dartcenter.org/resources/style-guide-trauma-informed-journalism"
+    source_url: "https://gcjt.org/resources/gcjt-style-guide-trauma-informed-journalism"
     local_archive: "source-guides/discovered/gcjt-style-guide-trauma-2021.md"
     recommendation: "use-with-care"
     quote: "Be careful not to out a source without their consent, and be conscious that some trans people may be out in certain areas of their lives and not others. … When writing about a trans person, don't describe them as 'identifying' with a specific gender. Just say 'is' instead."
@@ -123,7 +123,7 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "use"
     quote: "In news coverage, identify people as transgender only when relevant to the subject matter and if they are widely known or describe themselves as such. Otherwise, refer to trans men as men and trans women as women."
@@ -135,7 +135,7 @@ guidance:
     org_slug: "tja"
     year: 2026
     entry_updated: null
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "use"
     quote: "Someone whose gender is not exclusively the one they were assigned at birth. Used as an adjective, it is a neutral descriptive term, often abbreviated to trans. Do not use transgender as a noun."

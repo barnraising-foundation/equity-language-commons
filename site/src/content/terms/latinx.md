@@ -44,7 +44,7 @@ guidance:
     org_slug: "tja"
     year: 2026
     entry_updated: 2023-08-25
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "use-with-care"
     quote: "Terms used by some as gender-neutral alternatives to Latino or Latina. Some prefer *Latine* — or less commonly, *Latin@* — to *Latinx*. Defer to an individual's use and do not apply it to those who do not self-describe with it."
@@ -69,7 +69,7 @@ guidance:
     org_slug: "ngc"
     year: 2021
     entry_updated: null
-    source_url: "https://nativegov.org/resources/style-guide/"
+    source_url: "https://nativegov.org/resources/terminology-style-guide/"
     local_archive: "source-guides/Native-Governance-Center-Style-Guide-published-2021-02.pdf"
     recommendation: "use"
     quote: "Capitalize other racial and ethnic identifiers, such as Asian and Latinx."

@@ -5,7 +5,7 @@ work_title: "NCDJ Disability Language Style Guide"
 year: 2021
 copyright_holder: "National Center on Disability and Journalism (Arizona State University)"
 license: "© NCDJ. Excerpted under fair use; original linked, not republished."
-source_url: "https://ncdj.org/style-guide/"
+source_url: "https://cronkite.asu.edu/ncdj/disability-language-style-guide"
 local_archive: "source-guides/discovered/ncdj-disability-style-guide-2021.md"
 host_posture: "private-mirror-link-out"
 live_status: "live"

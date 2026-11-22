@@ -5,7 +5,7 @@ work_title: "NLGJA Stylebook on LGBTQ Terminology"
 year: 2025
 copyright_holder: "NLGJA: The Association of LGBTQ+ Journalists"
 license: "© NLGJA. Excerpted under fair use; original linked, not republished."
-source_url: "https://www.nlgja.org/stylebook/"
+source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
 local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
 host_posture: "private-mirror-link-out"
 live_status: "live"

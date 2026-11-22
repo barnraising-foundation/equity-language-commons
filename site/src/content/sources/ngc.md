@@ -5,7 +5,7 @@ work_title: "Native Governance Center Style Guide"
 year: 2021
 copyright_holder: "Native Governance Center"
 license: "© Native Governance Center. Excerpted under fair use; original linked, not republished."
-source_url: "https://nativegov.org/resources/style-guide/"
+source_url: "https://nativegov.org/resources/terminology-style-guide/"
 local_archive: "source-guides/Native-Governance-Center-Style-Guide-published-2021-02.pdf"
 host_posture: "private-mirror-link-out"
 live_status: "live"

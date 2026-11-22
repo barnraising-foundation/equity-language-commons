@@ -75,7 +75,7 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "use-with-care"
     quote: "Originally a pejorative substitute for gay, now reclaimed by some LGBTQ+ people. Use with caution; still offensive when used as an epithet and might be offensive to many LGBTQ+ people regardless of intent. Consider your audience before using queer; explain its meaning if needed."

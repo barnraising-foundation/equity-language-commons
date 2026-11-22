@@ -5,7 +5,7 @@ work_title: "Trans Journalists Association Stylebook"
 year: 2026
 copyright_holder: "Trans Journalists Association"
 license: "© Trans Journalists Association. Excerpted under fair use; original linked, not republished."
-source_url: "https://transjournalists.org/style-guide/"
+source_url: "https://styleguide.transjournalists.org/"
 local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
 host_posture: "private-mirror-link-out"
 live_status: "live"
