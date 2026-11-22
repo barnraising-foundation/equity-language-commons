@@ -199,6 +199,8 @@ const description = data.seo_description ?? (n
     font-size: 3.2rem; font-weight: 500;
     line-height: 1.05; margin: 0 0 0.4rem;
     letter-spacing: -0.01em;
+    /* Long single words (Intersectionality) are wider than a phone screen. */
+    hyphens: auto; overflow-wrap: break-word;
   }
   .pronunciation {
     font-family: "Charter", Georgia, serif;

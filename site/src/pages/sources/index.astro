@@ -79,4 +79,10 @@ const sources = [...grouped.values()]
     border: 1px solid var(--rule, #d8d2c4);
     color: var(--ink-soft, #4a463c);
   }
+  /* Phones: stack the access chips under the source name so long chips can wrap. */
+  @media (max-width: 600px) {
+    .source-row { grid-template-columns: 1fr; gap: 0.5rem; }
+    .posture { align-items: flex-start; text-align: left; }
+    .chip { white-space: normal; }
+  }
 </style>

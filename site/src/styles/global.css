@@ -15,7 +15,7 @@
   --bg-warn: #f6ecd9;
   --ink: #22201c;
   --ink-soft: #5a564e;
-  --ink-muted: #706b62;
+  --ink-muted: #6f6b62; /* darkened from #8a857a for WCAG AA 4.5:1 on --bg-accent */
   --rule: #e5ddce;
   --rule-soft: #efe8d9;
   --accent: #a84c2a;
@@ -73,7 +73,9 @@ body {
 .site-title em { color: var(--accent); font-style: normal; font-weight: 500; }
 .site-nav {
   display: flex;
-  gap: 1.4rem;
+  flex-wrap: wrap;
+  column-gap: 1.4rem;
+  row-gap: 0.4rem;
   font-size: 0.9rem;
   color: var(--ink-soft);
 }
