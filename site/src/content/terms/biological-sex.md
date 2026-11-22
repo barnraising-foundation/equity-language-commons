@@ -20,15 +20,15 @@ guidance:
   - org: "Radical Copyeditor"
     org_slug: "radical-copyeditor"
     year: 2017
-    entry_updated: null
+    entry_updated: 2021-05-18
     source_url: "https://radicalcopyeditor.com/2017/08/31/transgender-style-guide/"
     local_archive: "source-guides/discovered/radicalcopyeditor-trans-style-guide-2017.md"
     recommendation: "avoid"
     derived_from: []
-    quote: "Use \"assigned female/male at birth\" or \"sex assigned at birth.\" Avoid \"natal sex,\" \"biologically female/male,\" or \"born a woman/man.\""
-    quote_loc: "Section 2: Bias-Free Language → Birth assignment language"
-    term_check_override: "Radical Copyeditor's birth-assignment rule; 'biologically female/male' is this page's term in adverb form."
-    paraphrase: "As the earliest entry on the page (2017), Radical Copyeditor sets the replacement the later guides inherit: \"assigned sex at birth\", and notably rejects \"born a woman/man\" alongside the \"biological\" forms, closing off the verb-phrase workaround, not just the adjective."
+    quote: "Avoid language that reduces people to their birth-assigned sex or their (assumed) biology. … Use: birth-assigned sex; sex assigned at birth … Avoid: birth gender; birth sex; natal sex; born a woman; born a man; biologically female; biologically male …"
+    quote_loc: "Section 2, Bias-free and respectful language in reference to transgender people → 2.1"
+    term_check_override: "Radical Copyeditor's rule 2.1 on birth-assignment language; 'biologically female/male' is this page's term in adverb form."
+    paraphrase: "Radical Copyeditor (first published 2017, last revised May 2021) puts \"biologically female/male\" on its avoid list alongside \"natal sex\" and \"born a woman/man.\" That closes off the verb phrase as well as the adjective. Its preferred replacement is \"sex assigned at birth,\" and it allows \"assigned female/male at birth\" with care."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Diversity Style Guide"
     org_slug: "diversity-style-guide"
@@ -76,7 +76,7 @@ audience_notes:
     note: "The corpus rejects \"biological male/female\" and \"biological man/woman\" near-universally, especially when applied to trans people. \"Biological sex\" as a clinical synonym has narrow, contextualized uses; the personal labels do not."
   - audience: "Advocates and internal comms"
     note: "Treat \"biological sex\" as politicized framing when it surfaces in opposition messaging: sources describe it as a branding tool used to imply a person's \"real\" sex is fixed and binary. Self-identification is primary; lead with how a person identifies."
-last_reviewed: 2026-06-05
+last_reviewed: 2026-11-22
 created: 2026-06-05
 contributors:
   - "Jordan Krueger"

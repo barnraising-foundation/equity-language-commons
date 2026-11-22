@@ -155,8 +155,7 @@
 {"page": "bathroom-bill", "org_slug": "dcfpi", "year": "2017", "check": "V1", "verdict": "OK", "detail": "dcfpi-inclusive-language-2017-12.md"}
 {"page": "bathroom-bill", "org_slug": "dcfpi", "year": "2017", "check": "V3", "verdict": "OK", "detail": "200 https://www.dcfpi.org/wp-content/uploads/2017/12/Style-Guide-for-Inclusive-Language_Dec-2017.pdf"}
 {"page": "bathroom-bill", "org_slug": "sumofus", "year": "2016", "check": "V1", "verdict": "OK", "detail": "sumofus-progressive-styleguide-2016.md"}
-{"page": "biological-sex", "org_slug": "radical-copyeditor", "year": "2017", "check": "V1", "verdict": "SUMMARY-ONLY", "detail": "radicalcopyeditor-trans-style-guide-2017.md is a summary, not source text"}
-{"page": "biological-sex", "org_slug": "radical-copyeditor", "year": "2017", "check": "V2", "verdict": "FAIL", "detail": "labeled VERIFIED-ARCHIVED but its archive is a summary"}
+{"page": "biological-sex", "org_slug": "radical-copyeditor", "year": "2017", "check": "V1", "verdict": "OK", "detail": "radicalcopyeditor-trans-style-guide-2017.md"}
 {"page": "biological-sex", "org_slug": "radical-copyeditor", "year": "2017", "check": "V3", "verdict": "OK", "detail": "200 https://radicalcopyeditor.com/2017/08/31/transgender-style-guide/"}
 {"page": "biological-sex", "org_slug": "diversity-style-guide", "year": "2023", "check": "V1", "verdict": "OK", "detail": "diversity-style-guide-2023-11.md"}
 {"page": "biological-sex", "org_slug": "diversity-style-guide", "year": "2023", "check": "V3", "verdict": "OK", "detail": "200 https://www.diversitystyleguide.com/glossary/biological-genderbiological-sex/"}

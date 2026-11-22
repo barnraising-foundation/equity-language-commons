@@ -52,7 +52,8 @@ class SummaryArchives(unittest.TestCase):
     def test_repo_list_names_the_known_summaries(self):
         names = listed_summaries(SUMMARY_LIST)
         self.assertIn("wfpusa-writing-with-dignity-2022-research-summary.md", names)
-        self.assertIn("radicalcopyeditor-trans-style-guide-2017.md", names)
+        self.assertIn("radicalcopyeditor-trans-style-guide-2017-research-summary.md", names)
+        self.assertNotIn("radicalcopyeditor-trans-style-guide-2017.md", names)
         self.assertNotIn("wfpusa-writing-with-dignity-2022.md", names)
 
 

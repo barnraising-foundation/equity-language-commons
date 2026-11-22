@@ -3,6 +3,6 @@
 # any file whose first lines carry "archive_kind: summary". One basename per
 # line, then " | " and why. Inventory 2026-11-22.
 wfpusa-writing-with-dignity-2022-research-summary.md | 2026-04-23 research notes; real article text is wfpusa-writing-with-dignity-2022.md
-radicalcopyeditor-trans-style-guide-2017.md | 2026-04-23 research summary of the blog post; 1 quote (biological-sex) still relies on it, to fix
+radicalcopyeditor-trans-style-guide-2017-research-summary.md | 2026-04-23 research notes; real guide text is radicalcopyeditor-trans-style-guide-2017.md
 radicalcopyeditor-index-2026-04.md | 2026-04-23 index notes for the Top Posts page; no quotes rely on it
 color-of-change-narrative-index-2024.md | 2026-04-23 index notes for the Narrative Power Collection; no quotes rely on it
