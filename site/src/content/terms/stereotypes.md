@@ -21,6 +21,7 @@ guidance:
     derived_from: []
     quote: "The word comes from the ancient Greek for \"fixed impression.\" Walter Lippmann (1889-1974), an American journalist, popularized the word, a printing-press term, as a metaphor for \"a picture in our heads\" that could be true or, more often, false."
     quote_loc: "Glossary entry: stereotypes"
+    term_check_override: "The source's own entry for this term (Glossary entry: stereotypes); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide supplies the definitional anchor: a stereotype is a \"fixed impression,\" Walter Lippmann's metaphor for a picture in our heads that is usually false. The entry establishes the term itself, which the other guides then apply to specific patterns writers are asked to avoid."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Color of Change"

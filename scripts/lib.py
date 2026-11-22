@@ -99,3 +99,66 @@ def normalize_term(raw: str) -> str:
     t = _NON_WORD_TRAIL.sub("", t)
     t = _MULTISPACE.sub(" ", t)
     return t.strip()
+
+
+# ---------- "is this passage about the page's term?" (lint F8) ----------
+
+import unicodedata as _ud
+
+
+def fold_text(s: str) -> str:
+    """Lowercase, strip accents, turn punctuation into spaces. Keeps '@'
+    (Latin@, Chican@) so it cannot fold down to a different word."""
+    s = "".join(c for c in _ud.normalize("NFKD", s) if not _ud.combining(c))
+    s = re.sub(r"[^a-z0-9@]+", " ", s.lower())
+    return s.strip()
+
+
+def term_variants(term: str, slug: str, aliases: list[str]) -> set[str]:
+    """Every name a page answers to: its title, slug and aliases. Titles and
+    aliases written 'A / B' count as both A and B."""
+    out = set()
+    for name in [term, slug.replace("-", " "), *aliases]:
+        for part in [name, *name.split("/")]:
+            f = fold_text(part)
+            if f:
+                out.add(f)
+    return out
+
+
+def passage_mentions(passage: str, variants: set[str]) -> bool:
+    """True when the passage names one of the variants as whole words.
+    Spaces inside a variant are optional ('two spirit' matches 'Two-Spirit'
+    and 'twospirit'); a plural -s/-es on any word is allowed ('persons with
+    a disability'). YAML escapes (\\n, \\") are decoded first."""
+    hay = fold_text(passage.replace("\\n", " ").replace('\\"', '"'))
+    for v in variants:
+        pat = r"(?:s|es)? ?".join(re.escape(w) for w in v.split())
+        if re.search(rf"(?<![a-z0-9@]){pat}(?:s|es)?(?![a-z0-9@])", hay):
+            return True
+    return False
+
+
+def off_term_entries(text: str, slug: str) -> list[tuple[str, str, str]]:
+    """Lint F8 for one term page. Returns (org, problem, quote) for each
+    guidance entry whose quote never names the page's term or an alias and
+    has no term_check_override reason of 15+ characters."""
+    fm = text.split("\n---\n")[0]
+    tm = re.search(r'^term:\s*"(.*)"', fm, re.M)
+    am = re.search(r"^aliases:\n((?:[ \t]+-[ \t]+.*\n)+)", fm + "\n", re.M)
+    aliases = ([a.strip().strip("\"'") for a in re.findall(r"-\s+(.*)", am.group(1))]
+               if am else [])
+    variants = term_variants(tm.group(1) if tm else "", slug, aliases)
+    out = []
+    for entry in re.split(r"\n  - org:", "\n" + fm)[1:]:
+        qm = re.search(r'^    quote:\s*"((?:[^"\\]|\\.)*)"', entry, re.M | re.S)
+        if not qm or passage_mentions(qm.group(1), variants):
+            continue
+        ov = re.search(r'^    term_check_override:\s*"(.*)"', entry, re.M)
+        if ov and len(ov.group(1).strip()) >= 15:
+            continue
+        org = entry.splitlines()[0].strip().strip('"')
+        problem = ("override reason too short" if ov
+                   else "quote never names the term or an alias")
+        out.append((org, problem, qm.group(1)))
+    return out

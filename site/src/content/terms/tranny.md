@@ -51,6 +51,7 @@ guidance:
     derived_from: []
     quote: "Often a pejorative term for a transgender person, it is now being reclaimed by some transgender people. Offensive when used as an epithet and should be avoided except in quotes or as someone's self-identified term."
     quote_loc: "Glossary entry, \"tranny\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'tranny'); the definition doesn't repeat the headword."
     paraphrase: "Where DCFPI and SumOfUs only list the word and NLGJA states a bare prohibition, DSG is the source that spells out the full structure the page turns on: pejorative as an epithet, but reclaimed inside the community, with exactly two carve-outs: direct quotation and a person's own self-identified use. Reclamation is internal; it never licenses an outsider."
     confidence: "VERIFIED-ARCHIVED"
   - org: "NLGJA: The Association of LGBTQ+ Journalists"
@@ -63,6 +64,7 @@ guidance:
     derived_from: []
     quote: "Do not use this derogatory slang for a transgender person."
     quote_loc: "Stylebook entry, \"tranny\""
+    term_check_override: "The source's own entry for this term (Stylebook entry, 'tranny'); the definition doesn't repeat the headword."
     paraphrase: "NLGJA's dedicated entry directs writers not to use \"tranny,\" calling it derogatory slang for a transgender person and cross-referencing its \"slang\" and \"slurs\" entries. The slurs entry allows such terms only rarely: in quotations with a compelling reason, or when subjects use them for themselves."
     confidence: "VERIFIED-ARCHIVED"
   - org: "SumOfUs"

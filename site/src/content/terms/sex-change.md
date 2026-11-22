@@ -48,6 +48,7 @@ guidance:
     derived_from: []
     quote: "Avoid this obsolete term in favor of gender transition or gender affirmation."
     quote_loc: "\"sex change\" entry"
+    term_check_override: "The source's own entry for this term ('sex change' entry); the definition doesn't repeat the headword."
     paraphrase: "NLGJA's stylebook gives \"sex change\" its own entry calling it an obsolete term, and points writers to \"gender transition\" or \"gender affirmation\" instead. The stylebook elsewhere cautions against overemphasizing surgery in describing a transition."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Trans Journalists Association"
@@ -72,6 +73,7 @@ guidance:
     derived_from: []
     quote: "Avoid this antiquated term. See gender transition, sex reassignment."
     quote_loc: "Glossary entry, \"sex change\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'sex change'); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide's \"sex change\" entry calls it an antiquated term to avoid, cross-referencing \"gender transition\" and \"sex reassignment.\" Its gender-transition and sex-reassignment-surgery entries similarly warn against overemphasizing surgery and repeat the instruction to avoid \"sex change.\""
     confidence: "VERIFIED-ARCHIVED"
   - org: "SumOfUs"

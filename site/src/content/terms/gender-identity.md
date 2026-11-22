@@ -27,6 +27,7 @@ guidance:
     derived_from: []
     quote: "Only refer to an individual's gender if it's pertinent to a story. Seek permission from sources when publishing details about gender if doing so could result in repercussions for that person."
     quote_loc: "Gender Identity entry"
+    term_check_override: "Sits under GCJT's 'Gender Identity' entry."
     paraphrase: "GCJT defines gender identity as how people feel about and present their gender, which may align with or differ from sex assigned at birth, and pairs the definition with two trauma-informed rules: mention gender only when pertinent, and seek consent before publishing gender details that could put a source at risk."
     confidence: "VERIFIED-ARCHIVED"
   - org: "American Psychological Association"

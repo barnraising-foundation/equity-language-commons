@@ -41,6 +41,7 @@ guidance:
     derived_from: []
     quote: "These words were once commonly used to describe people with mental illness but are now considered offensive. … Do not use these words, particularly when reporting on mental illness, unless they are part of a quote that is essential to the story."
     quote_loc: "\"Crazy/loony/mad/psycho/nuts/deranged\" entry, Background + NCDJ Recommendation"
+    term_check_override: "The source's own entry for this term ('Crazy/loony/mad/psycho/nuts/deranged' entry, Background + NCDJ Recommendation); the definition doesn't repeat the headword."
     paraphrase: "NCDJ: the chapter's anchor source: groups \"crazy,\" \"loony,\" \"mad,\" \"psycho,\" \"nuts,\" and \"deranged\" as former descriptions of people with mental illness that are now offensive, and advises against using them, particularly in mental-illness reporting, except in an essential quote."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Sierra Club"

@@ -23,6 +23,7 @@ guidance:
     derived_from: []
     quote: "The belief that sex is binary and that sex determines gender (Hyde et al., 2019)… Empirical evidence affirms that gender is a nonbinary spectrum (Hyde et al., 2019). Inclusive language should reflect and respect gender diversity."
     quote_loc: "Definitions entry: gender/sex binary"
+    term_check_override: "The source's own entry for this term (Definitions entry: gender/sex binary); the definition doesn't repeat the headword."
     paraphrase: "Alone among the four sources here, APA does not stop at describing the binary as a belief: it asserts the empirical evidence contradicts it, citing Hyde et al. (2019). That moves the entry from \"a system some contest\" to \"a claim the science rejects,\" which is why APA's marking carries more prescriptive weight than the journalism guides' descriptive framings."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Diversity Style Guide"
@@ -35,6 +36,7 @@ guidance:
     derived_from: []
     quote: "The assumption that gender is binary -- that is, that there are two and only two genders -- male and female -- which are distinct and disconnected. Many have come to see this as a false dichotomy, given the existence of intersex, transgender people and agender people."
     quote_loc: "Glossary entry: gender binary"
+    term_check_override: "The source's own entry for this term (Glossary entry: gender binary); the definition doesn't repeat the headword."
     paraphrase: "DSG's register is descriptive, not evidentiary: it names the binary an \"assumption\" and reports that \"many have come to see\" it as a false dichotomy, attributing the critique to others rather than asserting it. The intersex, transgender, and agender examples it cites are the standing counterexamples to the two-and-only-two claim."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Human Rights Campaign"
@@ -47,6 +49,7 @@ guidance:
     derived_from: []
     quote: "A system in which gender is constructed into two strict categories of male or female …"
     quote_loc: "Glossary entry: Gender binary"
+    term_check_override: "The source's own entry for this term (Glossary entry: Gender binary); the definition doesn't repeat the headword."
     paraphrase: "HRC describes the gender binary as a system of two strict categories, male and female, in which gender identity, expression, and roles are expected to align with sex assigned at birth."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Trans Journalists Association"
@@ -59,6 +62,7 @@ guidance:
     derived_from: []
     quote: "A cultural and societal classification system that sorts everyone into a male/female binary based on sex assigned at birth and equates male sex with masculinity and female sex with femininity."
     quote_loc: "Glossary entry: gender binary (n.)"
+    term_check_override: "The source's own entry for this term (Glossary entry: gender binary (n.)); the definition doesn't repeat the headword."
     paraphrase: "TJA's definition is the one that names the mechanism the others leave implicit: the binary doesn't just sort people, it equates male sex with masculinity and female sex with femininity. That added clause is what makes the term analytic rather than descriptive: it identifies the rule the system enforces, not just the two boxes."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

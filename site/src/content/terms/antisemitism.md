@@ -54,6 +54,7 @@ guidance:
     derived_from: []
     quote: "A prejudice against people of Jewish heritage. It has inspired the Holocaust, physical abuse, slander, economic and social discrimination, vandalism and other crimes. … The unhyphenated spelling is favored by many scholars and institutions, including the World Jewish Congress, the Anti-Defamation League and the U.S. Holocaust Memorial Museum."
     quote_loc: "Glossary entry, \"antisemitism\" (updated November 2023)"
+    term_check_override: "The source's own entry for this term (Glossary entry, 'antisemitism' (updated November 2023)); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide defines antisemitism as prejudice against people of Jewish heritage and traces the spelling shift from \"anti-Semitism\" to \"antisemitism\" that AP, the New York Times, and other organizations adopted in the early 2020s, noting the unhyphenated form is favored by the ADL, the World Jewish Congress, and the U.S. Holocaust Memorial Museum."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

@@ -21,6 +21,7 @@ guidance:
     derived_from: []
     quote: "When referring to a person who was enslaved, we should say \"enslaved person\" rather than \"slave.\" … Referring to someone as a \"slave\" diminishes their humanity and fails to place the agency for their enslavement where it belongs: with the people who enslaved them."
     quote_loc: "Whitewashing History → Slavery, p. 21"
+    term_check_override: "Sierra Club's Slavery section; 'slave' and 'enslaved person' are the forms this page weighs."
     paraphrase: "Sierra Club's central rule is person-first: say \"enslaved person\" rather than \"slave,\" because the noun form reduces a person to a condition and erases the agency of those who enslaved them. Its companion list extends the principle: \"enslavers\" over \"slaveholders,\" \"fugitives from slavery\" over \"runaway slaves,\" \"born into slavery\" over \"born a slave.\""
     confidence: "VERIFIED-ARCHIVED"
   - org: "American Psychological Association"
@@ -33,6 +34,7 @@ guidance:
     derived_from: []
     quote: "slave / person who is/was enslaved … For more information on person-first and identity-first language, please refer to the APA bias-free language guidelines for writing about disability."
     quote_loc: "Person-first vs. dehumanizing language table, p. 10"
+    term_check_override: "APA's slave / person who was enslaved row; those are the forms this page weighs."
     paraphrase: "APA places \"slave\" in its table of dehumanizing terms paired with the preferred person-first form, \"person who is/was enslaved\": alongside parallel pairs like \"prisoner\"/\"person who is incarcerated.\" The guidance treats the noun as a label to revise rather than a word to ban outright, and points to its broader person-first guidelines."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Diversity Style Guide"

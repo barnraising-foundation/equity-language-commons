@@ -34,6 +34,7 @@ guidance:
     derived_from: []
     quote: "A social construct that divides people into smaller social groups based on characteristics such as shared sense of group membership, values, behavioral patterns, language, political and economic interests, history, and ancestral geographical base."
     quote_loc: "Glossary entry: Ethnicity"
+    term_check_override: "The source's own entry for this term (Glossary entry: Ethnicity); the definition doesn't repeat the headword."
     paraphrase: "Racial Equity Tools, drawing on Adams, Bell, and Griffin's Teaching for Diversity and Social Justice, defines ethnicity as a social construct rooted in shared culture, language, history, and ancestry: the cleanest statement of the distinction the page turns on, where ethnicity describes a cultural grouping rather than a racialized category."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Global Center for Journalism & Trauma"
@@ -47,20 +48,7 @@ guidance:
     quote: "Include references to an individual's race or ethnicity only when it's relevant to the story. … When someone's race or ethnicity is relevant, avoid broad terms such as \"minority\". Instead, ask your source how they would prefer to be identified…"
     quote_loc: "Race and Ethnicity section"
     paraphrase: "The Global Center for Journalism & Trauma pairs the relevance test with self-identification: invoke ethnicity only when it matters, then drop catch-all terms like \"minority\" and ask the source how they prefer to be described, being as specific as possible."
-    confidence: "VERIFIED-ARCHIVED"
-  - org: "Annie E. Casey Foundation"
-    org_slug: "aecf"
-    year: 2013
-    entry_updated: null
-    source_url: null
-    local_archive: "source-guides/CaseyStyleManualComplete.pdf"
-    recommendation: "use"
-    derived_from: []
-    quote: "For nouns: African American, Asian American, black, Hispanic, Latino, Native American, non-Hispanic white, white (do not use Caucasian)"
-    quote_loc: "Race and Ethnicity section"
-    paraphrase: "The Annie E. Casey Foundation's manual lists preferred noun and adjective forms for racial and ethnic groups and rejects \"Caucasian.\" Written in 2013, it lowercases \"black\" and \"white,\" pre-dating the 2020 capitalization consensus that many guides have since adopted."
-    confidence: "VERIFIED-ARCHIVED"
-  - org: "Sierra Club"
+    confidence: "VERIFIED-ARCHIVED"  - org: "Sierra Club"
     org_slug: "sierra-club"
     year: 2021
     entry_updated: null
@@ -105,8 +93,8 @@ audience_notes:
   - audience: "Communicators working across race and ethnicity"
     note: "the two are not interchangeable. \"African American\" is an ethnicity; \"Black\" is a racial category. The same person may be described by both, but the words mean different things."
   - audience: "Anyone quoting older guides"
-    note: "a guide's capitalization of \"black\"/\"white\" signals its era. The 2013 Casey manual lowercases both, pre-dating the 2020 shift toward capital \"Black.\" Check the publication date before adopting a capitalization rule from any single source."
-last_reviewed: 2026-06-05
+    note: "a guide's capitalization of \"black\"/\"white\" signals its era. The Annie E. Casey Foundation's 2013 manual lowercases both, pre-dating the 2020 shift toward capital \"Black.\" Check the publication date before adopting a capitalization rule from any single source."
+last_reviewed: 2026-11-22
 created: 2026-06-05
 contributors:
   - "Jordan Krueger"
@@ -114,8 +102,8 @@ contributors:
 
 ## Synthesis
 
-Across these seven sources, ethnicity is treated as a cultural grouping distinct from race. Racial Equity Tools states it plainly: a social construct that sorts people by shared group membership, values, language, history, and ancestral geography. The American Psychological Association draws the line concretely. "African American" names an ethnicity, "Black" names a racial category, so the same person can be described by both terms while the words mean different things. That distinction is the page's spine.
+Across these six sources, ethnicity is treated as a cultural grouping distinct from race. Racial Equity Tools states it plainly: a social construct that sorts people by shared group membership, values, language, history, and ancestral geography. The American Psychological Association draws the line concretely. "African American" names an ethnicity, "Black" names a racial category, so the same person can be described by both terms while the words mean different things. That distinction is the page's spine.
 
 On usage, the sources converge on two rules. The first is restraint: mention a person's ethnicity only when it is relevant to the story. The Diversity Style Guide and the National Association of Black Journalists state this in nearly identical language. Both extend the same standard to sexual orientation and religion, and both reserve race and ethnicity for cases where they genuinely bear on the news. The Global Center for Journalism & Trauma says the same. The second rule is self-identification: when ethnicity is relevant, ask the person or group how they identify rather than assigning a label. GCJT and Sierra Club both make this explicit, and GCJT adds that broad catch-alls like "minority" should give way to the specific term a source prefers.
 
-The sources split along the definitional-versus-journalistic axis rather than in disagreement. Racial Equity Tools and APA supply the conceptual distinction; the Diversity Style Guide, NABJ, GCJT, and Sierra Club supply the editorial discipline for applying it. The Casey manual sits slightly apart as a list of preferred group terms, useful for the forms it endorses ("do not use Caucasian") and a reminder that capitalization conventions are time-stamped: its 2013 lowercase "black" and "white" pre-date the 2020 capitalization consensus. A communicator can hold all of it at once: ethnicity is cultural, not racial; raise it only when it matters; and let the person's own self-description settle the term.
+The sources split along the definitional-versus-journalistic axis rather than in disagreement. Racial Equity Tools and APA supply the conceptual distinction; the Diversity Style Guide, NABJ, GCJT, and Sierra Club supply the editorial discipline for applying it. A communicator can hold all of it at once: ethnicity is cultural, not racial; raise it only when it matters; and let the person's own self-description settle the term.

@@ -64,6 +64,7 @@ guidance:
     derived_from: []
     quote: "Avoid: although some disability activists have reclaimed the terms, to ensure respect, allies and those without disabilities should not use them out of respect"
     quote_loc: "Terms to Avoid → Disability table, \"Cripple/Crip\" row"
+    term_check_override: "The source's own entry for this term (Terms to Avoid → Disability table, 'Cripple/Crip' row); the definition doesn't repeat the headword."
     paraphrase: "The Movement Strategy Center lists \"Cripple/Crip\" in its Disability avoid table but qualifies the entry: some disability activists have reclaimed the terms, and the caution is specifically for allies and people without disabilities, who should not use them."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

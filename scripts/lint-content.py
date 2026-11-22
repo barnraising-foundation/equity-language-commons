@@ -11,6 +11,10 @@ Checks (FAIL — exit 1):
   F4  `stub: true` on a page whose Synthesis section has real prose
   F6  internal markdown links (/terms/..., /chapters/..., /sources/...) that
       don't resolve to a content file
+  F8  a guidance entry's quote doesn't name the page's term, slug or any of
+      its aliases (catches entries filed under the wrong term). A real
+      exception gets `term_check_override: "<reason>"` on that entry, e.g.
+      the passage sits under the term's own heading in the source.
 
 Checks (WARN — exit 0 unless --strict):
   W1  related_terms slug that is neither a page, a page alias, nor a
@@ -39,6 +43,9 @@ import json
 import os
 import re
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from lib import off_term_entries  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TERMS = os.path.join(ROOT, "site/src/content/terms")
@@ -142,6 +149,10 @@ for path in sorted(all_content):
 
     if not is_term:
         continue
+
+    # F8 — each quote must name the page's term (or a declared alias)
+    for org, problem, quote in off_term_entries(text, os.path.basename(path)[:-3]):
+        fails.append(f"F8 {name} ({org}): {problem}: {quote[:70]}")
 
     # W3 — categories should match chapter slugs (vestigial field, keep tidy)
     cat_block = re.search(r"^categories:\n((?:  - \"[^\"]+\"\n)+)", fm, re.M)

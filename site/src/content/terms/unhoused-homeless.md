@@ -44,6 +44,7 @@ guidance:
     recommendation: "avoid"
     quote: "Consider whether terms and phrasing are crass, inaccurate, or may reinforce stigma, implying criminalization or invoking fear (bum, indigent, vagrant, beggar) and take the time to re-word or frame the issue with adequate context to go against those patterns."
     quote_loc: "p. 21, Housing/Space: Specific Recommendations"
+    term_check_override: "SumOfUs Housing/Space recommendations; the listed words (bum, vagrant ...) are crass terms for unhoused people."
     paraphrase: "SumOfUs names four stigmatizing or criminalizing terms as avoided: bum, indigent, vagrant, beggar. The guidance is framed as anti-criminalization (not only politeness): these words carry legal and enforcement connotations and cue readers to treat people experiencing homelessness as a public-order problem rather than a policy failure."
     confidence: "VERIFIED-ARCHIVED"
 

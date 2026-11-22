@@ -42,6 +42,7 @@ guidance:
     derived_from: []
     quote: "“Disabled people” is an example of identity-first language (in contrast to people-first language). … NCDJ Recommendation: Ask the disabled person or disability organizational spokesperson about their preferred terminology. Conforms to AP style, which adds that in describing groups of people, or when individual preferences cannot be determined, use person-first language."
     quote_loc: "Entry: Disabled people/people with disabilities"
+    term_check_override: "The source's own entry for this term (Entry: Disabled people/people with disabilities); the definition doesn't repeat the headword."
     paraphrase: "NCDJ: the anchor source: treats people-first (“people with disabilities”) and identity-first (“disabled people”) as both legitimate, with the individual's stated preference controlling. Its default when preference is unknown follows AP: use person-first language for groups. So people with disabilities is the safe default, but never an override of how a person describes themselves."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Sierra Club"

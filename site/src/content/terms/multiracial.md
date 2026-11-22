@@ -33,20 +33,8 @@ guidance:
     recommendation: "use"
     quote: "Biracial refers to people of two races; multiracial refers to people of two or more racial backgrounds. Preferred terms include multiracial, biracial, multiethnic, polyethnic. Use mixed and mixed-race with caution as some people find these terms offensive; however, others embrace them."
     quote_loc: "biracial, multiracial, mixed-race, two or more races entry (lines 616–619 in archived markdown)"
-    paraphrase: "DSG is the only source on the page that operationalizes the cluster: Casey 2013 simply omits it. The \"use with care\" flag on \"mixed\" / \"mixed-race\" turns on a genuine split: a real constituency claims them as self-identification (the 2010s mixed movement) while others read them as dismissive, so the terms are fine when someone chooses them but not a safe default for unknown-preference copy."
+    paraphrase: "DSG is the only source on this page. The \"use with care\" flag on \"mixed\" / \"mixed-race\" turns on a genuine split: a real constituency claims them as self-identification (the 2010s mixed movement) while others read them as dismissive, so the terms are fine when someone chooses them but not a safe default for unknown-preference copy."
     confidence: "VERIFIED"
-
-  - org: "Annie E. Casey Foundation"
-    org_slug: "aecf"
-    year: 2013
-    entry_updated: null
-    source_url: null
-    local_archive: "source-guides/CaseyStyleManualComplete.pdf"
-    recommendation: "use"
-    quote: "For nouns: African American, Asian American, black, Hispanic, Latino, Native American, non-Hispanic white, white (do not use Caucasian) …"
-    quote_loc: "p. 14, Race and Ethnicity"
-    paraphrase: "Casey 2013 does not list multiracial or biracial in the approved-nouns list. Notable absence: the rapid growth of the multiracial U.S. population through the 2010s: Census 2020 found that multiracial Americans grew 276% over the prior decade: makes Casey's list feel incomplete by 2026 standards. The omission is a date marker, not an objection."
-    confidence: "VERIFIED-ARCHIVED"
 
 context_data:
   - label: "U.S. Census 2020 multiracial growth"
@@ -71,7 +59,7 @@ audience_notes:
   - audience: "Hyphenation"
     note: "Biracial and multiracial are written without hyphens. Mixed-race takes a hyphen when used as an adjective ('mixed-race family') and typically also as a noun ('mixed-race'). DSG and most contemporary U.S. guides converge on this."
 
-last_reviewed: 2026-05-16
+last_reviewed: 2026-11-22
 created: 2026-05-16
 contributors:
   - "Jordan Krueger"
@@ -79,7 +67,7 @@ contributors:
 
 ## Synthesis
 
-The multiracial cluster has **grown fastest in the corpus** since the 2013 baseline. Casey 2013's omission of multiracial from its approved-nouns list is a date marker: the [2010 Census counted 9 million](/sources/us-census-bureau/) multiracial Americans, treated then as a small edge case. By 2020 the Census counted 33.8 million, a 276% increase, though the Bureau attributes much of that jump to improved question design and coding rather than demographic change alone. The umbrella now applies to a population larger than several individual racial categories.
+The multiracial cluster has **grown fastest in the corpus** since the 2013 baseline. The Annie E. Casey Foundation's 2013 list of approved nouns leaves multiracial out. That gap is a date marker: the [2010 Census counted 9 million](/sources/us-census-bureau/) multiracial Americans, treated then as a small edge case. By 2020 the Census counted 33.8 million, a 276% increase, though the Bureau attributes much of that jump to improved question design and coding rather than demographic change alone. The umbrella now applies to a population larger than several individual racial categories.
 
 DSG gives the operational ranking: **multiracial, biracial, multiethnic, polyethnic are all preferred; mixed and mixed-race are use-with-care.** Biracial denotes two races specifically; multiracial covers two or more. 'Mixed' and 'mixed-race' have a real constituency that embraces them as self-identification (the 2010s 'mixed' movement, several mixed-identity organizations), and a real constituency that finds them dismissive, so both are acceptable when someone self-identifies that way, but neither is the safe default for unknown-preference contexts.
 

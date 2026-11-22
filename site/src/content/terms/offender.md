@@ -75,6 +75,7 @@ guidance:
     derived_from: []
     quote: "Avoid these terms when referring to a person who has been convicted of a crime, because it defines or labels people based on the crime. Instead, use people-first language. The Marshall Project … recommends using specific language that avoids labeling or dehumanizing people."
     quote_loc: "Glossary entry, “felon, offender”"
+    term_check_override: "The source's own entry for this term (Glossary entry, 'felon, offender'); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide treats \"offender\" and \"felon\" in a single entry, advising against both because they label people by their crime, and pointing to the Marshall Project's specific, people-first constructions (e.g., \"John Doe is registered as a sex offender in Iowa\")."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

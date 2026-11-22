@@ -39,6 +39,7 @@ guidance:
     derived_from: []
     quote: "Sometimes it is unavoidable to cite language that is problematic but which is officially sanctioned by an institutional body like the US government … Where possible, try to find language that circumvents the problematic phrasing, or acknowledge its harmful history."
     quote_loc: "General Best Practices, citing institutional language"
+    term_check_override: "The ellipsis skips this sentence's own example in the source: land the EPA calls 'Indian country'."
     paraphrase: "Sierra Club treats “Indian country” as institutionally sanctioned terminology: the term the EPA uses for land: that is sometimes unavoidable to cite, alongside a parallel example of citing an action by the Bureau of Indian Affairs. Where it must appear, the guide asks writers to find language that circumvents it or to acknowledge its history: for example, framing it as land the EPA refers to as ‘Indian Country.’"
     confidence: "VERIFIED-ARCHIVED"
   - org: "Diversity Style Guide"

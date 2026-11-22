@@ -54,6 +54,7 @@ guidance:
     derived_from: []
     quote: "The ideological belief that biological and cultural Whiteness is superior, as well as normal and healthy, is a pervasive ideology that continues to polarize the United States and undergird racism …"
     quote_loc: "Glossary: White supremacy (p. 28)"
+    term_check_override: "The source's own entry for this term (Glossary: White supremacy (p. 28)); the definition doesn't repeat the headword."
     paraphrase: "APA carries a dedicated \"White supremacy\" glossary entry defining it as the pervasive ideological belief that biological and cultural Whiteness is superior, normal, and healthy: an ideology that undergirds racism. It cross-references white privilege, and elsewhere defines structural racism as the laws, policies, and practices across institutions that \"maintain White supremacy,\" placing the term at the center of its structural vocabulary."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Sierra Club"
@@ -78,6 +79,7 @@ guidance:
     derived_from: []
     quote: "Believes white people are superior and thus should have wealth, social status, power, and privileges to dominate other races. Rooted in the now-discredited doctrine of scientific racism …"
     quote_loc: "Part I: Language Guide, Definitions → White supremacist"
+    term_check_override: "The source's own entry for this term (Part I: Language Guide, Definitions → White supremacist); the definition doesn't repeat the headword."
     paraphrase: "Color of Change's protest-reporting guide defines the person-label \"white supremacist\": one who believes white people are superior and should dominate other races, rooted in discredited scientific racism, and including the Ku Klux Klan, neo-Confederates, and neo-Nazis. It sits alongside related definitions (white nationalist, hate group, extremism) and is aimed at reporters describing groups accurately rather than by what those groups call themselves."
     confidence: "VERIFIED-ARCHIVED"
   - org: "SumOfUs"

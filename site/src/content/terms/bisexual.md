@@ -69,6 +69,7 @@ guidance:
     recommendation: "use"
     quote: "A person emotionally, romantically or sexually attracted to more than one gender, though not necessarily simultaneously, in the same way or to the same degree …"
     quote_loc: "Glossary, Bisexual entry"
+    term_check_override: "The source's own entry for this term (Glossary, Bisexual entry); the definition doesn't repeat the headword."
     paraphrase: "HRC defines bisexual as attraction to more than one gender, and notes the attraction can vary in form and degree: same person, different periods of life, different intensities. The companion Biphobia entry names 'the fear and hatred of, or discomfort with, people who love and are sexually attracted to more than one gender,' framing bisexual erasure as its own form of prejudice distinct from homophobia."
     confidence: "VERIFIED-ARCHIVED"
 

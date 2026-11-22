@@ -36,6 +36,7 @@ guidance:
     derived_from: ["religion"]
     quote: "A religious and political organization formed in 1930 by Wallace Fard Muhammad with the stated aim of \"resurrecting\" the spiritual, mental, social and economic condition of Black people in America and the world. Its tenets differ markedly from those of traditional Islam."
     quote_loc: "Glossary entry, \"Nation of Islam\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'Nation of Islam'); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide treats the Nation of Islam as a proper-noun organization name and stresses that its tenets differ markedly from traditional Islam. It directs writers to call adherents \"members of the Nation of Islam,\" notes that \"Black Muslim\" is now considered derogatory and should be avoided, and cross-references its Islam entry."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Religion News Association"

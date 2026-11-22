@@ -65,6 +65,7 @@ guidance:
     derived_from: []
     quote: "Prejudiced thoughts, attitudes and/or discriminatory actions based on differences in physical, mental and/or emotional ability. … It may also be referred to as disability discrimination, ablecentrism or disability oppression."
     quote_loc: "Ableism glossary entry"
+    term_check_override: "The source's own entry for this term (Ableism glossary entry); the definition doesn't repeat the headword."
     paraphrase: "DSG is the source that pitches ableism at the interpersonal register: \"prejudiced thoughts, attitudes\" and discriminatory actions: rather than as a system, which is what distinguishes it from RET's and SumOfUs's structural definitions on this page. Its full entry extends those actions into concrete arenas (denial of access, housing, employment) and supplies the near-synonyms other guides omit: disability discrimination, ablecentrism, disability oppression."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Racial Equity Tools"
@@ -77,6 +78,7 @@ guidance:
     derived_from: []
     quote: "The system of oppression that disadvantages people with disabilities and advantages people who do not currently have disabilities. Like other forms of oppression, it functions on individual, institutional, and cultural levels."
     quote_loc: "Ableism glossary entry"
+    term_check_override: "The source's own entry for this term (Ableism glossary entry); the definition doesn't repeat the headword."
     paraphrase: "Racial Equity Tools, drawing on Teaching for Diversity and Social Justice, defines ableism as a system of oppression operating at individual, institutional, and cultural levels: framing it not merely as discrimination against people with disabilities but as the interaction of structures, norms, and beliefs that maintains the status quo."
     confidence: "VERIFIED-ARCHIVED"
   - org: "American Psychological Association"
@@ -89,6 +91,7 @@ guidance:
     derived_from: []
     quote: "Stereotyping, prejudicial attitudes, discriminatory behavior, and social oppression toward people with disabilities to inhibit their rights and well-being. …"
     quote_loc: "Disability glossary, ableism entry"
+    term_check_override: "The source's own entry for this term (Disability glossary, ableism entry); the definition doesn't repeat the headword."
     paraphrase: "APA's second edition defines ableism in its disability glossary as stereotyping, prejudicial attitudes, discriminatory behavior, and social oppression toward people with disabilities. It places the concept within the shift from a medical, deficit-based model of disability to a social model, and: in its prejudice entry: parallels ableism with racism, sexism, and ageism as prejudice based on a marginalized status."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

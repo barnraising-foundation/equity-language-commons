@@ -28,6 +28,7 @@ guidance:
     recommendation: "use"
     quote: "Be sure to ask interview subjects and spokespeople how they prefer to be referred to, and note that these terms are not interchangeable, particularly for recent immigrants from African countries living in the U.S."
     quote_loc: "p. 12, Racial and Ethnic Identity → Preferred Terms for Racial Identity (Black and/or African American)"
+    term_check_override: "Sits under Sierra Club's 'Black and/or African American' heading (p. 12); 'these terms' means Black and African American."
     paraphrase: "Sierra Club groups African American and Black under one entry but explicitly names the non-interchangeability for recent African immigrants. The 'ask if possible' rule applies; the section as a whole treats the choice between the two as a self-identification question rather than a stylistic preference."
     confidence: "VERIFIED-ARCHIVED"
 

@@ -60,6 +60,7 @@ guidance:
     derived_from: []
     quote: "When writing about asylum seekers who are transgender or otherwise gender-expansive, make sure to ask about gendered language (whether pronouns or titles, etc.) as well as what term they use to describe themselves…"
     quote_loc: "Reporting on asylum seekers or refugees"
+    term_check_override: "Sits under TJA's 'Reporting on asylum seekers or refugees' section."
     paraphrase: "The Trans Journalists Association does not object to 'refugee' but adds a self-identification and safety layer when reporting on trans or gender-expansive refugees and asylum seekers: ask which terms and gendered language a person uses for themselves, recognize that language varies across cultures, and protect identifying details that could jeopardize an asylum claim or endanger the person's community back home."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

@@ -43,6 +43,7 @@ guidance:
     derived_from: []
     quote: "The institutional policies may never mention any racial group, but their effect is to create advantages for whites and oppression and disadvantage for people from groups classified as people of color."
     quote_loc: "Glossary: Institutional Racism"
+    term_check_override: "RET's Institutional Racism entry; institutional racism is a declared alias of this page."
     paraphrase: "Racial Equity Tools defines institutional racism through outcomes rather than intent: policies that never name a racial group but still produce advantage for white people and disadvantage for people of color. Its companion \"Racist Policies\" entry adds that \"structural racism\" and \"systemic racism\" name the same phenomenon: \"Racism itself is institutional, structural, and systemic.\""
     confidence: "VERIFIED-ARCHIVED"
   - org: "Diversity Style Guide"

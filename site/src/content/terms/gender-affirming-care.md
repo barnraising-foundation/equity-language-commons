@@ -38,6 +38,7 @@ guidance:
     derived_from: []
     quote: "Refers to health treatments, such as counseling, puberty blockers, hormones and surgery, that help align traits of a person's gender expression…with their gender identity.…it is the phrase used by leading medical groups, including the American Medical Association and the American Academy of Pediatrics."
     quote_loc: "Glossary entry, \"gender-affirming care\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'gender-affirming care'); the definition doesn't repeat the headword."
     paraphrase: "NLGJA defines gender-affirming care as treatments that help align a person's gender expression with their gender identity, and explicitly endorses the phrase as the one used by leading medical groups including the AMA and AAP. It advises against overemphasizing surgery and notes the care is not limited to transgender people."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Trans Journalists Association"

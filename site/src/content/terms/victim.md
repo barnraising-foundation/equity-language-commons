@@ -48,6 +48,7 @@ guidance:
     derived_from: []
     quote: "These terms carry the assumption that a person with a disability is suffering or has a reduced quality of life. … It is preferable to use neutral language when describing a person who has a disability, simply stating the facts about the nature of the disability."
     quote_loc: "\"Afflicted with/stricken with/suffers from/victim of\" entry, NCDJ Recommendation"
+    term_check_override: "The source's own entry for this term ('Afflicted with/stricken with/suffers from/victim of' entry, NCDJ Recommendation); the definition doesn't repeat the headword."
     paraphrase: "NCDJ: the chapter's anchor: groups \"victim of\" a condition with \"afflicted with,\" \"stricken with,\" and \"suffers from\" as framings that wrongly assume a disabled person is suffering or has a reduced quality of life. It directs writers to neutral, factual language (\"he has muscular dystrophy\"), conforming to AP's caution against descriptions that connote pity."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Color of Change"

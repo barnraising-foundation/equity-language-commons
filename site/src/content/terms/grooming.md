@@ -33,6 +33,7 @@ guidance:
     derived_from: []
     quote: "Refers to the practice of building trust and eroding boundaries to facilitate the sexual abuse of a child or vulnerable adult. Avoid using these terms, even in quotes, to portray LGBTQ+ people broadly as predators or as \"recruiting\" people, particularly children."
     quote_loc: "Glossary entry, \"groomer, grooming\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'groomer, grooming'); the definition doesn't repeat the headword."
     paraphrase: "NLGJA defines the literal meaning, then directs journalists to avoid \"groomer\"/\"grooming\": even inside quotations: when used to cast LGBTQ+ people broadly as predators or as \"recruiting\" children. Its companion \"misleading associations\" entry lists \"grooming\" among terms that are likely false or defamatory in coverage of LGBTQ+ communities, and advises paraphrasing or fact-checking such quotes."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Trans Journalists Association"

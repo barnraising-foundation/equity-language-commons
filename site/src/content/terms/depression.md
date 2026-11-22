@@ -26,6 +26,7 @@ guidance:
     derived_from: []
     quote: "Use \"disheartening\" or \"sad\" instead of \"depressing\" …"
     quote_loc: "Word Choice list, p. 6"
+    term_check_override: "'Depressing' is the everyday form of the term, and the page covers casual use as well as the diagnosis."
     paraphrase: "Sierra Club's word-choice list gives the colloquial-use rule in one line: reach for \"disheartening\" or \"sad\" rather than \"depressing\" in everyday writing, reserving clinical-mental-health vocabulary for the diagnosed condition."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Global Center for Journalism & Trauma"

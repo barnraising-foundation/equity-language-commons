@@ -61,6 +61,7 @@ guidance:
     recommendation: "avoid"
     quote: "The term 'tribalism' to describe extreme group loyalty. Use 'partisanship' or 'provincialism' instead."
     quote_loc: "p. 17, Tribal Sovereignty and Public Lands → Common Phrases to Avoid"
+    term_check_override: "'Tribalism' is the misuse of the term that Sierra Club's Tribal Sovereignty section lists to avoid."
     paraphrase: "Sierra Club draws a hard line against 'tribalism' as a metaphor for political polarization or in-group loyalty: the metaphor flattens Tribal nations into a stand-in for irrational factionalism. Recommends 'partisanship' or 'provincialism' as replacements."
     confidence: "VERIFIED-ARCHIVED"
 

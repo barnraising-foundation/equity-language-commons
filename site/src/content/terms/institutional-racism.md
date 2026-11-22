@@ -21,6 +21,7 @@ guidance:
     recommendation: "use"
     quote: "The collection of policies, practices, and procedures of societal institutions—such as educational institutions, government, health care, employers, housing, financial institutions, the arts, entertainment and media—that marginalizes and subjugates nondominant racial groups in a given society."
     quote_loc: "p. 23, Glossary → institutional racism"
+    term_check_override: "The source's own entry for this term (p. 23, Glossary → institutional racism); the definition doesn't repeat the headword."
     paraphrase: "APA defines institutional racism as the policies, practices, and procedures of societal institutions that marginalize nondominant racial groups, listing 'institutionalized racism' and 'systemic racism' as related forms. The guide notes that disciplines are beginning to distinguish institutional from structural racism after a period when the terms were often used interchangeably."
     confidence: "VERIFIED-ARCHIVED"
 
@@ -33,6 +34,7 @@ guidance:
     recommendation: "use"
     quote: "When policies and practices put people who are not of the dominant race at a disadvantage. … When people say an institution is racist, they may not be referring to intent, but to the structures and policies of the institution."
     quote_loc: "institutional racism glossary entry (lines 1959 in archived markdown)"
+    term_check_override: "The source's own entry for this term (institutional racism glossary entry (lines 1959 in archived markdown)); the definition doesn't repeat the headword."
     paraphrase: "DSG frames institutional racism as disadvantage produced by policies and practices rather than individual intent, with examples spanning housing, hiring, and school discipline (the 'school-to-prison pipeline'). It cross-references systemic racism and White privilege."
     confidence: "VERIFIED"
 

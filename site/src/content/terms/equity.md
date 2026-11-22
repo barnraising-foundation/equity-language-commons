@@ -36,6 +36,7 @@ guidance:
     derived_from: []
     quote: "An ongoing process of assessing needs, correcting historical inequalities, and creating conditions for optimal outcomes by members of all social identity groups …"
     quote_loc: "Glossary, \"equity\" entry (citing APA, 2021c, p. 12)"
+    term_check_override: "The source's own entry for this term (Glossary, 'equity' entry (citing APA, 2021c, p. 12)); the definition doesn't repeat the headword."
     paraphrase: "The APA frames equity as an ongoing process rather than a fixed state: assessing needs, correcting historical inequalities, and creating conditions for optimal outcomes across all social identity groups. Its entry adds that equity means providing resources according to need so diverse populations can reach fair outcomes, and identifying and breaking down the barriers that block them."
     confidence: "VERIFIED-ARCHIVED"
   - org: "SEIU"

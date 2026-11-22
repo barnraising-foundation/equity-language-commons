@@ -60,6 +60,7 @@ guidance:
     derived_from: []
     quote: "As a noun, a person who is attracted to members of the same sex. As an adjective, of or relating to sexual and affectional attraction to a member of the same sex. Use only in medical contexts or in reference to sexual activity. For other usages, see gay, lesbian."
     quote_loc: "Glossary entry: homosexual"
+    term_check_override: "The source's own entry for this term (Glossary entry: homosexual); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide confines homosexual to medical contexts or references to sexual activity, directing writers to gay or lesbian for other usages."
     confidence: "VERIFIED-ARCHIVED"
   - org: "NLGJA: The Association of LGBTQ+ Journalists"

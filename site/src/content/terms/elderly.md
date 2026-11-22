@@ -24,6 +24,7 @@ guidance:
     derived_from: []
     quote: "Whenever possible, ask the preferred terminology. One person may prefer \"senior,\" while another person with the same age number may prefer \"older adult.\""
     quote_loc: "Age section, \"Recommended terminology\""
+    term_check_override: "SumOfUs Age section, whose term list includes 'elderly person'; this line is the section's rule for choosing among those terms."
     paraphrase: "SumOfUs lists \"older person\" and \"elderly person\" among acceptable age terms but directs writers to ask for the preferred term, noting one person may prefer \"senior\" while another prefers \"older adult.\" Self-identification governs the choice."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Global Center for Journalism & Trauma"

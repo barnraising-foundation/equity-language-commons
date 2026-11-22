@@ -40,6 +40,7 @@ guidance:
     derived_from: []
     quote: "Eschew outmoded terms that perpetuate negative stereotypes or evoke pity. … Instead, give precise references to specific conditions. People-first language will help avoid defining a person by their disability … Be mindful, however, that some people with disabilities, such as members of the Deaf community, prefer identity-first language."
     quote_loc: "Disabled, Disability entry"
+    term_check_override: "GCJT's 'Disabled, Disability' entry."
     paraphrase: "GCJT pairs a people-first default with an explicit identity-first exception: avoid pity-laden framing and prefer precise references to specific conditions, but recognize that some communities (the Deaf community among them) prefer identity-first language. The teaching is to check with the source for the preferred form."
     confidence: "VERIFIED-ARCHIVED"
   - org: "National Center on Disability and Journalism"

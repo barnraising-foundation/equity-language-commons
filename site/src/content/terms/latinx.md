@@ -61,6 +61,7 @@ guidance:
     recommendation: "evolving"
     quote: "Pronounced 'La-teen-ex.' A gender-neutral word, increasingly used instead of Latino and/or Latina, to refer to people of Latin American cultural or ethnic identity. The -x suffix replaces the standard o/-a ending of nouns and adjectives, used to signify grammatical gender in Spanish."
     quote_loc: "Latinx entry (lines 2206–2209 in archived markdown)"
+    term_check_override: "DSG's Latinx entry; the definition opens with the pronunciation instead of the headword."
     paraphrase: "DSG treats Latinx as a distinct entry alongside separately-maintained entries for Latine, Latina/Latino, and Hispanic. Describes the term's etymology and phonetics. Flags the 2019 Pew adoption data (see context_data)."
     confidence: "VERIFIED"
 

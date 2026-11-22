@@ -78,6 +78,7 @@ guidance:
     recommendation: "use"
     quote: "Men, women and non-binary people may use this term to describe themselves."
     quote_loc: "Glossary, Gay entry (updated 5/31/2023)"
+    term_check_override: "The source's own entry for this term (Glossary, Gay entry (updated 5/31/2023)); the definition doesn't repeat the headword."
     paraphrase: "HRC defines gay as a same-gender attraction descriptor open to men, women, and non-binary people: broader than the men-only default found in older journalism style guides. The companion lesbian entry treats lesbian as the term for women (and non-binary people) attracted to women."
     confidence: "VERIFIED-ARCHIVED"
 

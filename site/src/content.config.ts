@@ -56,6 +56,8 @@ const GUIDANCE_ENTRY = z.object({
   quote_loc: z.string(),
   paraphrase: z.string(),
   confidence: CONFIDENCE,
+  // Why a quote that never names the page's term still belongs here (lint F8).
+  term_check_override: z.string().optional(),
 });
 
 const RELATED_TERM = z.object({

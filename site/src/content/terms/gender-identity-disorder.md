@@ -34,6 +34,7 @@ guidance:
     derived_from: []
     quote: "Outdated, avoid. See gender dysphoria."
     quote_loc: "Glossary entry, \"Gender Identity Disorder\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'Gender Identity Disorder'); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide's dedicated entry is a one-line redirect: the term is dated; avoid it and see \"gender dysphoria.\" Its \"transgender\" entry adds the chronology: the 2013 DSM-5 replaced the Gender Identity Disorder entry with Gender Dysphoria and revised the diagnostic criteria."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Movement Strategy Center"

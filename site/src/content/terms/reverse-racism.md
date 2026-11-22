@@ -45,6 +45,7 @@ guidance:
     derived_from: []
     quote: "These phrases are used in lawsuits and in accusations that affirmative action puts men and non-minorities at a disadvantage for college admission, scholarships and jobs. Research shows that this scarcely happens."
     quote_loc: "Glossary entry, \"reverse discrimination, reverse racism\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'reverse discrimination, reverse racism'); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide treats \"reverse discrimination\" and \"reverse racism\" together, noting the phrases appear in lawsuits and in accusations that affirmative action disadvantages men and non-minorities. It flags that research shows this scarcely happens, citing a 1995 Brandeis study of 3,000 discrimination suits in which roughly 100 charged reverse discrimination and relief was ordered in six."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

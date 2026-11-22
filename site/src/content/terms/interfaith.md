@@ -46,6 +46,7 @@ guidance:
     derived_from: []
     quote: "This refers to activities or events that draw people from entirely different religious traditions, such as Christians, Jews, Buddhists and Muslims. It is not a synonym for ecumenical, which refers to a multiplicity of Christian traditions, or interdenominational."
     quote_loc: "Glossary entry, \"interfaith\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'interfaith'); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide defines \"interfaith\" precisely as activities or events spanning entirely different religious traditions, and draws a usage boundary: it is not interchangeable with \"ecumenical\" (which is internal to Christian traditions) or \"interdenominational\" (one faith, multiple denominations). The entry is a distinction rule for journalists, not a caution against the term."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

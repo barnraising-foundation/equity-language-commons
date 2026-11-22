@@ -39,18 +39,6 @@ guidance:
     paraphrase: "Sierra Club's only stated rule on AAPI is the specificity preference: when a more specific identity is available (Korean American, Vietnamese American, Hmong American, Native Hawaiian, Samoan, Filipino American, etc.), use it. The AAPI umbrella is acceptable as a collective frame but not as a substitute for available individual or national-origin identification. Sits inside the broader 'capitalize racial/ethnic identifiers out of respect' rule from the section intro."
     confidence: "VERIFIED-ARCHIVED"
 
-  - org: "Native Governance Center"
-    org_slug: "ngc"
-    year: 2021
-    entry_updated: null
-    source_url: "https://nativegov.org/resources/style-guide/"
-    local_archive: "source-guides/Native-Governance-Center-Style-Guide-published-2021-02.pdf"
-    recommendation: "use"
-    quote: "Capitalize other racial and ethnic identifiers, such as Asian and Latinx."
-    quote_loc: "p. 4, References to Racial, Ethnic, Cultural (and Political) Groups"
-    paraphrase: "NGC uses 'Asian' as its example of a capitalized ethnic identifier alongside Latinx. The guide doesn't engage Asian American as a term separately: its focus is Indigenous terminology, and Asian appears in the capitalization rule as a parallel category, not as a primary topic."
-    confidence: "VERIFIED-ARCHIVED"
-
   - org: "Diversity Style Guide"
     org_slug: "diversity-style-guide"
     year: 2023
@@ -73,18 +61,6 @@ guidance:
     quote: "For nouns: African American, Asian American, black, Hispanic, Latino, Native American, non-Hispanic white, white (do not use Caucasian) …"
     quote_loc: "p. 14, Race and Ethnicity"
     paraphrase: "Casey 2013 lists 'Asian American' (no hyphen) in the approved-nouns list. Pre-dates the major contested-terminology debates around AAPI, AANHPI, and the post-2020 Stop AAPI Hate-era reframing: Casey's posture is the stable baseline; later guides build on top of it."
-    confidence: "VERIFIED-ARCHIVED"
-
-  - org: "SEIU"
-    org_slug: "seiu"
-    year: 2020
-    entry_updated: null
-    source_url: null
-    local_archive: "source-guides/SEIU Stylebook Jan 2020.pdf"
-    recommendation: "use"
-    quote: "Oriental [Do not use.] Correct: Asian"
-    quote_loc: "p. 22: A-to-Z word style"
-    paraphrase: "SEIU prescribes 'Asian' as the correct term and explicitly rejects 'Oriental.' Compact but matches every other guide in the corpus that addresses the pair: DSG, AECF, AAJA, and the 1976 Department of Education prohibition all converge on Asian as the prescribed form. SEIU does not separately address 'Asian American' as distinct from 'Asian'; the 2020 entry assumes the umbrella default."
     confidence: "VERIFIED-ARCHIVED"
 
 context_data:
@@ -117,7 +93,7 @@ audience_notes:
   - audience: "Hyphenation"
     note: "No hyphen in modern usage. 'Asian American,' not 'Asian-American.' DSG states this explicitly, and Sierra Club follows it by usage. Casey (2013) lists the unhyphenated noun but hyphenates the adjective ('Asian-American woman'), reflecting the pre-2019 compound-modifier convention; SEIU's stylebook addresses only Oriental→Asian, not the hyphenation of 'Asian American.' AP retired the hyphen in 2019."
 
-last_reviewed: 2026-05-16
+last_reviewed: 2026-11-22
 created: 2026-05-16
 contributors:
   - "Jordan Krueger"
@@ -131,7 +107,7 @@ For the Asian American cluster, the **specificity rule** does most of the work. 
 
 **Capitalization is settled; hyphenation is nearly so.** Asian, Asian American, Pacific Islander, and Native Hawaiian are all capitalized across every guide reviewed. On hyphenation, the modern rule is no hyphen ('Asian American,' not 'Asian-American'), which DSG states explicitly and Sierra Club follows by usage. The one wrinkle is Casey (2013), which lists the unhyphenated noun 'Asian American' but gives a hyphenated adjective form ('Asian-American woman'), the pre-2019 convention for compound modifiers; [AP retired the hyphen in 2019](/sources/ap-stylebook/).
 
-**The corpus says do not use 'Oriental' for people.** SEIU 2020 is explicit; DSG 2023 routes the term to historical-context-only usage; H.R. 4238 (2016) removed it from federal statutes. No guide in any tier of the corpus defends or accepts 'Oriental' as a descriptor for people.
+**The corpus says do not use 'Oriental' for people.** SEIU 2020 is explicit (its entry is on the [Asian](/terms/asian/) page); DSG 2023 routes the term to historical-context-only usage; H.R. 4238 (2016) removed it from federal statutes. No guide in any tier of the corpus defends or accepts 'Oriental' as a descriptor for people.
 
 **'Asian' alone is broader than U.S. 'Asian American' usage suggests.** DSG flags this: UK usage of 'Asian' typically centers South Asian (Indian, Pakistani, Bangladeshi), where U.S. usage of 'Asian American' typically centers East Asian. When writing for or about non-U.S. contexts, check whose 'Asian' is meant.
 

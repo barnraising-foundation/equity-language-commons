@@ -67,6 +67,7 @@ guidance:
     recommendation: "reclaimed-in-community"
     quote: "This term was previously used as a slur, but has been reclaimed by many parts of the LGBTQ+ movement."
     quote_loc: "Glossary, Queer entry (updated 5/31/2023)"
+    term_check_override: "The source's own entry for this term (Glossary, Queer entry (updated 5/31/2023)); the definition doesn't repeat the headword."
     paraphrase: "HRC treats queer as a present-tense reclaimed umbrella term that includes both sexual orientation and gender-expansive identities. The entry names the slur history but presents the reclamation as a settled fact within much of the LGBTQ+ movement, without the cautionary frame that DSG and NLGJA pair theirs with."
     confidence: "VERIFIED-ARCHIVED"
 

@@ -52,6 +52,7 @@ guidance:
     derived_from: []
     quote: "Avoid. Alternative terms are undocumented worker or undocumented immigrant. … Many find the term offensive and dehumanizing because it criminalizes the person rather than the actual act of illegally entering or residing in the United States."
     quote_loc: "Glossary entry, \"illegal alien\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'illegal alien'); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide marks \"illegal alien\" Avoid, recommending \"undocumented worker\" or \"undocumented immigrant\" instead, and notes the term is widely found offensive and dehumanizing because it criminalizes the person rather than the act. It cites the 1994 Unity convention statement and the 2021 USCIS shift away from \"alien.\""
     confidence: "VERIFIED-ARCHIVED"
   - org: "Define American"

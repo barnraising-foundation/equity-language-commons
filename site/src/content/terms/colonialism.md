@@ -55,6 +55,7 @@ guidance:
     derived_from: []
     quote: "The European Age of Exploration that began in the 16th century led, for good and ill, to the subjugation of less technologically advanced peoples as European colonies. … One consequence of World War II was the rapid shedding of empire in the late 1940s, climaxing globally in the 1960s."
     quote_loc: "Glossary entry: colonialism"
+    term_check_override: "The source's own entry for this term (Glossary entry: colonialism); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide's colonialism entry is historical and geographic, tracing European colonization from the 16th-century Age of Exploration to mid-20th-century decolonization. Its descriptive, period-survey framing documents the history rather than setting a usage rule, complementing the structural definitions RET and APA supply."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

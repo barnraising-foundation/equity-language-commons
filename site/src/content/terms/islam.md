@@ -85,6 +85,7 @@ guidance:
     derived_from: []
     quote: "Fairness and accuracy mean attributing political actions to the group, government or party responsible, and not just to the religion, which may have millions of followers with different beliefs. Avoid constructions like Muslim bomb."
     quote_loc: "Glossary entry, \"Islamic fundamentalist\""
+    term_check_override: "Sits under DSG's 'Islamic fundamentalist' entry; 'Islamic' is the adjective form of the term."
     paraphrase: "On \"Islamic fundamentalist,\" the Diversity Style Guide warns against treating religion as the sole basis for political action, urging that actions be attributed to the responsible group or party rather than to a faith with millions of differing adherents. It explicitly flags constructions like \"Muslim bomb\" to avoid."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

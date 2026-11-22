@@ -88,6 +88,7 @@ guidance:
     recommendation: "use"
     quote: "A term coined by a biologist and used to describe someone whose gender is exclusively the one they were assigned at birth. Use this term rather than 'normal,' 'typical,' etc. when contrasting trans people with the broader non-trans population."
     quote_loc: "Politicized or Inaccurate Phrases → cisgender (adj.)"
+    term_check_override: "The source's own entry for this term (Politicized or Inaccurate Phrases → cisgender (adj.)); the definition doesn't repeat the headword."
     paraphrase: "TJA defines cisgender as someone whose gender is exclusively the one they were assigned at birth and prescribes it as the affirmative descriptor for the non-trans population: explicitly rejecting 'normal' or 'typical' as the contrasting construction. The companion 'cis' entry treats the short form as the direct equivalent of 'trans' for transgender, and notes some cisgender people object to its use."
     confidence: "VERIFIED-ARCHIVED"
 
