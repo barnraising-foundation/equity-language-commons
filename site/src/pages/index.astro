@@ -92,7 +92,7 @@ const sourceOrganizations = new Set(sources.map((s) => s.data.org_slug));
 <style>
   :global(main.home) { max-width: none; padding-top: 0; }
   :global(main.home) > :not(.hero):not(.credit) { max-width: 760px; margin-left: auto; margin-right: auto; }
-  .hero { position: relative; margin: 0 -1.5rem; }
+  .hero { position: relative; margin: 0 -1.5rem; overflow-x: clip; }
   .painting { display: block; width: 100%; height: clamp(240px, 38vw, 470px); object-fit: cover; object-position: 50% 62%; background: #c9d6e0; }
   .hero-card {
     position: relative; max-width: 820px; margin: calc(-1 * clamp(90px, 12vw, 180px)) auto 0;
