@@ -223,11 +223,8 @@ main :is(p:not(.breadcrumb), .source-foot, .sources-list) a[href]:not(.btn, [rol
   color: var(--accent);
 }
 @media (max-width: 700px) {
-  /* Phones: every destination visible, three to a row */
+  /* Phones: every destination visible, wrapped into short rows */
   .site-nav {
-    display: grid;
-    grid-template-columns: repeat(3, auto);
-    justify-content: start;
     gap: 0.1rem 0.2rem;
     margin: 0 -0.75rem;
     font-size: 0.9rem;
