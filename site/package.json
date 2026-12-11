@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@sentry/browser": "^11.26.0",
-    "astro": "^7.3.1"
+    "astro": "^7.5.0"
   },
   "devDependencies": {
     "astro-pagefind": "^2.0.1"
