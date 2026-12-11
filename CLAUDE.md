@@ -19,6 +19,8 @@ posture. Precedent: `side-hustle/progressives-for-ai/`.
 **License:** CC-BY 4.0 for Jordan's cross-reference layer. Source guides
 handled in tiers — see `ROADMAP.md` and `source-guides/MANIFEST.md`.
 
+**Error reporting (2026-12-11):** `site/src/lib/error-reporting.js`, started from `BaseLayout.astro`, sends browser errors to the personal GlitchTip (errors.memoryalpha.net, project equitylanguagecommons.org). The Sentry SDK (`@sentry/browser`, errors only, no user data, URLs without query) loads only after the first error. DSN comes from the GitHub Actions secret `PUBLIC_GLITCHTIP_DSN`, passed to the "Build site" step in `deploy.yml`; no secret = no reporting. The site has no CSP and no privacy page. Self-check: `node scripts/check-error-reporting.mjs`.
+
 ## Phase
 
 Phases 0, 1, 2, 2.5, 2.6, and 2.7 **complete** (2026-05-18). Schema v0.3

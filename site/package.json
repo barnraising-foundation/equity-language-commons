@@ -12,6 +12,7 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@sentry/browser": "^11.26.0",
     "astro": "^7.3.1"
   },
   "devDependencies": {
