@@ -1,0 +1,2 @@
+# Kept out of AWS worker snapshots: a localStorage key name trips gitleaks generic-api-key (false positive).
+scripts/build-proofing-packet.py
