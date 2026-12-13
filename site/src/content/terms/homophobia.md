@@ -54,6 +54,7 @@ guidance:
     recommendation: "use-with-care"
     quote: "Fear, hatred or dislike of homosexuality, gay men and lesbians. Restrict to germane usage, such as in quotations or opinions. Use LGBT right opponents or a similar phrase instead of homophobes when describing people who disagree with LGBT rights activism."
     quote_loc: "Homophobia entry"
+    term_check_override: "The source's own entry for this term (Homophobia entry); the definition doesn't repeat the headword."
     paraphrase: "DSG accepts 'homophobia' as a concept but recommends restricting it to relevant contexts: quotations, opinion writing, or explicit reference to the concept. The entry specifically advises against labeling people as 'homophobes' in news copy, preferring descriptive constructions like 'LGBT rights opponents' that name the position rather than the person."
     confidence: "VERIFIED-ARCHIVED"
 
@@ -73,11 +74,12 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "use-with-care"
     quote: "Fear, hatred or dislike of homosexuality, gay men and/or lesbians. … Restrict to relevant usage, such as in quotations, opinions or broad references to the concept. Use LGBTQ+ rights opponents or similar instead of homophobes when describing people who oppose LGBTQ+ people, rights or activism."
     quote_loc: "Sexual Orientation → homophobia (noun), homophobic (adj.)"
+    term_check_override: "The source's own entry for this term (Sexual Orientation → homophobia (noun), homophobic (adj.)); the definition doesn't repeat the headword."
     paraphrase: "NLGJA's 2025 stylebook converges with DSG: accept the concept, restrict it to relevant usage (quotations, opinion, conceptual references), and use 'LGBTQ+ rights opponents' rather than 'homophobes' in news copy. The entry explicitly names biphobia and transphobia as parallel formations and treats them as a related family of concepts."
     confidence: "VERIFIED-ARCHIVED"
 

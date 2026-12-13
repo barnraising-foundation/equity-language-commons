@@ -40,7 +40,7 @@ guidance:
     org_slug: "ngc"
     year: 2021
     entry_updated: null
-    source_url: "https://nativegov.org/resources/style-guide/"
+    source_url: "https://nativegov.org/resources/terminology-style-guide/"
     local_archive: "source-guides/Native-Governance-Center-Style-Guide-published-2021-02.pdf"
     recommendation: "use"
     quote: "Capitalize Black. … DO NOT capitalize the word white."
@@ -99,7 +99,7 @@ guidance:
 context_data:
   - label: "Gallup race-preference polling (1991–2019)"
     claim: "Across multiple polls, roughly half to two-thirds of Black / African American respondents reported no preference between the two terms. In the 2019 poll, the share with a preference was evenly split."
-    url: "https://news.gallup.com/poll/315566/black-americans-no-preference-black-african-american.aspx"
+    url: "https://news.gallup.com/vault/315566/gallup-vault-black-americans-preferred-racial-label.aspx"
     relevance: "Strongest empirical case for self-identification deferral: most people don't have a strong preference, but the minority who do are evenly split: neither term can be defaulted-to without sometimes mis-identifying. Cited by DSG."
 
   - label: "AP Stylebook change (June 19, 2020)"

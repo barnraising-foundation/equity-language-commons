@@ -85,3 +85,7 @@ decisions:
     decision: "drop"
     decided: 2026-06-07
     reason: "Movement-concept definition (CoC/DCFPI/MSC/SEIU) — consistent with the oppression/social-justice drops. Some framing guidance exists in DCFPI/CoC; revisit alongside cultural-appropriation/decolonization if structural-vocabulary coverage goes deeper. (2026-06-07 W6 triage cleanup — originally omitted from both triage lists in error.)"
+  - term: "multiracial"
+    decision: "drop"
+    decided: 2026-11-22
+    reason: "Only 2 guides give on-term guidance (DSG biracial/multiracial/mixed-race entry; NABJ biracial entry). Other hits are incidental or not guidance: DCFPI 'multiracial lens', Define American demographic stat, NABJ diversity/NAACP entries, RET caucus/identity-theory entries, SEIU 'multiracial democracy' translation row, Casey 'multiethnic' spelling-list entry. Page removed 2026-11-22; verified-hold glossary row in curated-glossary-overrides.yml; /terms/multiracial/ redirects to /glossary/#multiracial."

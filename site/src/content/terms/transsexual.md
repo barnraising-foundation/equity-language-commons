@@ -35,30 +35,33 @@ guidance:
     derived_from: []
     quote: "Avoid this outdated term in favor of transgender and transgender people unless a person or community prefers the term; it can carry misleading medical connotations."
     quote_loc: "Glossary entry, \"transsexual\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'transsexual'); the definition doesn't repeat the headword."
     paraphrase: "DSG points writers to transgender as the current convention and flags that transsexual can carry misleading medical connotations, while preserving the self-identification exception: use it when a person or community prefers it. The entry sits alongside DSG's transgender entry, which it presents as the standard form."
     confidence: "VERIFIED-ARCHIVED"
   - org: "NLGJA: The Association of LGBTQ+ Journalists"
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "use-with-care"
     derived_from: []
     quote: "Avoid this obsolete term for transgender unless the subject prefers it. Consider paraphrasing quotes containing the term, which may inaccurately imply a person has undergone gender-affirming surgery."
     quote_loc: "Gender, Gender Identity → transsexual"
+    term_check_override: "The source's own entry for this term (Gender, Gender Identity → transsexual); the definition doesn't repeat the headword."
     paraphrase: "NLGJA's 2025 stylebook directs writers to transgender as the current term and notes that transsexual can wrongly imply a person has had gender-affirming surgery: recommending paraphrase of quotes that use it. The self-identification exception holds: use it when the subject prefers it."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Trans Journalists Association"
     org_slug: "tja"
     year: 2026
     entry_updated: null
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "use-with-care"
     derived_from: []
     quote: "Once the dominant word to describe someone who wants or seeks transgender medical care, this is now a more niche and intracommunity term. Some consider it outdated or offensive. It may be appropriate to include the word if quoting historical materials, or if someone self-describes in this manner."
     quote_loc: "Politicized or Inaccurate Phrases → transsexual (n., adj.)"
+    term_check_override: "The source's own entry for this term (Politicized or Inaccurate Phrases → transsexual (n., adj.)); the definition doesn't repeat the headword."
     paraphrase: "TJA is the source that treats transsexual as a living word rather than only a dated one: where Sierra Club calls it a possible slur, TJA frames it as a niche, intracommunity term still in active self-description. Its neutral chronology: once dominant for someone seeking medical care, now narrowed: is what lets it name two specific licenses (historical quotation, self-description) instead of a blanket retire-it rule."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

@@ -93,8 +93,8 @@ guidance:
 
 context_data:
   - label: "LA Times 2011 stylebook change"
-    claim: "In 2011, the Los Angeles Times amended its style guide to advise journalists to use Latino over Hispanic in virtually all circumstances, citing 'the practices and sensibilities of residents of our region.'"
-    url: "https://www.latimes.com/about/sm-la-times-style-and-usage-guide-20180227-story.html"
+    claim: "In 2011, the Los Angeles Times revised its style guide entries so that Latino is the preferred umbrella term, with Hispanic kept for quotes and proper names."
+    url: "https://www.imediaethics.org/lat-updates-style-guide-on-latino-hispanic/"
     relevance: "The institutional anchor for the Western U.S. Latino-default convention. LA Times' 2011 decision pre-dated and shaped Sierra Club's later (2021) house default. DSG cites it as the documented decision point. Notable that this is a regional convention: it doesn't generalize to national or Eastern-U.S. usage."
 
   - label: "Pew 2013 / 2019 preference data"

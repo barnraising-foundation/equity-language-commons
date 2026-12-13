@@ -32,21 +32,9 @@ const chapters = all
 
 <style>
   .subtitle { color: var(--ink-soft); margin: 0 0 2rem; }
-  .chapter-list { list-style: none; padding: 0; margin: 0; }
-  .chapter-list li {
-    padding: 1.2rem 0;
-    border-bottom: 1px solid var(--rule-soft);
-  }
-  .chapter-list li:last-child { border-bottom: none; }
-  .chapter-link {
-    font-family: "Charter", Georgia, serif;
-    font-weight: 500; font-size: 1.4rem; color: var(--accent);
-    text-decoration: none; border-bottom: 1px dotted var(--accent-soft);
-  }
-  .chapter-link:hover { border-bottom-style: solid; }
-  .chapter-lede {
-    margin: 0.5rem 0 0;
-    font-size: 0.95rem; color: var(--ink-soft);
-    line-height: 1.55;
-  }
+  .chapter-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+  .chapter-list li { padding: 1.2rem 1.4rem; border: 1px solid var(--rule); border-radius: 16px; background: var(--bg-card); box-shadow: var(--shadow); }
+  .chapter-link { font-family: var(--serif); font-weight: 600; font-size: 1.45rem; letter-spacing: -0.01em; color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent-line); text-underline-offset: 5px; }
+  .chapter-link:hover { color: var(--accent); text-decoration-color: var(--accent); }
+  .chapter-lede { margin: 0.5rem 0 0; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.55; }
 </style>

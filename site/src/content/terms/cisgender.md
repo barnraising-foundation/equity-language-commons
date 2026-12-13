@@ -35,7 +35,7 @@ guidance:
     org_slug: "gcjt"
     year: 2021
     entry_updated: null
-    source_url: "https://dartcenter.org/resources/style-guide-trauma-informed-journalism"
+    source_url: "https://gcjt.org/resources/gcjt-style-guide-trauma-informed-journalism"
     local_archive: "source-guides/discovered/gcjt-style-guide-trauma-2021.md"
     recommendation: "use"
     quote: "When writing about a trans person, don't describe them as 'identifying' with a specific gender. Just say 'is' instead, as you would with a cisgender person whose gender identity matches the sex they were assigned at birth."
@@ -83,11 +83,12 @@ guidance:
     org_slug: "tja"
     year: 2026
     entry_updated: null
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "use"
     quote: "A term coined by a biologist and used to describe someone whose gender is exclusively the one they were assigned at birth. Use this term rather than 'normal,' 'typical,' etc. when contrasting trans people with the broader non-trans population."
     quote_loc: "Politicized or Inaccurate Phrases → cisgender (adj.)"
+    term_check_override: "The source's own entry for this term (Politicized or Inaccurate Phrases → cisgender (adj.)); the definition doesn't repeat the headword."
     paraphrase: "TJA defines cisgender as someone whose gender is exclusively the one they were assigned at birth and prescribes it as the affirmative descriptor for the non-trans population: explicitly rejecting 'normal' or 'typical' as the contrasting construction. The companion 'cis' entry treats the short form as the direct equivalent of 'trans' for transgender, and notes some cisgender people object to its use."
     confidence: "VERIFIED-ARCHIVED"
 

@@ -21,7 +21,7 @@ guidance:
     org_slug: "ncdj"
     year: 2021
     entry_updated: null
-    source_url: "https://ncdj.org/style-guide/"
+    source_url: "https://cronkite.asu.edu/ncdj/disability-language-style-guide"
     local_archive: "source-guides/discovered/ncdj-disability-style-guide-2021.md"
     recommendation: "avoid"
     derived_from: []
@@ -33,12 +33,13 @@ guidance:
     org_slug: "gcjt"
     year: 2021
     entry_updated: null
-    source_url: "https://dartcenter.org/resources/style-guide-trauma-informed-journalism"
+    source_url: "https://gcjt.org/resources/gcjt-style-guide-trauma-informed-journalism"
     local_archive: "source-guides/discovered/gcjt-style-guide-trauma-2021.md"
     recommendation: "avoid"
     derived_from: []
     quote: "Don't use language that reinforces stigma, or implies helplessness or victimhood. For example, describe \"people living with AIDS\" rather than people \"suffering from AIDS.\""
     quote_loc: "Disease entry"
+    term_check_override: "The page covers the 'suffers from' framing for injury and illness (see Synthesis); this is GCJT's rule on that framing."
     paraphrase: "GCJT's disease entry states the same anti-suffering rule: avoid language that implies helplessness or victimhood. Its worked example: \"people living with AIDS\" rather than \"suffering from AIDS\": models the \"lives with\" construction as the neutral alternative to the suffering frame, a pattern that carries over to injury language."
     confidence: "VERIFIED-ARCHIVED"
   - org: "American Psychological Association"
@@ -51,13 +52,14 @@ guidance:
     derived_from: []
     quote: "suffers from or is afflicted with [condition]"
     quote_loc: "Terms to Avoid table, disability section"
+    term_check_override: "The page covers the 'suffers from' framing for injury and illness (see Synthesis); this is APA's terms-to-avoid row for it."
     paraphrase: "APA lists \"suffers from\" and \"is afflicted with [condition]\" in its terms-to-avoid table, pairing them with neutral, person-first alternatives. The guidance treats the suffering and affliction frame as an assumption about a person's experience that the writer should not impose."
     confidence: "VERIFIED-ARCHIVED"
   - org: "David Vine / American University"
     org_slug: "wordsaboutwar"
     year: 2025
     entry_updated: null
-    source_url: "https://wordsaboutwar.org/"
+    source_url: "https://www.wordsaboutwar.org/"
     local_archive: "source-guides/discovered/wordsaboutwar-full-2025.pdf"
     recommendation: "avoid"
     derived_from: []

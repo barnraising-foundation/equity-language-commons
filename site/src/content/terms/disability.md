@@ -35,7 +35,7 @@ guidance:
     org_slug: "ncdj"
     year: 2021
     entry_updated: null
-    source_url: "https://ncdj.org/style-guide/"
+    source_url: "https://cronkite.asu.edu/ncdj/disability-language-style-guide"
     local_archive: "source-guides/discovered/ncdj-disability-style-guide-2021.md"
     recommendation: "use-with-care"
     derived_from: []
@@ -65,6 +65,7 @@ guidance:
     derived_from: []
     quote: "Language should be selected with the understanding that the individual's preference supersedes matters of style. If you are uncertain about how a person identifies, it is recommended that you ask their preference."
     quote_loc: "Person-First and Identity-First Language section"
+    term_check_override: "APA's Person-First and Identity-First Language section, which frames this rule in the disability context."
     paraphrase: "APA's second edition grounds disability language in the person-first/identity-first distinction and makes the person's stated preference decisive: person-first emphasizes the individual, identity-first treats the disability as a focus of cultural pride and reclamation, and where preference is unknown the guide says to ask. It notes the Deaf and autistic communities' established use of identity-first language."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Racial Equity Tools"

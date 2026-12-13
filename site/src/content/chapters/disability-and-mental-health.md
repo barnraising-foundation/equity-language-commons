@@ -67,7 +67,7 @@ The chapter is procedural more than lexical. Compared with other chapters, fewer
 - **Color of Change (2022 Black Survivors Style Guide)**: intersectional survivor coverage; the victim/survivor paired form and the protection of weaponizable details.
 - **GCJT Style Guide for Trauma-Informed Journalism (2021)**: the sharpest statement that "survivor" should not be assumed any more than "victim"; follow the language each person uses. Also the corpus's clearest source on naming a specific mental-health condition and the Deaf community's identity-first preference.
 - **SEIU Stylebook (2020)**: partial; its person-first AIDS and health-condition entries ("AIDS victim" → "people with AIDS") inform the victim and disability terms.
-- **WFP USA, Writing With Dignity (2022)**: dignity-in-storytelling principles; source of the rule not to apply "victim" to a person without their own attribution.
+- **WFP USA, Writing With Dignity (2022)**: dignity-in-storytelling principles; source of the rule to use "victim" rarely and only with facts or sources behind it.
 
 ## Chronology
 

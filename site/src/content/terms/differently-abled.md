@@ -42,12 +42,13 @@ guidance:
     org_slug: "ncdj"
     year: 2021
     entry_updated: null
-    source_url: "https://ncdj.org/style-guide/"
+    source_url: "https://cronkite.asu.edu/ncdj/disability-language-style-guide"
     local_archive: "source-guides/discovered/ncdj-disability-style-guide-2021.md"
     recommendation: "avoid"
     derived_from: []
     quote: "This term came into vogue in the 1990s as an alternative to \"disabled,\" \"handicapped\" or \"mentally retarded.\" Currently, it is not considered appropriate (and for many, never was). Some consider it condescending, offensive or simply a way of avoiding talking about disability."
     quote_loc: "\"Differently-abled\" entry, Background"
+    term_check_override: "The source's own entry for this term ('Differently-abled' entry, Background); the definition doesn't repeat the headword."
     paraphrase: "NCDJ traces \"differently abled\" to a 1990s effort to replace harsher labels and reports that it is no longer considered appropriate: read by some as condescending or as a way of avoiding the word disability. The center recommends \"person with a disability\" as a more neutral term, and notes AP style suggests being specific about the disability instead."
     confidence: "VERIFIED-ARCHIVED"
   - org: "American Psychological Association"

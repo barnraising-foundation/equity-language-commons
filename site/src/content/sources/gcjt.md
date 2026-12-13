@@ -5,7 +5,7 @@ work_title: "GCJT Style Guide for Trauma-Informed Journalism"
 year: 2021
 copyright_holder: "Global Center for Journalism & Trauma"
 license: "© Global Center for Journalism & Trauma, licensed CC BY-NC-SA. Excerpted with attribution; original linked, not republished."
-source_url: "https://dartcenter.org/resources/style-guide-trauma-informed-journalism"
+source_url: "https://gcjt.org/resources/gcjt-style-guide-trauma-informed-journalism"
 local_archive: "source-guides/discovered/gcjt-style-guide-trauma-2021.md"
 host_posture: "private-mirror-link-out"
 live_status: "live"

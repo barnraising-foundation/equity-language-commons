@@ -36,6 +36,7 @@ guidance:
     recommendation: "use"
     quote: "Either term is generally acceptable and can be used interchangeably, although individuals may have a preference."
     quote_loc: "Reporting and Indigenous Terminology, opening section"
+    term_check_override: "'Either term' means Native American and American Indian, which the next sentence in IJA's opening section names."
     paraphrase: "NAJA treats Native American and American Indian as interchangeable in the general case, with individual preference taking precedence whenever stated. The guide adds an important precision rule: both umbrella terms apply only when referring to two or more people from different tribal affiliations: for an individual or for coverage of a single tribe, the specific tribal name is required."
     confidence: "VERIFIED-ARCHIVED"
 
@@ -43,7 +44,7 @@ guidance:
     org_slug: "ngc"
     year: 2021
     entry_updated: null
-    source_url: "https://nativegov.org/resources/style-guide/"
+    source_url: "https://nativegov.org/resources/terminology-style-guide/"
     local_archive: "source-guides/Native-Governance-Center-Style-Guide-published-2021-02.pdf"
     recommendation: "use-with-care"
     quote: "Use American Indian or Indian when requested by a particular interview subject …"

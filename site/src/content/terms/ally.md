@@ -32,7 +32,7 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "use-with-care"
     derived_from: []
@@ -50,6 +50,7 @@ guidance:
     derived_from: []
     quote: "A person who makes the commitment and effort to recognize their privilege (based on gender, class, race, sexual identity, etc.) and work in solidarity with oppressed groups in the struggle for justice."
     quote_loc: "Glossary entry, \"ally\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'ally'); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide defines an ally across multiple axes: gender, class, race, sexual identity: as a privilege-aware person who works in solidarity with oppressed groups for justice, framing the term as a cross-movement role rather than an LGBTQ+-specific one."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Racial Equity Tools"
@@ -62,6 +63,7 @@ guidance:
     derived_from: []
     quote: "An action, not an identity. Members of the advantaged group recognize their privilege and work in solidarity with oppressed groups to dismantle the systems of oppression(s) from which they derive power, privilege, and acceptance."
     quote_loc: "Glossary, \"Ally\" entry, definition 2"
+    term_check_override: "The source's own entry for this term (Glossary, 'Ally' entry, definition 2); the definition doesn't repeat the headword."
     paraphrase: "The \"action, not an identity\" line is doing specific work: it rules out treating \"ally\" as a self-applied badge, the same concern APA addresses by saying allyship is conferred by the community. Racial Equity Tools adds the structural angle the LGBTQ+ sources omit: the advantaged group is dismantling the very systems that hand them power, not just lending support."
     confidence: "VERIFIED-ARCHIVED"
   - org: "American Psychological Association"

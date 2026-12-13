@@ -69,6 +69,7 @@ guidance:
     recommendation: "use"
     quote: "Women and non-binary people may use this term to describe themselves."
     quote_loc: "Glossary, Lesbian entry"
+    term_check_override: "The source's own entry for this term (Glossary, Lesbian entry); the definition doesn't repeat the headword."
     paraphrase: "HRC defines lesbian as a woman attracted to other women, and explicitly extends the term to non-binary people who use it for themselves: a broader opening than the women-only default in older journalism style guides. HRC defers throughout to how the subject describes themselves."
     confidence: "VERIFIED-ARCHIVED"
 

@@ -32,7 +32,7 @@ guidance:
     org_slug: "ngc"
     year: 2021
     entry_updated: null
-    source_url: "https://nativegov.org/resources/style-guide/"
+    source_url: "https://nativegov.org/resources/terminology-style-guide/"
     local_archive: "source-guides/Native-Governance-Center-Style-Guide-published-2021-02.pdf"
     recommendation: "use-with-care"
     quote: "Refer to the nations we serve as Native nations. Use Tribal nations or Tribes in special circumstances, if necessary."
@@ -61,6 +61,7 @@ guidance:
     recommendation: "avoid"
     quote: "The term 'tribalism' to describe extreme group loyalty. Use 'partisanship' or 'provincialism' instead."
     quote_loc: "p. 17, Tribal Sovereignty and Public Lands → Common Phrases to Avoid"
+    term_check_override: "'Tribalism' is the misuse of the term that Sierra Club's Tribal Sovereignty section lists to avoid."
     paraphrase: "Sierra Club draws a hard line against 'tribalism' as a metaphor for political polarization or in-group loyalty: the metaphor flattens Tribal nations into a stand-in for irrational factionalism. Recommends 'partisanship' or 'provincialism' as replacements."
     confidence: "VERIFIED-ARCHIVED"
 
@@ -92,7 +93,7 @@ guidance:
     org_slug: "gcjt"
     year: 2021
     entry_updated: null
-    source_url: "https://dartcenter.org/resources/style-guide-trauma-informed-journalism"
+    source_url: "https://gcjt.org/resources/gcjt-style-guide-trauma-informed-journalism"
     local_archive: "source-guides/discovered/gcjt-style-guide-trauma-2021.md"
     recommendation: "use-with-care"
     quote: "Native Americans are the Indigenous people of North America. The term should only be used to describe groups of two or more people who come from different tribal affiliations. If you're interviewing individuals, or reporting on individual tribes, then identify them by their preferred tribal affiliation."

@@ -4,7 +4,8 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import Breadcrumb from "../../components/Breadcrumb.astro";
 import GuidanceCard from "../../components/GuidanceCard.astro";
 import RecBadge from "../../components/RecBadge.astro";
-import { REC_LABEL } from "../../lib/recommendations";
+import TallyBar from "../../components/TallyBar.astro";
+import { REC_LABEL, type Recommendation } from "../../lib/recommendations";
 
 export async function getStaticPaths() {
   const terms = await getCollection("terms");
@@ -21,31 +22,31 @@ const { Content } = await render(term);
 // Cross-reference resolution: a related_terms slug links to its page when
 // one exists, to the page whose alias it is, or falls back to the term's
 // glossary entry: never a dead /terms/ link.
-const slugify = (s) =>
+const slugify = (s: string) =>
   s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
 const allTerms = await getCollection("terms");
 const pageSlugs = new Set(allTerms.map((t) => t.data.slug));
-const aliasTo = new Map();
+const aliasTo = new Map<string, string>();
 for (const t of allTerms) {
   for (const a of t.data.aliases ?? []) {
     const s = slugify(a);
     if (s && !pageSlugs.has(s) && !aliasTo.has(s)) aliasTo.set(s, t.data.slug);
   }
 }
-const xrefHref = (slug) =>
+const xrefHref = (slug: string) =>
   pageSlugs.has(slug)
     ? `/terms/${slug}/`
     : aliasTo.has(slug)
       ? `/terms/${aliasTo.get(slug)}/`
       : `/glossary/#${slug}`;
-const xrefIsGlossary = (slug) => !pageSlugs.has(slug) && !aliasTo.has(slug);
+const xrefIsGlossary = (slug: string) => !pageSlugs.has(slug) && !aliasTo.has(slug);
 
 // sort guidance chronologically (oldest first; readers see how the term has moved)
 const guidance = [...(data.guidance ?? [])].sort((a, b) => a.year - b.year);
 
 // Search-result description: the tally of what the guides actually say,
 // computed from the guidance entries so it can never drift from the page.
-const recCounts = new Map();
+const recCounts = new Map<Recommendation, number>();
 for (const g of guidance) recCounts.set(g.recommendation, (recCounts.get(g.recommendation) ?? 0) + 1);
 const tally = [...recCounts]
   .sort((a, b) => b[1] - a[1])
@@ -78,9 +79,11 @@ const description = data.seo_description ?? (n
 
   {data.tags?.length > 0 && (
     <div class="tags">
-      {data.tags.map((tag) => <span class="tag">{tag}</span>)}
+      {data.tags.map((tag) => <span class="tag">{tag.replace(/-/g, " ")}</span>)}
     </div>
   )}
+
+  {guidance.length > 0 && <TallyBar term={data.term} guidance={guidance} />}
 
   {guidance.length > 0 && (
     <>
@@ -115,7 +118,7 @@ const description = data.seo_description ?? (n
           <p class="context-label">{c.label}</p>
           <p class="context-claim">{c.claim}</p>
           <p class="context-relevance">{c.relevance}</p>
-          {c.url && <a href={c.url} rel="noopener">View source &rarr;</a>}
+          {c.url && <a href={c.url} rel="noopener">View source</a>}
         </div>
       ))}
     </>
@@ -195,13 +198,15 @@ const description = data.seo_description ?? (n
 
 <style>
   h1.term {
-    font-family: "Charter", "Source Serif Pro", Georgia, serif;
-    font-size: 3.2rem; font-weight: 500;
-    line-height: 1.05; margin: 0 0 0.4rem;
-    letter-spacing: -0.01em;
+    font-family: var(--serif);
+    font-size: clamp(2.6rem, 8vw, 4rem); font-weight: 600;
+    line-height: 1.02; margin: 0 0 0.4rem;
+    letter-spacing: -0.025em;
+    /* Long single words (Intersectionality) are wider than a phone screen. */
+    hyphens: auto; overflow-wrap: break-word;
   }
   .pronunciation {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-style: italic; color: var(--ink-soft);
     font-size: 1.05rem; margin-bottom: 1.2rem;
   }
@@ -210,8 +215,8 @@ const description = data.seo_description ?? (n
     margin-bottom: 0.4rem;
   }
   .glance {
-    background: var(--bg-card); border: 1px solid var(--rule);
-    border-radius: 4px; padding: 1.2rem 1.4rem;
+    background: var(--bg-accent);
+    border-radius: 16px; padding: 0.6rem 1.4rem 0.8rem;
   }
   .glance-table {
     width: 100%; border-collapse: collapse; font-size: 0.93rem;
@@ -223,15 +228,15 @@ const description = data.seo_description ?? (n
   }
   .glance-table tr:last-child td { border-bottom: none; }
   .glance-table th {
-    font-family: "Charter", Georgia, serif;
-    font-weight: 500; font-size: 0.78rem;
-    text-transform: uppercase; letter-spacing: 0.08em;
+    font-family: var(--serif);
+    font-weight: 700; font-size: 0.82rem; font-family: var(--sans);
     color: var(--ink-muted); padding-bottom: 0.5rem;
   }
-  .glance-table td.year { color: var(--ink-muted); font-variant-numeric: tabular-nums; width: 70px; }
-  .glance-table td.org a { color: var(--ink); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+  .glance-table td.year { color: var(--ink-muted); font-family: var(--mono); font-size: 0.86rem; width: 70px; }
+  .glance-table td.org a { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
   .glance-table td.org a:hover { color: var(--accent); border-bottom-color: var(--accent); }
   .glance-table td.pos { text-align: right; }
+  .glance-table th:last-child { text-align: right; }
 
   .section-note {
     font-size: 0.92rem; color: var(--ink-soft);
@@ -239,14 +244,14 @@ const description = data.seo_description ?? (n
   }
 
   .context {
-    background: var(--bg-card);
-    border-left: 4px solid var(--accent);
+    background: var(--bg-accent);
+    border-radius: 16px;
     padding: 1.2rem 1.4rem;
     font-size: 0.95rem;
     margin-bottom: 1rem;
   }
   .context-label {
-    font-size: 0.78rem; text-transform: uppercase;
+    font-size: 0.78rem;
     letter-spacing: 0.08em; color: var(--ink-muted);
     margin-bottom: 0.4rem;
   }
@@ -260,7 +265,7 @@ const description = data.seo_description ?? (n
   }
   .xref-list li:last-child { border-bottom: none; }
   .xref-term {
-    font-family: "Charter", Georgia, serif;
+    font-family: var(--serif);
     font-weight: 500; font-size: 1.05rem;
     color: var(--accent); text-decoration: none;
     border-bottom: 1px dotted var(--accent-soft);
@@ -269,19 +274,19 @@ const description = data.seo_description ?? (n
   .xref-relation {
     font-size: 0.78rem; color: var(--ink-muted);
     margin-left: 0.6rem;
-    text-transform: uppercase; letter-spacing: 0.05em;
+    letter-spacing: 0.05em;
   }
   .xref-note { margin: 0.3rem 0 0; font-size: 0.93rem; color: var(--ink-soft); }
   .xref-glossary-tag {
     font-size: 0.7rem; color: var(--ink-muted);
     margin-left: 0.5rem; padding: 0.05rem 0.4rem;
     border: 1px solid var(--accent-soft); border-radius: 3px;
-    text-transform: uppercase; letter-spacing: 0.05em;
+    letter-spacing: 0.05em;
   }
 
   .audience {
-    background: var(--bg-accent);
-    border-radius: 4px;
+    background: var(--accent-tint);
+    border-radius: 16px;
     padding: 1.4rem 1.6rem;
   }
   .audience dl { margin: 0; }
@@ -302,5 +307,11 @@ const description = data.seo_description ?? (n
     border-top: 1px solid var(--rule);
     font-size: 0.82rem; color: var(--ink-muted);
     display: flex; flex-wrap: wrap; gap: 1.5rem;
+  }
+  @media (max-width: 560px) {
+    .glance { padding: 0.4rem 1rem 0.6rem; }
+    .glance-table { font-size: 0.88rem; }
+    .glance-table td.year { width: 3.4rem; }
+    .glance-table td.org { padding-right: 0.5rem; }
   }
 </style>

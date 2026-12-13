@@ -1,0 +1,4 @@
+  1 failed
+    [firefox-landscape] › tests/e2e/launch.spec.ts:66:5 › /search/ works by keyboard with a visible focus outline in light mode 
+  30 skipped
+  474 passed (1.3m)

@@ -65,7 +65,7 @@ const entryUpdated = entry.entry_updated
         {" "}
         &middot;{" "}
         <a class="source-link" href={entry.source_url} rel="noopener">
-          source &rarr;
+          source
         </a>
       </>
     )}
@@ -76,69 +76,30 @@ const entryUpdated = entry.entry_updated
   .source-card {
     background: var(--bg-card);
     border: 1px solid var(--rule);
-    border-radius: 4px;
-    padding: 1.4rem 1.6rem;
-    margin-bottom: 1.2rem;
+    border-radius: 16px;
+    padding: 1.3rem 1.5rem 1.2rem;
+    margin-bottom: 1rem;
+    box-shadow: var(--shadow);
   }
-  .source-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 1rem;
-    flex-wrap: wrap;
-    margin-bottom: 0.6rem;
-  }
-  .source-org {
-    font-family: "Charter", Georgia, serif;
-    font-size: 1.15rem;
-    font-weight: 500;
-    margin: 0;
-    display: flex;
-    align-items: baseline;
-    gap: 0.7rem;
-    flex-wrap: wrap;
-  }
-  .source-org a {
-    color: var(--ink);
-    text-decoration: none;
-    border-bottom: 1px solid transparent;
-  }
-  .source-org a:hover {
-    color: var(--accent);
-    border-bottom-color: var(--accent);
-  }
-  .source-meta {
-    font-size: 0.85rem;
-    color: var(--ink-muted);
-    font-variant-numeric: tabular-nums;
-  }
-  .source-meta .dot { color: var(--rule); margin: 0 0.4rem; }
+  .source-head { display: flex; justify-content: space-between; align-items: baseline; gap: 0.4rem 1rem; flex-wrap: wrap; margin-bottom: 0.4rem; }
+  .source-org { font-family: var(--sans); font-size: 1.08rem; font-weight: 700; margin: 0; display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
+  .source-org a { color: var(--ink); text-decoration: none; }
+  .source-org a:hover { color: var(--accent); text-decoration: underline; }
+  .source-meta { font-family: var(--mono); font-size: 0.82rem; color: var(--ink-muted); }
+  .source-meta .dot { color: var(--line-strong); margin: 0 0.4rem; }
   .source-quote {
-    font-family: "Charter", "Source Serif Pro", Georgia, serif;
-    font-style: italic;
-    font-size: 1.05rem;
-    line-height: 1.55;
-    color: var(--ink);
-    border-left: 3px solid var(--accent);
-    padding-left: 1rem;
-    margin: 0.8rem 0 1rem;
+    font-family: var(--serif); font-style: italic; font-size: 1.12rem; line-height: 1.55; color: var(--ink);
+    margin: 0.9rem 0; padding: 0.1rem 0 0.1rem 1.1rem; border-left: 3px solid var(--accent-line);
   }
-  .source-para {
-    font-size: 0.95rem;
-    color: var(--ink-soft);
-    margin: 0 0 0.6rem;
+  .source-para { font-size: 0.97rem; color: var(--ink-soft); margin: 0 0 0.7rem; }
+  .source-foot { font-size: 0.85rem; color: var(--ink-muted); padding-top: 0.7rem; border-top: 1px solid var(--rule-soft); }
+  .source-loc { font-style: italic; }
+  .source-link { color: var(--accent); font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent-line); }
+  .source-link:hover { text-decoration-color: var(--accent); }
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .source-card { animation: card-in linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    }
   }
-  .source-foot {
-    font-size: 0.82rem;
-    color: var(--ink-muted);
-  }
-  .source-loc {
-    font-style: italic;
-  }
-  .source-link {
-    color: var(--accent);
-    text-decoration: none;
-    border-bottom: 1px solid transparent;
-  }
-  .source-link:hover { border-bottom-color: var(--accent); }
+  @keyframes card-in { from { transform: translateY(22px); } }
 </style>

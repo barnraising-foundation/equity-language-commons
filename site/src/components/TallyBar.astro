@@ -1,0 +1,48 @@
+---
+// Where the guides land on one term: one segment per position, sized by how many
+// guides take it. Built from the guidance entries, so it can't drift from the page.
+import { REC_LABEL, type Recommendation } from "../lib/recommendations";
+
+interface Props {
+  term: string;
+  guidance: { recommendation: Recommendation }[];
+}
+
+const { term, guidance } = Astro.props;
+const counts = new Map<Recommendation, number>();
+for (const g of guidance) counts.set(g.recommendation, (counts.get(g.recommendation) ?? 0) + 1);
+const rows = [...counts].sort((a, b) => b[1] - a[1]);
+const n = guidance.length;
+const label = `How ${n} style guide${n === 1 ? " rates" : "s rate"} "${term}": ${rows
+  .map(([rec, c]) => `${c} ${REC_LABEL[rec].toLowerCase()}`)
+  .join(", ")}.`;
+---
+
+<figure class="tally">
+  <div class="tally-bar" role="img" aria-label={label}>
+    {rows.map(([rec, c], i) => (
+      <span class={`seg seg-${rec}`} style={`flex-grow:${c};--i:${i}`}></span>
+    ))}
+  </div>
+  <figcaption class="tally-key" aria-hidden="true">
+    {rows.map(([rec, c]) => (
+      <span class={`badge badge-${rec}`}><b>{c}</b> {REC_LABEL[rec]}</span>
+    ))}
+  </figcaption>
+</figure>
+
+<style>
+  .tally { margin: 1.4rem 0 0.5rem; }
+  .tally-bar { display: flex; gap: 3px; height: 14px; border-radius: 999px; overflow: hidden; }
+  .seg { flex-basis: 0; min-width: 10px; transform-origin: left; animation: grow 700ms cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i) * 90ms); }
+  .seg-use { background: var(--use-ink); }
+  .seg-use-with-care { background: var(--care-ink); }
+  .seg-non-preferred { background: var(--nonpref-ink); }
+  .seg-avoid { background: var(--avoid-ink); }
+  .seg-contested { background: var(--contested-ink); }
+  .seg-evolving { background: var(--evolving-ink); }
+  .seg-reclaimed-in-community { background: var(--reclaimed-ink); }
+  .tally-key { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.7rem; }
+  .tally-key b { font-weight: 800; margin-right: 0.15em; }
+  @keyframes grow { from { transform: scaleX(0); } }
+</style>

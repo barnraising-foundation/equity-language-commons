@@ -4,9 +4,15 @@
 Per guidance entry on every term page:
   V1  quote-in-archive: every ellipsis-segment of the quote must appear in the
       normalized text of the entry's local archive
+      SUMMARY-ONLY: the archive is our own summary or notes (listed in
+      notes/verification/summary-archives.txt or marked archive_kind: summary),
+      so it can't verify a quote; this beats any human-verified override.
   V2  confidence audit: VERIFIED-ARCHIVED + failed V1 = FAIL (label is a lie);
       PARTIAL + passed V1 = upgrade suggestion
-  V3  url liveness: HEAD→GET fallback on source_url (skip with --no-net)
+  V3  url liveness: HEAD→GET fallback on source_url (skip with --no-net).
+      OK / MOVED (answers from a different address after a redirect, which
+      may be temporary; listed separately so it isn't mistaken for a dead link) / BOT-PROTECTED (host blocks
+      scripts, see BOT_PROTECTED; not fetched) / DEAD
   V4  cross-reference: org_slug must match a source page; year must match the
       source page year or a version_history year
 
@@ -23,7 +29,11 @@ import os
 import re
 import sys
 import unicodedata
+import urllib.parse
 import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from lib import is_summary_archive, listed_summaries  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TERMS = os.path.join(ROOT, "site/src/content/terms")
@@ -140,6 +150,7 @@ def resolve_archive(local_archive, org_slug):
 # pairs whose quotes were hand-verified against the source PDF/scrape even
 # though the extraction .md cannot exact-match them. Edit a page quote →
 # remove its row so it re-verifies.
+SUMMARIES = listed_summaries()
 OVERRIDES = set()
 _ov = os.path.join(OUTDIR, "layer1-verified-overrides.yml")
 if os.path.exists(_ov):
@@ -168,21 +179,43 @@ for f in glob.glob(f"{SOURCES}/*.md"):
 
 # ---------- url check ----------
 
+# Hosts that block scripted requests, so a script can't tell a working link
+# from a dead one. Their links are reported as BOT-PROTECTED, not DEAD.
+BOT_PROTECTED = {
+    # Imperva bot wall: a script gets a 302 back to the same URL plus a
+    # cookie, then a 403 challenge page. The Sierra Club PDF loads normally
+    # in a browser (checked by hand 2026-11-22); quotes are verified against
+    # the local archive copy instead.
+    "www.sierraclub.org",
+    # Cloudflare "Just a moment..." challenge (403) for scripts since
+    # 2026-11-22. Checked by hand in a browser 2026-11-22: the guide page
+    # loads (title "GCJT Style Guide for Trauma-Informed Journalism", dated
+    # June 22, 2021) and carries the cited quotes; quotes are also verified
+    # against the local archive copy.
+    "gcjt.org",
+}
+
+
 def url_alive(url):
+    """Returns (verdict, detail): OK, MOVED, BOT-PROTECTED or DEAD."""
+    if urllib.parse.urlsplit(url).hostname in BOT_PROTECTED:
+        return "BOT-PROTECTED", "host blocks scripts; check by hand"
     for method in ("HEAD", "GET"):
         try:
             req = urllib.request.Request(url, method=method, headers={
                 "User-Agent": "Mozilla/5.0 (ELC verify-content)"})
             with urllib.request.urlopen(req, timeout=15) as r:
                 if r.status < 400:
-                    return True, r.status
+                    if r.geturl() != url:
+                        return "MOVED", f"{r.status} now at {r.geturl()}"
+                    return "OK", r.status
         except urllib.error.HTTPError as e:
             if method == "GET":
-                return False, e.code
+                return "DEAD", e.code
         except Exception as e:
             if method == "GET":
-                return False, str(e)[:60]
-    return False, "unreachable"
+                return "DEAD", str(e)[:60]
+    return "DEAD", "unreachable"
 
 
 # ---------- main loop ----------
@@ -229,6 +262,10 @@ for path in term_files:
             if not arch:
                 results.append({**rec, "check": "V1", "verdict": "NO-ARCHIVE",
                                 "detail": local_archive})
+            elif is_summary_archive(arch, SUMMARIES):
+                results.append({**rec, "check": "V1", "verdict": "SUMMARY-ONLY",
+                                "detail": f"{os.path.basename(arch)} is a summary, "
+                                          "not source text"})
             else:
                 hay, hay_w = archive_text(arch)
                 # PDF extractions sometimes drop hyphens at line breaks
@@ -302,10 +339,11 @@ for path in term_files:
 
             # V2 confidence audit
             v1 = results[-1]["verdict"]
-            if conf == "VERIFIED-ARCHIVED" and v1 == "MISS":
+            if conf == "VERIFIED-ARCHIVED" and v1 in ("MISS", "SUMMARY-ONLY"):
                 results.append({**rec, "check": "V2", "verdict": "FAIL",
-                                "detail": "labeled VERIFIED-ARCHIVED but quote "
-                                          "not found in archive"})
+                                "detail": "labeled VERIFIED-ARCHIVED but "
+                                + ("its archive is a summary" if v1 == "SUMMARY-ONLY"
+                                   else "quote not found in archive")})
             elif conf == "PARTIAL" and v1 == "OK":
                 results.append({**rec, "check": "V2", "verdict": "UPGRADE",
                                 "detail": "PARTIAL but quote verifies — bump "
@@ -315,14 +353,13 @@ for path in term_files:
         if url and not NO_NET:
             if url not in checked_urls:
                 checked_urls[url] = url_alive(url)
-            ok, code = checked_urls[url]
+            verdict, code = checked_urls[url]
             # 401/403 on a login-gated/paywalled source is expected
-            if not ok and str(code) in ("401", "403") and any(
+            if verdict == "DEAD" and str(code) in ("401", "403") and any(
                     p.get("gated") for p in source_pages.get(org_slug, [])):
-                ok = True
+                verdict = "OK"
                 code = f"{code} (gated — expected)"
-            results.append({**rec, "check": "V3",
-                            "verdict": "OK" if ok else "DEAD",
+            results.append({**rec, "check": "V3", "verdict": verdict,
                             "detail": f"{code} {url}"})
 
         # V4 cross-reference
@@ -348,8 +385,10 @@ def count(check, verdict):
 
 
 bad = [r for r in results if r["verdict"] in
-       ("MISS", "FAIL", "DEAD", "NO-ARCHIVE", "YEAR-MISMATCH", "TRUNCATED")]
+       ("MISS", "FAIL", "DEAD", "NO-ARCHIVE", "YEAR-MISMATCH", "TRUNCATED",
+        "SUMMARY-ONLY")]
 upgrades = [r for r in results if r["verdict"] == "UPGRADE"]
+moved = [r for r in results if r["check"] == "V3" and r["verdict"] == "MOVED"]
 
 with open(f"{OUTDIR}/layer1-report.md", "w") as f:
     f.write("# Layer 1 verification report\n\n")
@@ -358,10 +397,13 @@ with open(f"{OUTDIR}/layer1-report.md", "w") as f:
             f"{count('V1','LOOSE')} loose-match, "
             f"{count('V1','GAPPED')} gapped(extraction noise), "
             f"{count('V1','HUMAN-VERIFIED')} human-verified, "
-            f"{count('V1','NO-ARCHIVE')} no-archive\n")
+            f"{count('V1','NO-ARCHIVE')} no-archive, "
+            f"{count('V1','SUMMARY-ONLY')} summary-only (not checkable)\n")
     f.write(f"- V2 confidence: {count('V2','FAIL')} FAIL, "
             f"{len(upgrades)} upgrade suggestions\n")
-    f.write(f"- V3 urls: {count('V3','OK')} OK, {count('V3','DEAD')} dead\n")
+    f.write(f"- V3 urls: {count('V3','OK')} OK, {count('V3','DEAD')} dead, "
+            f"{len(moved)} moved, {count('V3','BOT-PROTECTED')} "
+            "bot-protected (not checkable by script)\n")
     f.write(f"- V4 cross-ref: {count('V4','FAIL')} FAIL, "
             f"{count('V4','YEAR-MISMATCH')} year mismatches\n\n")
     if bad:
@@ -369,6 +411,10 @@ with open(f"{OUTDIR}/layer1-report.md", "w") as f:
         for r in bad:
             f.write(f"- **{r['check']} {r['verdict']}** `{r['page']}` "
                     f"({r['org_slug']}): {r['detail']}\n")
+    if moved:
+        f.write("\n## Redirected links (check whether the move is permanent before updating)\n\n")
+        for r in moved:
+            f.write(f"- `{r['page']}` ({r['org_slug']}): {r['detail']}\n")
     if upgrades:
         f.write("\n## Upgrade suggestions (PARTIAL → VERIFIED-ARCHIVED)\n\n")
         for r in upgrades:

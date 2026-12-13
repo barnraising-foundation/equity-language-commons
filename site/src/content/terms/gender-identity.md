@@ -21,12 +21,13 @@ guidance:
     org_slug: "gcjt"
     year: 2021
     entry_updated: null
-    source_url: "https://dartcenter.org/resources/style-guide-trauma-informed-journalism"
+    source_url: "https://gcjt.org/resources/gcjt-style-guide-trauma-informed-journalism"
     local_archive: "source-guides/discovered/gcjt-style-guide-trauma-2021.md"
     recommendation: "use"
     derived_from: []
     quote: "Only refer to an individual's gender if it's pertinent to a story. Seek permission from sources when publishing details about gender if doing so could result in repercussions for that person."
     quote_loc: "Gender Identity entry"
+    term_check_override: "Sits under GCJT's 'Gender Identity' entry."
     paraphrase: "GCJT defines gender identity as how people feel about and present their gender, which may align with or differ from sex assigned at birth, and pairs the definition with two trauma-informed rules: mention gender only when pertinent, and seek consent before publishing gender details that could put a source at risk."
     confidence: "VERIFIED-ARCHIVED"
   - org: "American Psychological Association"
@@ -69,7 +70,7 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "use"
     derived_from: []

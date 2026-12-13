@@ -57,12 +57,13 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "use"
     derived_from: []
     quote: "Refers to someone who doesn't experience sexual attraction, and may or may not experience romantic attraction (aromantic). More closely associated with sexual orientation than with gender; not synonymous with agender or gender-nonconforming."
     quote_loc: "Sexual Orientation → asexual (noun, adj.)"
+    term_check_override: "The source's own entry for this term (Sexual Orientation → asexual (noun, adj.)); the definition doesn't repeat the headword."
     paraphrase: "NLGJA's 2025 stylebook places asexual under sexual orientation, not gender, and draws an explicit boundary: asexual is not synonymous with agender or gender-nonconforming. The entry distinguishes sexual from romantic attraction, cross-referencing aromantic, and treats the term as one a person uses for themselves."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

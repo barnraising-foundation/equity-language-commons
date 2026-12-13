@@ -14,17 +14,47 @@ const sourceOrganizations = new Set(sources.map((s) => s.data.org_slug));
 <BaseLayout
   title="Equity Language Commons"
   description="Cross-referenced omnibus of progressive equity-language guidance. Per term, every source organization's rule side-by-side."
+  mainClass="home"
 >
-  <p class="kicker">Cross-reference</p>
-  <h1>Equity Language <em class="brand">Commons</em></h1>
+  <div class="hero">
+  <img
+    class="painting"
+    fetchpriority="high"
+    src="/media/art/potthast-1800.webp"
+    srcset="/media/art/potthast-900.webp 900w, /media/art/potthast-1800.webp 1800w"
+    sizes="100vw"
+    width="1800"
+    height="1391"
+    alt="Edward Potthast's painting In the Surf: a crowd of bathers in bright swimsuits wading into the breaking waves, a girl in yellow and pink sitting on the sand in front."
+  />
+  <div class="hero-card">
+  <h1>Equity Language Commons</h1>
   <p class="lede">
     Every progressive equity-language style guide says something a little different. This commons puts them next to each other: per term, by year, with the source's own words, so you can see where they agree, where they disagree, and what's shifted since 2013.
   </p>
 
   <div class="actions">
-    <a class="btn primary" href="/glossary/">Browse the Glossary &rarr;</a>
+    <a class="btn primary" href="/glossary/">Browse the Glossary</a>
     <a class="btn" href="/chapters/race-ethnicity/">Open the Race &amp; Ethnicity chapter</a>
   </div>
+
+    <section class="stats">
+      <div>
+        <strong>{liveTerms.length}</strong>
+        <span>term{liveTerms.length === 1 ? "" : "s"} published</span>
+      </div>
+      <div>
+        <strong>{sourceOrganizations.size}</strong>
+        <span>source organization{sourceOrganizations.size === 1 ? "" : "s"}</span>
+      </div>
+      <div>
+        <strong>{liveChapters.length}</strong>
+        <span>chapter{liveChapters.length === 1 ? "" : "s"}</span>
+      </div>
+    </section>
+  </div>
+  </div>
+  <p class="credit">Painting: Edward H. Potthast, <a href="https://clevelandart.org/art/2001.41.a"><i>In the Surf</i></a>, c. 1910. The Cleveland Museum of Art, Gift of Virginia Rose Glidden and family and Mr. and Mrs. William H. Marlatt Fund, 2001.41.a. Open Access (CC0).</p>
 
   <figure class="film">
     <video
@@ -35,6 +65,7 @@ const sourceOrganizations = new Set(sources.map((s) => s.data.org_slug));
       height="1080"
     >
       <source src="/media/launch.mp4" type="video/mp4" />
+      <track kind="captions" srclang="en" label="English" src="/media/launch.en.vtt" default />
       Your browser can&rsquo;t play this video.
       <a href="/media/launch.mp4">Download it instead</a>.
     </video>
@@ -43,20 +74,6 @@ const sourceOrganizations = new Set(sources.map((s) => s.data.org_slug));
     </figcaption>
   </figure>
 
-  <section class="stats">
-    <div>
-      <strong>{liveTerms.length}</strong>
-      <span>term{liveTerms.length === 1 ? "" : "s"} published</span>
-    </div>
-    <div>
-      <strong>{sourceOrganizations.size}</strong>
-      <span>source organization{sourceOrganizations.size === 1 ? "" : "s"}</span>
-    </div>
-    <div>
-      <strong>{liveChapters.length}</strong>
-      <span>chapter{liveChapters.length === 1 ? "" : "s"}</span>
-    </div>
-  </section>
 
   <h2>How to read an entry</h2>
   <ol>
@@ -74,89 +91,41 @@ const sourceOrganizations = new Set(sources.map((s) => s.data.org_slug));
 </BaseLayout>
 
 <style>
-  .brand { color: var(--accent); font-style: normal; font-weight: 500; }
-  .lede {
-    font-family: "Charter", Georgia, serif;
-    font-size: 1.25rem;
-    line-height: 1.55;
-    color: var(--ink);
-    margin: 0 0 2rem;
-    max-width: 56ch;
+  :global(main.home) { max-width: none; padding-top: 0; }
+  :global(main.home) > :not(.hero):not(.credit) { max-width: 760px; margin-left: auto; margin-right: auto; }
+  .hero { position: relative; margin: 0 -1.5rem; overflow-x: clip; }
+  .painting { display: block; width: 100%; height: clamp(190px, 28vw, 360px); object-fit: cover; object-position: 50% 62%; background: #c9d6e0; }
+  .hero-card {
+    position: relative; max-width: 820px; margin: calc(-1 * clamp(60px, 9vw, 130px)) auto 0;
+    background: var(--bg-card); border-radius: 20px; padding: clamp(1.5rem, 4vw, 2.6rem) clamp(1.25rem, 4vw, 2.8rem) clamp(1.25rem, 3vw, 2rem);
+    box-shadow: 0 18px 50px rgba(17, 20, 24, 0.18);
   }
-  .actions {
-    display: flex;
-    gap: 0.8rem;
-    flex-wrap: wrap;
-    margin: 2rem 0 3rem;
-  }
-  .btn {
-    display: inline-block;
-    padding: 0.6rem 1.1rem;
-    border: 1px solid var(--rule);
-    border-radius: 4px;
-    background: var(--bg-card);
-    color: var(--ink);
-    text-decoration: none;
-    font-size: 0.95rem;
-    transition: border-color 120ms ease, color 120ms ease;
-  }
-  .btn:hover { border-color: var(--accent); color: var(--accent); }
-  .btn.primary {
-    background: var(--accent);
-    color: #fffdf8;
-    border-color: var(--accent);
-  }
-  .btn.primary:hover {
-    background: var(--accent-soft);
-    border-color: var(--accent-soft);
-    color: #fffdf8;
-  }
-  .film {
-    margin: 0 0 3rem;
-    max-width: 44rem;
-  }
-  /* No aspect-ratio here: the <video> carries width/height attributes, which
-     browsers already use as its default ratio. One source of truth. */
-  .film video {
-    display: block;
-    width: 100%;
-    height: auto;
-    background: var(--bg-card);
-    border: 1px solid var(--rule);
-    border-radius: 4px;
-  }
-  .film figcaption {
-    margin-top: 0.7rem;
-    font-size: 0.9rem;
-    color: var(--ink-soft);
-  }
-  .stats {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-    gap: 1rem;
-    margin: 2rem 0 3rem;
-    padding: 1.2rem 1.4rem;
-    background: var(--bg-card);
-    border: 1px solid var(--rule);
-    border-radius: 4px;
-  }
-  .stats div {
-    display: flex;
-    flex-direction: column;
-    gap: 0.2rem;
-  }
-  .stats strong {
-    font-family: "Charter", Georgia, serif;
-    font-size: 2rem;
-    font-weight: 500;
-    color: var(--accent);
-    line-height: 1;
-  }
-  .stats span {
-    font-size: 0.85rem;
-    color: var(--ink-soft);
-  }
-  ol li { margin-bottom: 0.6rem; }
-  .meta { margin-top: 3rem; font-size: 0.9rem; color: var(--ink-soft); }
+  .hero-card h1 { margin-bottom: 0.9rem; }
+  .lede { font-family: var(--serif); font-size: clamp(1.12rem, 2.4vw, 1.3rem); line-height: 1.55; color: var(--ink); margin: 0 0 1.6rem; max-width: 58ch; }
+  .actions { display: flex; gap: 0.7rem; flex-wrap: wrap; margin: 0 0 1.8rem; }
+  .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 0; padding: 1.2rem 0 0; border-top: 1px solid var(--rule); }
+  .stats div { display: flex; flex-direction: column; gap: 0.15rem; }
+  .stats strong { font-family: var(--serif); font-size: clamp(1.8rem, 5vw, 2.5rem); font-weight: 600; color: var(--accent); line-height: 1; font-variant-numeric: lining-nums; }
+  .stats span { font-size: 0.9rem; color: var(--ink-soft); font-weight: 600; }
+  .credit { max-width: 820px; margin: 0.9rem auto 3rem; padding: 0 1.5rem; font-size: 0.8rem; color: var(--ink-muted); }
+  .credit a { color: inherit; }
+  .film { margin: 0 auto 3rem; }
+  .film video { display: block; width: 100%; height: auto; background: var(--bg-accent); border-radius: 16px; box-shadow: var(--shadow); }
+  .film figcaption { margin-top: 0.7rem; font-size: 0.9rem; color: var(--ink-soft); }
+  ol { padding-left: 1.3rem; }
+  ol li { margin-bottom: 0.7rem; padding-left: 0.2rem; }
+  ol li::marker { color: var(--accent); font-weight: 800; }
+  .meta { margin-top: 3rem; font-size: 0.92rem; color: var(--ink-soft); }
   .meta a { color: var(--ink-soft); }
+  @media (max-width: 560px) {
+    .hero-card { margin-left: 0.75rem; margin-right: 0.75rem; border-radius: 16px; }
+    .stats { grid-template-columns: 1fr 1fr 1fr; gap: 0.6rem; }
+    .stats span { font-size: 0.8rem; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .painting { animation: settle 1.4s cubic-bezier(.2,.7,.2,1) both; }
+    .hero-card { animation: rise 700ms 150ms cubic-bezier(.2,.7,.2,1) both; }
+  }
+  @keyframes settle { from { transform: scale(1.04); } }
+  @keyframes rise { from { transform: translateY(28px); } }
 </style>

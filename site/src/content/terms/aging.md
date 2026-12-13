@@ -17,7 +17,7 @@ guidance:
     org_slug: "gcjt"
     year: 2021
     entry_updated: null
-    source_url: "https://dartcenter.org/resources/style-guide-trauma-informed-journalism"
+    source_url: "https://gcjt.org/resources/gcjt-style-guide-trauma-informed-journalism"
     local_archive: "source-guides/discovered/gcjt-style-guide-trauma-2021.md"
     recommendation: "use-with-care"
     derived_from: []
@@ -47,6 +47,7 @@ guidance:
     derived_from: []
     quote: "An ongoing, all-inclusive process rather than a label placed on older, frail adults."
     quote_loc: "Glossary entry, \"aging\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'aging'); the definition doesn't repeat the headword."
     paraphrase: "This is the only source on the page that defines \"aging\" as a standalone headword: GCJT and Sierra Club reach the word through framing guidance instead. The recommendation is \"use\": aging is the neutral, usable term, and the one trap is letting it quietly stand in for \"old\" or \"frail.\""
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

@@ -27,19 +27,20 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "avoid"
     derived_from: []
     quote: "Refers to the practice of building trust and eroding boundaries to facilitate the sexual abuse of a child or vulnerable adult. Avoid using these terms, even in quotes, to portray LGBTQ+ people broadly as predators or as \"recruiting\" people, particularly children."
     quote_loc: "Glossary entry, \"groomer, grooming\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'groomer, grooming'); the definition doesn't repeat the headword."
     paraphrase: "NLGJA defines the literal meaning, then directs journalists to avoid \"groomer\"/\"grooming\": even inside quotations: when used to cast LGBTQ+ people broadly as predators or as \"recruiting\" children. Its companion \"misleading associations\" entry lists \"grooming\" among terms that are likely false or defamatory in coverage of LGBTQ+ communities, and advises paraphrasing or fact-checking such quotes."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Trans Journalists Association"
     org_slug: "tja"
     year: 2026
     entry_updated: "2023-08-25"
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "use-with-care"
     derived_from: []

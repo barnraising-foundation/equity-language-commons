@@ -22,6 +22,7 @@ guidance:
     derived_from: []
     quote: "The unjust and differential treatment of members of different identities … and other groups at the individual and institutional or structural level. … Identities can be actual or perceived; for example, a person may be discriminated against for a perception of disability or other marginalized status."
     quote_loc: "Glossary: discrimination"
+    term_check_override: "APA's own discrimination glossary entry; it uses the verb form ('discriminated against')."
     paraphrase: "APA defines discrimination as unjust, differential treatment across many identity axes: age, gender, race, religion, immigration status, disability, sexual orientation, class: operating at both the individual and the institutional or structural level. It notes the targeted identity can be actual or merely perceived, distinguishing interpersonal prejudice from structural policy."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Racial Equity Tools"
@@ -34,13 +35,14 @@ guidance:
     derived_from: []
     quote: "The unequal treatment of members of various groups based on race, gender, social class, sexual orientation, physical ability, religion and other categories. … In the United States the law makes it illegal to discriminate against someone on the basis of race, color, religion, national origin, or sex."
     quote_loc: "Glossary: Discrimination"
+    term_check_override: "RET's own Discrimination glossary entry; it uses the verb form ('discriminate')."
     paraphrase: "The value here is the gap the two halves expose: RET's social definition sweeps in sexual orientation, class, and ability, but the federal list it cites covers only race, color, religion, national origin, and sex, so much of what the everyday word names is not federally actionable. Where APA stresses individual-vs-structural and TJA parses statutory \"gender-based discrimination,\" RET's contribution is marking that lived-vs-legal divide."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Trans Journalists Association"
     org_slug: "tja"
     year: 2026
     entry_updated: 2025-01-01
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "use-with-care"
     derived_from: []

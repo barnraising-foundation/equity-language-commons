@@ -18,12 +18,13 @@ guidance:
     org_slug: "ncdj"
     year: 2021
     entry_updated: null
-    source_url: "https://ncdj.org/style-guide/"
+    source_url: "https://cronkite.asu.edu/ncdj/disability-language-style-guide"
     local_archive: "source-guides/discovered/ncdj-disability-style-guide-2021.md"
     recommendation: "avoid"
     derived_from: []
     quote: "Avoid using these terms when describing a person with a disability or the programs designed to serve them, with the exception of government references or formal names of organizations and programs. … The term \"functional needs\" is preferred when a term is required."
     quote_loc: "Glossary entry: Special/special needs/functional needs: NCDJ Recommendation"
+    term_check_override: "The source's own entry for this term (Glossary entry: Special/special needs/functional needs: NCDJ Recommendation); the definition doesn't repeat the headword."
     paraphrase: "NCDJ: the chapter's anchor: directs writers to avoid \"special needs,\" except in government references or formal program names, and to name the specific disability instead. Where a general term is needed, it prefers \"functional needs.\" It also notes AP style urges avoiding \"special education\" in favor of describing the specific services."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Sierra Club"
@@ -60,6 +61,7 @@ guidance:
     derived_from: []
     quote: "Avoid using these terms when describing a person with a disability or the programs designed to serve them … The term functional needs is preferred when a term is required."
     quote_loc: "Glossary: special/special needs/functional needs"
+    term_check_override: "The source's own entry for this term (Glossary: special/special needs/functional needs); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide's entry, which aggregates NCDJ's wording, advises avoiding \"special needs\" when describing a person or a program (outside government and formal names), citing the specific disability instead and preferring \"functional needs\" when a general term is required."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

@@ -34,19 +34,20 @@ guidance:
     org_slug: "gcjt"
     year: 2021
     entry_updated: null
-    source_url: "https://dartcenter.org/resources/style-guide-trauma-informed-journalism"
+    source_url: "https://gcjt.org/resources/gcjt-style-guide-trauma-informed-journalism"
     local_archive: "source-guides/discovered/gcjt-style-guide-trauma-2021.md"
     recommendation: "use-with-care"
     derived_from: []
     quote: "Eschew outmoded terms that perpetuate negative stereotypes or evoke pity. … Instead, give precise references to specific conditions. People-first language will help avoid defining a person by their disability … Be mindful, however, that some people with disabilities, such as members of the Deaf community, prefer identity-first language."
     quote_loc: "Disabled, Disability entry"
+    term_check_override: "GCJT's 'Disabled, Disability' entry."
     paraphrase: "GCJT pairs a people-first default with an explicit identity-first exception: avoid pity-laden framing and prefer precise references to specific conditions, but recognize that some communities (the Deaf community among them) prefer identity-first language. The teaching is to check with the source for the preferred form."
     confidence: "VERIFIED-ARCHIVED"
   - org: "National Center on Disability and Journalism"
     org_slug: "ncdj"
     year: 2021
     entry_updated: null
-    source_url: "https://ncdj.org/style-guide/"
+    source_url: "https://cronkite.asu.edu/ncdj/disability-language-style-guide"
     local_archive: "source-guides/discovered/ncdj-disability-style-guide-2021.md"
     recommendation: "use"
     derived_from: []

@@ -44,6 +44,7 @@ guidance:
     recommendation: "avoid"
     quote: "Consider whether terms and phrasing are crass, inaccurate, or may reinforce stigma, implying criminalization or invoking fear (bum, indigent, vagrant, beggar) and take the time to re-word or frame the issue with adequate context to go against those patterns."
     quote_loc: "p. 21, Housing/Space: Specific Recommendations"
+    term_check_override: "SumOfUs Housing/Space recommendations; the listed words (bum, vagrant ...) are crass terms for unhoused people."
     paraphrase: "SumOfUs names four stigmatizing or criminalizing terms as avoided: bum, indigent, vagrant, beggar. The guidance is framed as anti-criminalization (not only politeness): these words carry legal and enforcement connotations and cue readers to treat people experiencing homelessness as a public-order problem rather than a policy failure."
     confidence: "VERIFIED-ARCHIVED"
 
@@ -75,7 +76,7 @@ external_references:
   - org: "Trans Journalists Association"
     org_slug: "tja"
     year: 2026
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     references: "Homelessness Reporting Guide: The Homelessness Beat Reporters Collective"
     references_url: "https://www.documentcloud.org/documents/25930326-homelessness-reporting-guide/"
@@ -85,7 +86,7 @@ methodological_context:
   - org: "National Center on Disability and Journalism"
     org_slug: "ncdj"
     year: 2021
-    source_url: "https://ncdj.org/style-guide/"
+    source_url: "https://cronkite.asu.edu/ncdj/disability-language-style-guide"
     local_archive: "source-guides/discovered/ncdj-disability-style-guide-2021.md"
     framework: "person-first vs. identity-first"
     note: "NCDJ formally retired its person-first default in 2021 in favor of 'ask case-by-case.' Scoped to disability, but methodologically the same move DSG applies to unhoused/homeless. Named here as framing, not as a guidance entry."

@@ -48,6 +48,7 @@ guidance:
     derived_from: []
     quote: "When writing about people of MENA descent, state the nation of origin … In all cases, it is best to allow individuals to self-identify…"
     quote_loc: "Glossary: American Arab, Middle Eastern, and North African (AMENA)"
+    term_check_override: "Sits under APA's 'American Arab, Middle Eastern, and North African (AMENA)' glossary heading."
     paraphrase: "APA places Arab within the broader AMENA category, which it spells out as American Arab, Middle Eastern, and North African: defined by nationality and ethnic origin in Arabia, the Middle East, and North Africa. It advises naming the specific nation of origin where possible: and, above all, deferring to how individuals self-identify."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

@@ -43,7 +43,7 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "use"
     derived_from: []
@@ -55,12 +55,13 @@ guidance:
     org_slug: "tja"
     year: 2026
     entry_updated: "2023-08-25"
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "use"
     derived_from: []
     quote: "A term that describes someone who falls under the trans umbrella and does not have a gender."
     quote_loc: "Glossary of Terms, \"agender (adj.)\" (updated 2023-08-25)"
+    term_check_override: "The source's own entry for this term (Glossary of Terms, 'agender (adj.)' (updated 2023-08-25)); the definition doesn't repeat the headword."
     paraphrase: "The Trans Journalists Association places agender under the trans umbrella and defines it simply as someone who does not have a gender."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

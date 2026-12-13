@@ -35,24 +35,26 @@ guidance:
     org_slug: "tja"
     year: 2026
     entry_updated: 2023-08-25
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "use-with-care"
     derived_from: []
     quote: "A term used by some trans and queer people that broadly encompasses Indigenous identity and spirituality, always capitalized. … When an Indigenous person uses this label for themself, ask how they define it and include appropriate context about their tribal or national identity."
     quote_loc: "Definitions → Two-Spirit (adj.)"
+    term_check_override: "The source's own entry for this term (Definitions → Two-Spirit (adj.)); the definition doesn't repeat the headword."
     paraphrase: "TJA defines Two-Spirit as an always-capitalized term encompassing Indigenous identity and spirituality whose meaning varies across tribal and cultural contexts. The guidance for writers: when an Indigenous person self-identifies this way, ask how they define it and supply context about their specific tribal or national identity."
     confidence: "VERIFIED-ARCHIVED"
   - org: "NLGJA: The Association of LGBTQ+ Journalists"
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "use-with-care"
     derived_from: []
     quote: "An Indigenous person in North America believed to possess a mixture of masculine and feminine spirits. … Its use and meaning can vary by tribe and individual. Use only in broad references or if an individual uses it. … Do not use the adjective two-spirited, which can carry disrespectful connotations."
     quote_loc: "Glossary entry: two-spirit (Gender, Gender Identity section)"
+    term_check_override: "The source's own entry for this term (Glossary entry: two-spirit (Gender, Gender Identity section)); the definition doesn't repeat the headword."
     paraphrase: "NLGJA defines two-spirit as an Indigenous North American identity that is not directly synonymous with any community under the LGBTQ+ umbrella, though two-spirits may also consider themselves LGBTQ+. Its rule mirrors the corpus: use only in broad references or when an individual uses it, and never the adjective 'two-spirited.' NLGJA styles the term lowercase and hyphenated, diverging from other sources' capitalization."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

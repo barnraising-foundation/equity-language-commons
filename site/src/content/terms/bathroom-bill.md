@@ -18,12 +18,13 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "avoid"
     derived_from: []
     quote: "Avoid this politically charged term for measures that seek to grant or deny public accommodations for transgender people; opponents to transgender equity often focus on access to public restrooms. Acceptable in direct quotes."
     quote_loc: "\"bathroom bill\" entry, A–B section"
+    term_check_override: "The source's own entry for this term ('bathroom bill' entry, A–B section); the definition doesn't repeat the headword."
     paraphrase: "NLGJA treats \"bathroom bill\" as a politically charged label for legislation governing public accommodations for transgender people, and notes the framing tracks opponents' focus on restroom access. It directs journalists to describe the measure rather than adopt the term, allowing it only inside direct quotes."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Movement Strategy Center"

@@ -1,0 +1,3 @@
+[1053/1053] [webkit-375] › tests/e2e/a11y.spec.ts:44:5 › every built page, chunk 8/8, has no WCAG 2 A/AA axe violations in dark mode
+  218 skipped
+  835 passed (2.9m)

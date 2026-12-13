@@ -32,19 +32,20 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "use"
     derived_from: []
     quote: "Refers to health treatments, such as counseling, puberty blockers, hormones and surgery, that help align traits of a person's gender expression…with their gender identity.…it is the phrase used by leading medical groups, including the American Medical Association and the American Academy of Pediatrics."
     quote_loc: "Glossary entry, \"gender-affirming care\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'gender-affirming care'); the definition doesn't repeat the headword."
     paraphrase: "NLGJA defines gender-affirming care as treatments that help align a person's gender expression with their gender identity, and explicitly endorses the phrase as the one used by leading medical groups including the AMA and AAP. It advises against overemphasizing surgery and notes the care is not limited to transgender people."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Trans Journalists Association"
     org_slug: "tja"
     year: 2026
     entry_updated: "2025-04-22"
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "use-with-care"
     derived_from: []

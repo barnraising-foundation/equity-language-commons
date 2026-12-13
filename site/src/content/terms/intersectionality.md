@@ -18,6 +18,7 @@ guidance:
     derived_from: []
     quote: "The complex, cumulative way in which the effects of multiple forms of discrimination combine, overlap, or intersect—especially in the experiences of marginalized individuals or groups—to produce and sustain complex inequities."
     quote_loc: "Glossary / Definitions of Terms: intersectionality"
+    term_check_override: "The source's own entry for this term (Glossary / Definitions of Terms: intersectionality); the definition doesn't repeat the headword."
     paraphrase: "APA defines intersectionality as the cumulative way multiple forms of discrimination combine to produce compounding inequities, and attributes the theory to Kimberlé Crenshaw's 1989 University of Chicago Legal Forum article, with the Combahee River Collective (1977) cited as an early expression."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Diversity Style Guide"
@@ -30,6 +31,7 @@ guidance:
     derived_from: []
     quote: "A lens that recognizes identities such as gender, race, class, sexual orientation and others cannot be examined in isolation from one another; they interact and intersect in individuals' lives, in society and in social systems."
     quote_loc: "Glossary: intersectionality"
+    term_check_override: "The source's own entry for this term (Glossary: intersectionality); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide frames intersectionality as a lens for seeing how identities interact rather than function in isolation, noting that a single person can simultaneously experience privilege and oppression across their different identities."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Racial Equity Tools"

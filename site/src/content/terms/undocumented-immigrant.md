@@ -78,6 +78,7 @@ guidance:
     derived_from: []
     quote: "Preferred terms to illegal alien, illegal immigrant, or illegal(s). … does not dehumanize them in the manner that such terms as aliens and illegals do."
     quote_loc: "Glossary entry: undocumented immigrant, undocumented individual"
+    term_check_override: "The source's own entry for this term (Glossary entry: undocumented immigrant, undocumented individual); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide names 'undocumented immigrant' (and 'undocumented individual') the preferred term over illegal alien, illegal immigrant, or illegals, because it points to a person's lack of documentation without dehumanizing them. It notes that in February 2021 USCIS itself moved to 'noncitizen,' 'undocumented noncitizen,' or 'undocumented individual.'"
     confidence: "VERIFIED-ARCHIVED"
   - org: "Define American"

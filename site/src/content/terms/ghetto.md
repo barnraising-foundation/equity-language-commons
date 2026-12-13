@@ -45,7 +45,7 @@ guidance:
     org_slug: "gcjt"
     year: 2021
     entry_updated: null
-    source_url: "https://dartcenter.org/resources/style-guide-trauma-informed-journalism"
+    source_url: "https://gcjt.org/resources/gcjt-style-guide-trauma-informed-journalism"
     local_archive: "source-guides/discovered/gcjt-style-guide-trauma-2021.md"
     recommendation: "avoid"
     derived_from: []
@@ -75,6 +75,7 @@ guidance:
     derived_from: []
     quote: "Term used as a synonyms for sections of cities inhabited by poor people or minorities. Avoid this term because of its negative connotations. Often the name of the neighborhood is the best choice. Section, district or quarter may also be used."
     quote_loc: "\"ghetto\" glossary entry"
+    term_check_override: "The source's own entry for this term ('ghetto' glossary entry); the definition doesn't repeat the headword."
     paraphrase: "DSG reproduces NABJ's guidance nearly word-for-word but splits the paired \"ghetto, inner city\" entry into a single-term one (its source URL still reads ghetto-inner-city). The substance is identical: avoid for the negative connotations, prefer the neighborhood's name or \"section,\" \"district,\" \"quarter\", so on this page it reflects the journalism-style consensus rather than a separate argument."
     confidence: "VERIFIED-ARCHIVED"
   - org: "SumOfUs"

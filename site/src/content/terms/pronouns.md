@@ -84,7 +84,7 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "use"
     quote: "Use of they/them/their as singular, gender-neutral pronouns is common enough to not require explanation. Do not avoid or write around these pronouns. … Avoid the term preferred pronouns, as it implies that calling people other than what they want to be called is a viable alternative."
@@ -96,7 +96,7 @@ guidance:
     org_slug: "tja"
     year: 2026
     entry_updated: null
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "use"
     quote: "When interviewing a trans source, ask what pronouns they want published. Some sources may request that you use different pronouns for publication than in person. … Avoid the phrase preferred pronouns. Someone's pronouns are not a preference, but rather the only appropriate way to refer to that person."

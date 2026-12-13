@@ -40,23 +40,11 @@ guidance:
     paraphrase: "Sierra Club accepts Latinx as gender-neutral but treats it as non-default. Triggers for using Latinx over Latino/Latina: individual self-identification, partner-org usage in published material, or explicit project-level conversation. Guide flags no community consensus."
     confidence: "VERIFIED-ARCHIVED"
 
-  - org: "Sierra Club"
-    org_slug: "sierra-club"
-    year: 2021
-    entry_updated: null
-    source_url: "https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf"
-    local_archive: "source-guides/Equity Language Guide Sierra Club 2021.pdf"
-    recommendation: "non-preferred"
-    quote: "The Sierra Club defaults to 'Latino,' not 'Hispanic,' to describe people of Latin American heritage or descent. As when discussing anyone's racial identity, however, you should use the language people use to describe themselves."
-    quote_loc: "p. 13, Racial and Ethnic Identity → Preferred Terms for Racial Identity (Hispanic discussion)"
-    paraphrase: "Sierra Club draws the Hispanic/Latino distinction explicitly: Hispanic refers to Spanish-language descent, Latino/a/x to Latin American origin. House default is Latino over Hispanic, overridden by self-identification."
-    confidence: "VERIFIED-ARCHIVED"
-
   - org: "Trans Journalists Association"
     org_slug: "tja"
     year: 2026
     entry_updated: 2023-08-25
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "use-with-care"
     quote: "Terms used by some as gender-neutral alternatives to Latino or Latina. Some prefer *Latine* — or less commonly, *Latin@* — to *Latinx*. Defer to an individual's use and do not apply it to those who do not self-describe with it."
@@ -73,6 +61,7 @@ guidance:
     recommendation: "evolving"
     quote: "Pronounced 'La-teen-ex.' A gender-neutral word, increasingly used instead of Latino and/or Latina, to refer to people of Latin American cultural or ethnic identity. The -x suffix replaces the standard o/-a ending of nouns and adjectives, used to signify grammatical gender in Spanish."
     quote_loc: "Latinx entry (lines 2206–2209 in archived markdown)"
+    term_check_override: "DSG's Latinx entry; the definition opens with the pronunciation instead of the headword."
     paraphrase: "DSG treats Latinx as a distinct entry alongside separately-maintained entries for Latine, Latina/Latino, and Hispanic. Describes the term's etymology and phonetics. Flags the 2019 Pew adoption data (see context_data)."
     confidence: "VERIFIED"
 
@@ -80,37 +69,13 @@ guidance:
     org_slug: "ngc"
     year: 2021
     entry_updated: null
-    source_url: "https://nativegov.org/resources/style-guide/"
+    source_url: "https://nativegov.org/resources/terminology-style-guide/"
     local_archive: "source-guides/Native-Governance-Center-Style-Guide-published-2021-02.pdf"
     recommendation: "use"
     quote: "Capitalize other racial and ethnic identifiers, such as Asian and Latinx."
     quote_loc: "p. 4, References to Racial, Ethnic, Cultural (and Political) Groups"
     paraphrase: "NGC uses Latinx as its example of a capitalized ethnic identifier and recommends individual identifiers over BIPOC aggregation. The guide's focus is Indigenous terminology; Latinx appears in passing rather than as a primary topic, which is why the entry doesn't engage the surrounding debate (Latine, self-ID nuance)."
     confidence: "VERIFIED"
-
-  - org: "SEIU"
-    org_slug: "seiu"
-    year: 2020
-    entry_updated: null
-    source_url: null
-    local_archive: "source-guides/SEIU Stylebook Jan 2020.pdf"
-    recommendation: "use"
-    quote: "Latino [always capitalized], Latina [if we know the person is female] … Hispanic [always capitalized]"
-    quote_loc: "pp. 17, 19: A-to-Z word style"
-    paraphrase: "SEIU's 2020 stylebook accepts both Hispanic and Latino/Latina as house terms, both capitalized, with Latina used only when gender is known. No mention of Latinx or Latine: the stylebook predates the peak Latinx debate and the rise of Latine."
-    confidence: "VERIFIED-ARCHIVED"
-
-  - org: "Annie E. Casey Foundation"
-    org_slug: "aecf"
-    year: 2013
-    entry_updated: null
-    source_url: null
-    local_archive: "source-guides/CaseyStyleManualComplete.pdf"
-    recommendation: "use"
-    quote: "For nouns: African American, Asian American, black, Hispanic, Latino, Native American, non-Hispanic white, white (do not use Caucasian) …"
-    quote_loc: "p. 14, Race and Ethnicity"
-    paraphrase: "Casey's 2013 guide lists both Hispanic and Latino as acceptable nouns in an approved-terms list. Pre-dates Latinx's mainstream emergence and the Hispanic/Latino distinction that later guides make explicit. Valuable as a 2013 baseline that shows how this part of the language has moved."
-    confidence: "VERIFIED-ARCHIVED"
 
   - org: "Racial Equity Tools"
     org_slug: "racial-equity-tools"
@@ -142,7 +107,7 @@ audience_notes:
   - audience: "Partner organizations / coalition work"
     note: "Defer to the partner org's own style: don't impose Latinx on an org that uses Latino, or vice versa (per Sierra Club 2021)."
 
-last_reviewed: 2026-04-24
+last_reviewed: 2026-11-22
 created: 2026-04-24
 contributors:
   - "Jordan Krueger"
@@ -154,13 +119,13 @@ contributors:
 
 Three patterns appear in the corpus:
 
-1. **Latino-default with Latinx on request**: Sierra Club (2021) accepts Latinx but defaults to Latino/Latina, using Latinx on self-ID or partner-org usage. SEIU (2020) shares the Latino-default but predates Latinx and doesn't address it.
-2. **Latinx used without qualification**: Native Governance Center (2021) uses Latinx as its example capitalized identifier (in passing, not as a worked-out position); Casey (2013) predates the debate.
+1. **Latino-default with Latinx on request**: Sierra Club (2021) accepts Latinx but defaults to Latino/Latina, using Latinx on self-ID or partner-org usage.
+2. **Latinx used without qualification**: Native Governance Center (2021) uses Latinx as its example capitalized identifier (in passing, not as a worked-out position).
 3. **Defer / audience-dependent**: TJA applies strict self-ID deferral; Racial Equity Tools frames the whole cluster as audience-dependent. DSG (whose recommendation here is "evolving") describes Latinx as "increasingly used" and maintains separate entries rather than setting a house default.
 
 There is a time trend in the data: **Latine is rising, Latinx is settling into a "use with care" / "evolving" posture.** The 2021 guides (Sierra Club, NGC) show no awareness of Latine. Among the 2023–2024 sources, DSG's Latine entry treats it as the more Spanish-usable form ("more easily pronounced than Latinx"), and TJA notes that some prefer Latine to Latinx. Latine's advantage is structural: it's pronounceable in Spanish, it follows the "e" gender-neutral pattern that Spanish speakers actually use, and it originated in Spanish-speaking LGBTQIA+ communities rather than as an English-internet coinage. Writing for Spanish-speaking or bilingual audiences is increasingly likely to call for Latine over Latinx, though self-identification still governs.
 
-A separate call: **Hispanic and Latino are not interchangeable, and later guides make that distinction explicit where earlier ones didn't.** "Hispanic" foregrounds Spanish-language heritage (includes Spain, excludes Brazil). "Latino/a/x" foregrounds Latin American geographic origin (excludes Spain, includes Brazil). Sierra Club (2021) and DSG (2023) both spell out this distinction; the 2013 Casey guide, written before this distinction had settled into style-guide practice, treats the terms as equivalent approved nouns. Use one or the other with intent, not as synonyms.
+A separate call: **Hispanic and Latino are not interchangeable, and later guides make that distinction explicit where earlier ones didn't.** "Hispanic" foregrounds Spanish-language heritage (includes Spain, excludes Brazil). "Latino/a/x" foregrounds Latin American geographic origin (excludes Spain, includes Brazil). Sierra Club (2021) and DSG (2023) both spell out this distinction. Use one or the other with intent, not as synonyms. Each guide's position on Hispanic and Latino, including earlier guides that list the two side by side, is on the [Hispanic](/terms/hispanic/) and [Latino](/terms/latino/) pages.
 
 The [Pew 3%/23% data](/sources/pew-research-center/), from a December 2019 survey published in August 2020, is the empirical claim the synthesis keeps returning to: only 3% of U.S. Hispanic/Latino adults used Latinx for themselves. That gap between progressive institutional uptake and community self-ID underlies the cautious posture of Sierra Club (use-with-care, default Latino) and TJA (strict self-ID deferral). DSG, citing the same Pew data, frames the term as "increasingly used" while flagging that many Latino/Hispanic people are unfamiliar with it.
 

@@ -78,6 +78,7 @@ guidance:
     recommendation: "use"
     quote: "Men, women and non-binary people may use this term to describe themselves."
     quote_loc: "Glossary, Gay entry (updated 5/31/2023)"
+    term_check_override: "The source's own entry for this term (Glossary, Gay entry (updated 5/31/2023)); the definition doesn't repeat the headword."
     paraphrase: "HRC defines gay as a same-gender attraction descriptor open to men, women, and non-binary people: broader than the men-only default found in older journalism style guides. The companion lesbian entry treats lesbian as the term for women (and non-binary people) attracted to women."
     confidence: "VERIFIED-ARCHIVED"
 
@@ -85,7 +86,7 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "use"
     quote: "Refers to men who are attracted to other men. Do not use as a singular noun: Juan is gay, not Juan is a gay. Acceptable in tight headlines and in quotations to refer collectively to gays and lesbians."

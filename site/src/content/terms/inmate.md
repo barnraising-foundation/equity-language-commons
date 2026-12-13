@@ -32,7 +32,7 @@ guidance:
     org_slug: "gcjt"
     year: 2021
     entry_updated: null
-    source_url: "https://dartcenter.org/resources/style-guide-trauma-informed-journalism"
+    source_url: "https://gcjt.org/resources/gcjt-style-guide-trauma-informed-journalism"
     local_archive: "source-guides/discovered/gcjt-style-guide-trauma-2021.md"
     recommendation: "use-with-care"
     derived_from: []
@@ -74,6 +74,7 @@ guidance:
     derived_from: []
     quote: "Avoid this term when referring to a person who is incarcerated. The Marshall Project … recommends referring to people who are confined in correctional facilities with constructions that include \"person\" or \"people,\" a subject's name and/or fixed biographical characteristics like age or state."
     quote_loc: "Glossary entry, “inmate”"
+    term_check_override: "The source's own entry for this term (Glossary entry, 'inmate'); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide advises against \"inmate,\" citing the Marshall Project's recommendation to use people-first constructions: \"incarcerated people,\" a subject's name, or fixed biographical details."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

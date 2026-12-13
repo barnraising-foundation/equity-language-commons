@@ -55,8 +55,8 @@ guidance:
 
 context_data:
   - label: "Chicano movement (1960s–1970s)"
-    claim: "The Chicano Movement (El Movimiento) of the 1960s–1970s reclaimed 'Chicano' as a politically conscious identity foregrounding Mexican-American working-class experience, Indigenous heritage, and resistance to assimilation. The movement included United Farm Workers organizing, the East LA walkouts, the Brown Berets, and the Crusade for Justice."
-    url: "https://www.archives.gov/research/hispanic/chicano-movement"
+    claim: "The Chicano Movement (El Movimiento) of the 1960s–1970s was a social movement aimed at combating institutional racism and winning equal labor and political rights. It included United Farm Workers organizing, the 1968 East LA walkouts, and the Brown Berets."
+    url: "https://prologue.blogs.archives.gov/2021/09/23/el-movimiento-the-chicano-movement-and-hispanic-identity-in-the-united-states/"
     relevance: "The political reclamation is the source of the term's current usage. Pre-1960s, 'Chicano' was largely a pejorative; the movement's reclamation is what makes it a self-identification of pride for many Mexican-Americans today. The political-pride framing distinguishes Chicano from Latino: Latino is largely a neutral descriptor; Chicano is a politicized self-identification."
 
   - label: "Geographic concentration"

@@ -33,19 +33,20 @@ guidance:
     org_slug: "tja"
     year: 2026
     entry_updated: "2023-08-25"
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "avoid"
     derived_from: []
     quote: "Once common ways of describing a trans person based on their assigned sex at birth, these terms are generally seen as outdated now. Transfeminine and transmasculine are more modern equivalents."
     quote_loc: "Glossary entry: male-to-female (MtF), female-to-male (FtM) (adj.)"
+    term_check_override: "The source's own entry for this term (Glossary entry: male-to-female (MtF), female-to-male (FtM) (adj.)); the definition doesn't repeat the headword."
     paraphrase: "The three sources here agree the directional forms are earlier shorthand but split on the replacement; TJA's is transfeminine / transmasculine, which names a broader gender register rather than the assigned-at-birth axis (APA's AFAB / AMAB) or the gender itself (NLGJA's trans man / trans woman). Pick the framing the sentence actually needs."
     confidence: "VERIFIED-ARCHIVED"
   - org: "NLGJA - The Association of LGBTQ Journalists"
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "avoid"
     derived_from: []

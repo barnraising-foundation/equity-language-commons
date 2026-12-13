@@ -39,6 +39,7 @@ guidance:
     recommendation: "non-preferred"
     quote: "Avoid as a synonym for White, unless used in demographic data. Updated February 2021"
     quote_loc: "Caucasian entry (lines 781–784 in archived markdown)"
+    term_check_override: "The source's own entry for this term (Caucasian entry (lines 781–784 in archived markdown)); the definition doesn't repeat the headword."
     paraphrase: "DSG's call matches Casey's underlying recommendation but carves out the same exception the minority entry uses: formal demographic-data contexts where Caucasian is the actual label being cited. Otherwise use White or white per house style."
     confidence: "VERIFIED"
 

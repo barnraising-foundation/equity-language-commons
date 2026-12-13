@@ -42,19 +42,20 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "avoid"
     derived_from: []
     quote: "Avoid this obsolete term in favor of gender transition or gender affirmation."
     quote_loc: "\"sex change\" entry"
+    term_check_override: "The source's own entry for this term ('sex change' entry); the definition doesn't repeat the headword."
     paraphrase: "NLGJA's stylebook gives \"sex change\" its own entry calling it an obsolete term, and points writers to \"gender transition\" or \"gender affirmation\" instead. The stylebook elsewhere cautions against overemphasizing surgery in describing a transition."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Trans Journalists Association"
     org_slug: "tja"
     year: 2026
     entry_updated: null
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "avoid"
     derived_from: []

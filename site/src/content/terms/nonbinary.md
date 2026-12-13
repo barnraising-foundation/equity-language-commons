@@ -52,13 +52,14 @@ guidance:
     derived_from: []
     quote: "Refers to people who do not subscribe to the gender binary. They might exist between or beyond the man-woman binary. Some use the term exclusively, while others may use it interchangeably with terms like genderqueer, genderfluid, gender nonconforming, gender diverse, or gender expansive."
     quote_loc: "Glossary, Nonbinary entry"
+    term_check_override: "The source's own entry for this term (Glossary, Nonbinary entry); the definition doesn't repeat the headword."
     paraphrase: "RET (quoting PFLAG) frames nonbinary as a term for people who exist between or beyond the man-woman binary, noting it can be used exclusively or interchangeably with genderqueer, genderfluid, and related terms, and can be combined with other descriptors (\"nonbinary woman,\" \"transmasc nonbinary\"). The entry centers respecting the words nonbinary people use for themselves."
     confidence: "VERIFIED-ARCHIVED"
   - org: "NLGJA: The Association of LGBTQ+ Journalists"
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "use"
     derived_from: []
@@ -70,7 +71,7 @@ guidance:
     org_slug: "tja"
     year: 2026
     entry_updated: null
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "use"
     derived_from: []

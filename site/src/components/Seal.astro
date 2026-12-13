@@ -1,0 +1,11 @@
+---
+// ELC's own round seal: a Barnraising tool seal (letters in the site's own color).
+interface Props { size?: number }
+const { size = 40 } = Astro.props;
+---
+
+<svg class="seal" viewBox="0 0 48 48" width={size} height={size} aria-hidden="true" focusable="false">
+  <circle cx="24" cy="24" r="24" fill="var(--accent)" />
+  <circle cx="24" cy="24" r="20.5" fill="none" stroke="var(--on-accent)" stroke-width="1.2" opacity=".55" />
+  <text x="24" y="29.6" text-anchor="middle" font-family="Figtree, sans-serif" font-weight="800" font-size="14" letter-spacing="-.2" fill="var(--on-accent)">ELC</text>
+</svg>

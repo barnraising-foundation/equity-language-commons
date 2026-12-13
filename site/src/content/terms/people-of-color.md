@@ -46,7 +46,7 @@ guidance:
     org_slug: "ngc"
     year: 2021
     entry_updated: null
-    source_url: "https://nativegov.org/resources/style-guide/"
+    source_url: "https://nativegov.org/resources/terminology-style-guide/"
     local_archive: "source-guides/Native-Governance-Center-Style-Guide-published-2021-02.pdf"
     recommendation: "non-preferred"
     quote: "Use Black, Indigenous, People of Color (BIPOC) rather than People of Color (POC) …"
@@ -87,6 +87,7 @@ guidance:
     recommendation: "use"
     quote: "color, persons of, workers of — Never: colored persons"
     quote_loc: "p. 10: A-to-Z word style"
+    term_check_override: "SEIU's A-to-Z entry 'color, persons of' (headword inverted)."
     paraphrase: "SEIU's compact entry codifies two rules at once: 'persons of color' (and 'workers of' parallel construction) is acceptable; 'colored persons' is never acceptable. The order: 'color, persons of': reflects the standard alphabetical sort by keyword. Confirms the late-2010s pre-BIPOC convention; SEIU's 2020 stylebook predates the post-Floyd BIPOC mainstreaming."
     confidence: "VERIFIED-ARCHIVED"
 

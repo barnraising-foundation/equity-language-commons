@@ -3,76 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=1200, height=630">
-<title>Equity Language Commons — social card</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400&display=block" rel="stylesheet">
+<title>Equity Language Commons social card</title>
 <style>
+  @font-face { font-family: "Figtree"; src: url("../site/public/fonts/figtree-latin.woff2") format("woff2"); font-weight: 300 900; font-display: block; }
+  @font-face { font-family: "Source Serif 4"; src: url("../site/public/fonts/source-serif-4-normal.woff2") format("woff2"); font-weight: 200 900; font-display: block; }
   :root {
-    --bg: #faf6ef;
-    --ink: #22201c;
-    --ink-soft: #5a564e;
-    --ink-muted: #8a857a;
-    --rule: #e5ddce;
+    --bg: #ffffff;
+    --ink: #1b1f24;
+    --ink-soft: #3d4550;
+    --rule: #e3e7ec;
     --accent: #a84c2a;
-    --use-bg: #e4ede0;   --use-ink: #3a5a2e;
-    --care-bg: #f5ead1;  --care-ink: #7a5b15;
-    --evolving-bg: #dfe7ef; --evolving-ink: #2d4c6b;
+    --on-accent: #ffffff;
+    --use-bg: #e3f3e8;   --use-ink: #1d5e3a;
+    --care-bg: #fdf1df;  --care-ink: #7a4706;
+    --evolving-bg: #e6eef9; --evolving-ink: #284d75;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: 1200px; height: 630px; overflow: hidden; }
-  body {
-    background: var(--bg);
-    font-family: system-ui, -apple-system, sans-serif;
-    color: var(--ink);
-    padding: 68px 76px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+  body { position: relative; background: var(--bg); font-family: "Figtree", sans-serif; color: var(--ink); }
+  .painting { position: absolute; inset: 0 0 auto 0; width: 1200px; height: 290px; object-fit: cover; object-position: 50% 60%; }
+  .card {
+    position: absolute; left: 70px; right: 70px; top: 130px; bottom: 40px;
+    background: var(--bg); border-radius: 26px; padding: 40px 48px 34px;
+    box-shadow: 0 20px 60px rgba(17, 20, 24, 0.22);
+    display: flex; flex-direction: column; justify-content: space-between;
   }
-  .kicker {
-    font-size: 21px;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: var(--ink-muted);
-  }
-  h1 {
-    font-family: "Source Serif 4", Charter, Georgia, serif;
-    font-weight: 400;
-    font-size: 64px;
-    line-height: 1.16;
-    letter-spacing: -0.01em;
-    max-width: 21ch;
-    margin-top: 26px;
-  }
+  .name { display: flex; align-items: center; gap: 16px; font-weight: 800; font-size: 28px; letter-spacing: -0.01em; }
+  h1 { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: 52px; line-height: 1.12; letter-spacing: -0.02em; margin-top: 24px; }
   h1 em { font-style: normal; color: var(--accent); }
-  .row { display: flex; align-items: center; gap: 16px; margin-top: 52px; }
-  .term {
-    font-family: "Source Serif 4", Charter, Georgia, serif;
-    font-size: 40px;
-    color: var(--accent);
-    margin-right: 10px;
-  }
-  .badge {
-    padding: 11px 24px;
-    border-radius: 4px;
-    font-size: 23px;
-    font-weight: 600;
-    letter-spacing: 0.015em;
-  }
+  .row { display: flex; align-items: center; gap: 12px; }
+  .term { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: 36px; margin-right: 10px; }
+  .badge { padding: 9px 22px; border-radius: 999px; font-size: 22px; font-weight: 700; }
   .b-use { background: var(--use-bg); color: var(--use-ink); }
   .b-care { background: var(--care-bg); color: var(--care-ink); }
   .b-evolving { background: var(--evolving-bg); color: var(--evolving-ink); }
-  footer {
-    border-top: 1px solid var(--rule);
-    padding-top: 26px;
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-  }
-  .url { font-size: 25px; letter-spacing: 0.04em; color: var(--accent); }
-  .counts { font-size: 23px; color: var(--ink-soft); }
-  .counts b { font-family: "Source Serif 4", Charter, Georgia, serif; font-weight: 400; color: var(--ink); }
+  .foot { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--rule); padding-top: 20px; margin-top: 22px; }
+  .url { font-size: 24px; font-weight: 700; color: var(--accent); }
+  .counts { font-size: 22px; color: var(--ink-soft); font-weight: 600; }
+  .counts b { color: var(--ink); font-weight: 800; }
 </style>
 </head>
 <!--
@@ -85,15 +53,15 @@
       --window-size=1200,630 --hide-scrollbars "file://$PWD/scripts/og-card.html"
     cp /tmp/og.png site/public/og.png
 
-  Source Serif 4 loads from Google Fonts here (render-time only, never shipped).
-  It is the site's own declared fallback for Charter, so the card matches the site.
+  Fonts and the painting load from site/public, so the card uses exactly what the
+  site ships (Figtree, Source Serif 4, the Potthast painting from the home page).
 
   Two things in this file are hand-copies and will drift silently -- nothing
   checks them, because this file is not part of the Astro build:
 
     * The :root palette is copied from site/src/styles/global.css. Re-sync it by
       hand if the site's palette changes.
-    * The "139 terms" / "37 source organizations" counts are hardcoded. Before
+    * The "138 terms" / "37 source organizations" counts are hardcoded. Before
       regenerating, check the real numbers:
         ls site/src/content/terms/*.md | wc -l
         grep -h '^org_slug:' site/src/content/sources/*.md | sort -u | wc -l
@@ -103,19 +71,27 @@
   describes what the card actually shows.
 -->
 <body>
-  <div>
-    <div class="kicker">Equity Language Commons</div>
-    <h1>Every guide says something different. <em>See them side by side.</em></h1>
-    <div class="row">
-      <span class="term">Latinx</span>
-      <span class="badge b-use">Use</span>
-      <span class="badge b-care">Use with care</span>
-      <span class="badge b-evolving">Evolving</span>
+  <img class="painting" src="../site/public/media/art/potthast-1800.webp" alt="">
+  <div class="card">
+    <div>
+      <div class="name">
+        <svg viewBox="0 0 48 48" width="52" height="52" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#a84c2a"/><circle cx="24" cy="24" r="20.5" fill="none" stroke="#fff" stroke-width="1.2" opacity=".55"/><text x="24" y="29.6" text-anchor="middle" font-family="Figtree" font-weight="800" font-size="14" fill="#fff">ELC</text></svg>
+        Equity Language Commons
+      </div>
+      <h1>Every guide says something different. <em>See them side by side.</em></h1>
+    </div>
+    <div>
+      <div class="row">
+        <span class="term">Latinx</span>
+        <span class="badge b-use">Use</span>
+        <span class="badge b-care">Use with care</span>
+        <span class="badge b-evolving">Evolving</span>
+      </div>
+      <div class="foot">
+        <span class="url">equitylanguagecommons.org</span>
+        <span class="counts"><b>138</b> terms &middot; <b>37</b> source organizations</span>
+      </div>
     </div>
   </div>
-  <footer>
-    <span class="url">equitylanguagecommons.org</span>
-    <span class="counts"><b>139</b> terms &middot; <b>37</b> source organizations</span>
-  </footer>
 </body>
 </html>

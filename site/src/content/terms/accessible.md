@@ -36,13 +36,14 @@ guidance:
     derived_from: []
     quote: "The opportunity to access programs, services and facilities for people with disabilities. The extent to which a facility is usable and approachable for people with disabilities."
     quote_loc: "Accessibility, accessible glossary entry"
+    term_check_override: "The source's own entry for this term (Accessibility, accessible glossary entry); the definition doesn't repeat the headword."
     paraphrase: "Alone among these sources, DSG gives a bare definition rather than a usage rule: it does not pit “accessible” against “handicapped” the way Sierra Club and NCDJ do, but supplies the concept underneath that rule: accessibility as a measurable property, how usable and approachable a facility actually is for people with disabilities."
     confidence: "VERIFIED-ARCHIVED"
   - org: "National Center on Disability and Journalism"
     org_slug: "ncdj"
     year: 2021
     entry_updated: null
-    source_url: "https://ncdj.org/style-guide/"
+    source_url: "https://cronkite.asu.edu/ncdj/disability-language-style-guide"
     local_archive: "source-guides/discovered/ncdj-disability-style-guide-2021.md"
     recommendation: "use"
     derived_from: []

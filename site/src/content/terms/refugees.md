@@ -18,7 +18,7 @@ guidance:
     org_slug: "gcjt"
     year: 2021
     entry_updated: null
-    source_url: "https://dartcenter.org/resources/style-guide-trauma-informed-journalism"
+    source_url: "https://gcjt.org/resources/gcjt-style-guide-trauma-informed-journalism"
     local_archive: "source-guides/discovered/gcjt-style-guide-trauma-2021.md"
     recommendation: "use-with-care"
     derived_from: []
@@ -54,12 +54,13 @@ guidance:
     org_slug: "tja"
     year: 2026
     entry_updated: 2023-08-25
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "use-with-care"
     derived_from: []
     quote: "When writing about asylum seekers who are transgender or otherwise gender-expansive, make sure to ask about gendered language (whether pronouns or titles, etc.) as well as what term they use to describe themselves…"
     quote_loc: "Reporting on asylum seekers or refugees"
+    term_check_override: "Sits under TJA's 'Reporting on asylum seekers or refugees' section."
     paraphrase: "The Trans Journalists Association does not object to 'refugee' but adds a self-identification and safety layer when reporting on trans or gender-expansive refugees and asylum seekers: ask which terms and gendered language a person uses for themselves, recognize that language varies across cultures, and protect identifying details that could jeopardize an asylum claim or endanger the person's community back home."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

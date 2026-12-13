@@ -64,7 +64,7 @@ guidance:
     org_slug: "diversity-style-guide"
     year: 2023
     entry_updated: null
-    source_url: "https://www.diversitystyleguide.com/glossary/intersex/"
+    source_url: "https://www.diversitystyleguide.com/glossary/intersex-adj/"
     local_archive: "source-guides/discovered/diversity-style-guide-2023-11.md"
     recommendation: "avoid"
     derived_from: []
@@ -88,7 +88,7 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "avoid"
     derived_from: []

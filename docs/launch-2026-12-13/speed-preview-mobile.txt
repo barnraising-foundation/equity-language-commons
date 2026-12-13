@@ -1,0 +1,8 @@
+/ perf 97 LCP 2.6 s CLS 0.002
+/terms/latinx/ perf 100 LCP 0.8 s CLS 0.002
+/chapters/race-ethnicity/ perf 100 LCP 0.8 s CLS 0
+/glossary/ perf 100 LCP 1.3 s CLS 0.004
+/sources/sierra-club/ perf 100 LCP 0.9 s CLS 0.002
+/about/ perf 100 LCP 0.8 s CLS 0.037
+/privacy/ perf 100 LCP 0.8 s CLS 0.001
+/search/ perf 100 LCP 0.8 s CLS 0

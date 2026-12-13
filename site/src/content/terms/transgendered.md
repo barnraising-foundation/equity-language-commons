@@ -66,24 +66,26 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "avoid"
     derived_from: []
     quote: "Do not use this offensive term that carries negative connotations, including the implication that something must have happened to make a person transgender, or that being transgender is a choice."
     quote_loc: "Glossary entry: transgendered"
+    term_check_override: "The source's own entry for this term (Glossary entry: transgendered); the definition doesn't repeat the headword."
     paraphrase: "NLGJA bars transgendered as offensive, noting it falsely suggests an external event made someone transgender or that being transgender is a choice."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Trans Journalists Association"
     org_slug: "tja"
     year: 2026
     entry_updated: null
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "avoid"
     derived_from: []
     quote: "This is outdated and is now widely considered offensive. Do not use it in news copy. Refer instead to transgender identity, transness or simply being transgender."
     quote_loc: "Glossary entry: transgendered"
+    term_check_override: "The source's own entry for this term (Glossary entry: transgendered); the definition doesn't repeat the headword."
     paraphrase: "As the most recent source on the page, TJA marks the firmest position: where the earlier guides treat the -ed form as a usage error to correct, TJA bars it from news copy outright and supplies the noun-phrase replacements (transgender identity, transness) for the spots where writers reach for the broken adjective."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

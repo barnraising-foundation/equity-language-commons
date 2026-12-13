@@ -24,6 +24,7 @@ guidance:
     derived_from: []
     quote: "A movement founded in 2013 in response to the lack of justice for Trayvon Martin. Their mission is to eradicate white supremacy and build local power to intervene in violence inflicted on Black communities by the state and vigilantes …"
     quote_loc: "Part I: Language Guide, \"Black Lives Matter\" definition (p. 5)"
+    term_check_override: "The source's own entry for this term (Part I: Language Guide, 'Black Lives Matter' definition (p. 5)); the definition doesn't repeat the headword."
     paraphrase: "Color of Change's protest-reporting language guide gives Black Lives Matter a dedicated definition, framing it as a movement founded in 2013 with a stated mission. It separately distinguishes the Black Lives Matter Network from the broader Movement for Black Lives coalition, so writers don't conflate the two."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Diversity Style Guide"
@@ -48,6 +49,7 @@ guidance:
     derived_from: []
     quote: "A political movement to address systemic and state violence against African Americans."
     quote_loc: "Glossary entry, \"Black Lives Matter\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'Black Lives Matter'); the definition doesn't repeat the headword."
     paraphrase: "Racial Equity Tools defines Black Lives Matter as a political movement against systemic and state violence, then quotes the movement's own founders at length, sourcing the language directly to the Black Lives Matter \"Herstory\" page rather than paraphrasing it."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Movement Strategy Center"
@@ -60,6 +62,7 @@ guidance:
     derived_from: []
     quote: "An ideological and political intervention in a world where Black lives are systematically and intentionally targeted for demise. It is an affirmation of Black humanity, Black contributions to society, and Black resilience in the face of deadly oppression."
     quote_loc: "Glossary entry, \"Black Lives Matter\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'Black Lives Matter'); the definition doesn't repeat the headword."
     paraphrase: "The Movement Strategy Center glossary carries a dedicated entry that pairs an ideological framing of Black Lives Matter with a factual one, also dating the political movement to 2013 and naming its three founders. Its language echoes the movement's own self-description."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

@@ -48,6 +48,7 @@ guidance:
     derived_from: []
     quote: "Avoid. Politically charged term implying that sexuality is the result of a conscious choice. Instead use sexual orientation."
     quote_loc: "Glossary entry, \"sexual preference\""
+    term_check_override: "The source's own entry for this term (Glossary entry, 'sexual preference'); the definition doesn't repeat the headword."
     paraphrase: "Where the other sources file \"sexual preference\" in an avoid/instead table, DSG is one of the two that supply a reason: it calls the term \"politically charged\": the objection is substantive, not stylistic, since \"preference\" smuggles in the premise that orientation is a conscious choice."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Movement Strategy Center"
@@ -66,7 +67,7 @@ guidance:
     org_slug: "nlgja"
     year: 2025
     entry_updated: null
-    source_url: "https://www.nlgja.org/stylebook/"
+    source_url: "https://www.nlgja.org/stylebook-on-lgbtq-terminology/"
     local_archive: "source-guides/discovered/nlgja-stylebook-lgbtq-2025-06.md"
     recommendation: "avoid"
     derived_from: []

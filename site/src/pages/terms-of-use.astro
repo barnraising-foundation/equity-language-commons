@@ -1,0 +1,30 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumb from "../components/Breadcrumb.astro";
+---
+
+<BaseLayout title="Terms of use" description="The terms for using the Equity Language Commons and reusing its writing.">
+  <Breadcrumb trail={[{ href: "/", label: "Home" }, { label: "Terms of use" }]} />
+  <h1>Terms of use</h1>
+
+  <p>This site gathers what published equity-language guides say, side by side, so you can decide what fits your audience. Using it means you accept these terms.</p>
+
+  <h2>Using what is here</h2>
+  <p>Our own writing on this site is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">Creative Commons Attribution 4.0</a>. That covers the summaries, chapter notes and cross-references. You may copy and reuse it if you credit Equity Language Commons, link to the license and say whether you changed anything.</p>
+  <p>The source guides belong to the groups that publish them, and they keep their copyright. We quote them under fair use, never more than 50 words at a time. The CC BY 4.0 license does not cover those quotes. To reuse a guide's wording, go to the guide.</p>
+  <p>Listing a guide here does not mean its publisher endorses this site.</p>
+
+  <h2>No warranty</h2>
+  <p>We check every entry against its source, and the site is provided as is. Guides change, and we may miss an update. Nothing here is legal or professional advice. Check the source guide before you rely on a quote.</p>
+
+  <h2>Links to other sites</h2>
+  <p>This site links to the source guides and to other sites. Each one has its own terms, and we are not responsible for sites we don't run.</p>
+
+  <h2>Changes</h2>
+  <p>We may update these terms. The current version is always on this page. A change here does not take back the CC BY 4.0 license on text already published under it.</p>
+
+  <h2>Questions</h2>
+  <p>Write to <Fragment set:html="<!--email_off-->" /><a href="mailto:hello@equitylanguagecommons.org">hello@equitylanguagecommons.org</a><Fragment set:html="<!--/email_off-->" />.</p>
+
+  <p>In effect from November 22, 2026.</p>
+</BaseLayout>

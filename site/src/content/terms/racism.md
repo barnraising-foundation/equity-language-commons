@@ -74,6 +74,7 @@ guidance:
     derived_from: []
     quote: "A system of power that structures opportunity and assigns value to people based on their ancestry and phenotypic properties … It encompasses interpersonal interactions involving racial discrimination, cultural imagery, and harmful stereotypes of people of color and macrolevel policies and practices that systematically disadvantage people of color …"
     quote_loc: "Glossary, \"racism\" entry"
+    term_check_override: "The source's own entry for this term (Glossary, 'racism' entry); the definition doesn't repeat the headword."
     paraphrase: "APA defines racism as \"a system of power\" expressed at multiple levels: interpersonal discrimination through macrolevel policy, and catalogs cultural, institutional, structural, interpersonal, and internalized forms. Its separate \"prejudice\" entry states that \"prejudice based on racial grouping is racism,\" keeping the two terms distinct but linked."
     confidence: "VERIFIED-ARCHIVED"
   - org: "Racial Equity Tools"
@@ -98,6 +99,7 @@ guidance:
     derived_from: []
     quote: "A complex system of beliefs and behaviors grounded in a presumed superiority of the white race. These beliefs and behaviors are conscious and unconscious, personal and institutional, and result in the oppression of people of color and benefit the dominant group, white people."
     quote_loc: "Glossary, \"Racism\" entry"
+    term_check_override: "The source's own entry for this term (Glossary, 'Racism' entry); the definition doesn't repeat the headword."
     paraphrase: "Movement Strategy Center carries a racism definition near-identical to DCFPI's system-level framing. Its companion \"Prejudice\" entry defines prejudice as a preconceived judgment leaning on stereotypes, and its \"Reverse Racism\" entry rejects the term on the ground that racism is rooted in power imbalances that the racial majority does not face."
     confidence: "VERIFIED-ARCHIVED"
 context_data: []

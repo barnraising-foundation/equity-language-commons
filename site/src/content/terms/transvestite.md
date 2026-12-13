@@ -48,18 +48,20 @@ guidance:
     derived_from: []
     quote: "Avoid this outdated term."
     quote_loc: "Glossary, \"transvestite\" entry"
+    term_check_override: "The source's own entry for this term (Glossary, 'transvestite' entry); the definition doesn't repeat the headword."
     paraphrase: "The Diversity Style Guide's glossary entry for \"transvestite\" directs writers away from the term; its separate \"cross-dresser\" entry names cross-dresser as the form that replaces it, and its alternatives elsewhere point to \"transgender.\""
     confidence: "VERIFIED-ARCHIVED"
   - org: "Trans Journalists Association"
     org_slug: "tja"
     year: 2026
     entry_updated: "2023-08-25"
-    source_url: "https://transjournalists.org/style-guide/"
+    source_url: "https://styleguide.transjournalists.org/"
     local_archive: "source-guides/discovered/tja-stylebook-2026-01.md"
     recommendation: "avoid"
     derived_from: []
     quote: "A medical term coined in the early 1900s to describe patients who dressed as another gender. Now widely considered offensive. See crossdresser…"
     quote_loc: "Style guide, \"transvestite (n.)\" entry (updated 2023-08-25)"
+    term_check_override: "The source's own entry for this term (Style guide, 'transvestite (n.)' entry (updated 2023-08-25)); the definition doesn't repeat the headword."
     paraphrase: "The Trans Journalists Association describes \"transvestite\" as an early-1900s medical coinage now widely considered offensive, and points writers to \"cross-dresser.\""
     confidence: "VERIFIED-ARCHIVED"
 context_data: []
