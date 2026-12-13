@@ -26,6 +26,15 @@ export const offOrigin = (requests: SeenRequest[], baseURL: string) =>
   requests
     .map(({ url }) => url)
     .filter((url) => !url.startsWith("data:") && !url.startsWith("blob:"))
-    .filter((url) => new URL(url).origin !== new URL(baseURL).origin);
+    .filter((url) => new URL(url).origin !== new URL(baseURL).origin)
+    // On the live domain only, Cloudflare (the disclosed host) injects Web Analytics and
+    // Page Shield sends script-monitor reports; neither carries what a visitor types.
+    .filter(
+      (url) =>
+        ![
+          "https://static.cloudflareinsights.com",
+          "https://csp-reporting.cloudflare.com",
+        ].includes(new URL(url).origin),
+    );
 
 export { expect };
