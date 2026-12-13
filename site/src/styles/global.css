@@ -145,6 +145,23 @@ body {
   outline-offset: 3px;
   border-radius: 3px;
 }
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  background: var(--ink);
+  color: var(--bg);
+  border-radius: 999px;
+  font-weight: 600;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+main:focus {
+  outline: none;
+}
 ::selection {
   background: var(--accent-tint);
   color: var(--ink);
@@ -215,7 +232,9 @@ time,
   background: var(--bg-accent);
   color: var(--ink);
 }
-main :is(p:not(.breadcrumb), .source-foot, .sources-list) a[href]:not(.btn, [role="button"]) {
+main
+  :is(p:not(.breadcrumb), .source-foot, .sources-list)
+  a[href]:not(.btn, [role="button"]) {
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
@@ -223,28 +242,74 @@ main :is(p:not(.breadcrumb), .source-foot, .sources-list) a[href]:not(.btn, [rol
   background: var(--accent-tint);
   color: var(--accent);
 }
-.menu { display: none; }
+.menu {
+  display: none;
+}
 @media (max-width: 700px) {
   /* Phones: name and a Menu button on one row; the links open below it */
-  .site-header .wrap { flex-wrap: nowrap; }
-  .site-title { font-size: 1rem; }
-  .wide-nav { display: none; }
-  .menu { display: block; flex: none; }
+  .site-header .wrap {
+    flex-wrap: nowrap;
+  }
+  .site-title {
+    font-size: 1rem;
+  }
+  .wide-nav {
+    display: none;
+  }
+  .menu {
+    display: block;
+    flex: none;
+  }
   .menu summary {
-    list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 0.45rem;
-    min-height: 44px; padding: 0.5rem 1rem; border-radius: 999px; font-weight: 700; font-size: 0.95rem;
-    box-shadow: inset 0 0 0 1.5px var(--line-strong); color: var(--ink);
+    list-style: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 44px;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    box-shadow: inset 0 0 0 1.5px var(--line-strong);
+    color: var(--ink);
   }
-  .menu summary::-webkit-details-marker { display: none; }
-  .menu summary::after { content: ""; width: 0.5rem; height: 0.5rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); }
-  .menu[open] summary::after { transform: translateY(2px) rotate(-135deg); }
-  .menu[open] summary { background: var(--bg-accent); }
+  .menu summary::-webkit-details-marker {
+    display: none;
+  }
+  .menu summary::after {
+    content: "";
+    width: 0.5rem;
+    height: 0.5rem;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: translateY(-2px) rotate(45deg);
+  }
+  .menu[open] summary::after {
+    transform: translateY(2px) rotate(-135deg);
+  }
+  .menu[open] summary {
+    background: var(--bg-accent);
+  }
   .menu .site-nav {
-    position: absolute; left: 0.75rem; right: 0.75rem; margin-top: 0.6rem; z-index: 20;
-    flex-direction: column; gap: 0.1rem; padding: 0.5rem; border-radius: 16px;
-    background: var(--bg-card); border: 1px solid var(--rule); box-shadow: var(--shadow);
+    position: absolute;
+    left: 0.75rem;
+    right: 0.75rem;
+    margin-top: 0.6rem;
+    z-index: 20;
+    flex-direction: column;
+    gap: 0.1rem;
+    padding: 0.5rem;
+    border-radius: 16px;
+    background: var(--bg-card);
+    border: 1px solid var(--rule);
+    box-shadow: var(--shadow);
   }
-  .menu .site-nav a { min-height: 44px; padding: 0.5rem 0.9rem; font-size: 1rem; }
+  .menu .site-nav a {
+    min-height: 44px;
+    padding: 0.5rem 0.9rem;
+    font-size: 1rem;
+  }
 }
 
 /* SITE FOOTER */
@@ -499,16 +564,46 @@ a:hover {
 }
 
 /* Footer separators: Astro's HTML compression drops the spaces around them */
-.site-footer .sep { margin: 0 0.45em; color: var(--line-strong); }
+.site-footer .sep {
+  margin: 0 0.45em;
+  color: var(--line-strong);
+}
 
 /* SEARCH: Pagefind's component UI, in the family tokens */
 .search-shell {
   min-height: 26rem;
-  --pf-text: var(--ink); --pf-text-secondary: var(--ink-soft); --pf-text-muted: var(--ink-muted);
-  --pf-background: var(--bg-card); --pf-border: var(--line-strong); --pf-border-focus: var(--ink);
-  --pf-hover: var(--bg-accent); --pf-mark: var(--ink); --pf-skeleton: var(--bg-accent); --pf-skeleton-shine: var(--rule-soft);
-  --pf-outline-focus: var(--focus); --pf-outline-width: 3px;
-  --pf-font: var(--sans); --pf-input-height: 52px; --pf-input-font-size: 18px; --pf-border-radius: 14px;
-  --pf-searchbox-max-width: 100%; --pf-searchbox-dropdown-max-height: 30rem; --pf-dropdown-max-height: 28rem;
-  --pf-result-title-font-size: 17px; --pf-result-excerpt-font-size: 15px;
+  --pf-text: var(--ink);
+  --pf-text-secondary: var(--ink-soft);
+  --pf-text-muted: var(--ink-muted);
+  --pf-background: var(--bg-card);
+  --pf-border: var(--line-strong);
+  --pf-border-focus: var(--ink);
+  --pf-hover: var(--bg-accent);
+  --pf-mark: var(--ink);
+  --pf-skeleton: var(--bg-accent);
+  --pf-skeleton-shine: var(--rule-soft);
+  --pf-outline-focus: var(--focus);
+  --pf-outline-width: 3px;
+  --pf-font: var(--sans);
+  --pf-input-height: 52px;
+  --pf-input-font-size: 18px;
+  --pf-border-radius: 14px;
+  --pf-searchbox-max-width: 100%;
+  --pf-searchbox-dropdown-max-height: 30rem;
+  --pf-dropdown-max-height: 28rem;
+  --pf-result-title-font-size: 17px;
+  --pf-result-excerpt-font-size: 15px;
+}
+
+/* Pagefind marks a focused search box only with a border colour; give it the site's focus outline.
+   !important because Pagefind's rules carry triple-id specificity. */
+.pf-searchbox-input:focus-visible {
+  outline: 3px solid var(--focus) !important;
+  outline-offset: 2px !important;
+}
+
+/* A tabbed-to video puts focus inside its own controls, which :focus-visible on the host misses. */
+video:focus-within {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
 }

@@ -14,7 +14,7 @@ async function axeViolations(page: Page, path: string) {
       typeof AxeBuilder
     >[0]["page"],
   })
-    .withTags(["wcag2a", "wcag2aa"])
+    .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])
     .analyze();
   return violations.map(({ id, impact, nodes }) => ({
     path,

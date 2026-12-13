@@ -41,7 +41,7 @@ context_data:
 
   - label: "Radio industry usage shift"
     claim: "In June 2020, Republic Records announced it would no longer use 'urban' as a genre descriptor in its music marketing, replacing it with specific genre names (R&B, hip-hop, etc.). Several other major U.S. music industry entities followed similar changes through 2020–2021."
-    url: "https://www.billboard.com/pro/republic-records-urban-music-genre-language-statement/"
+    url: "https://variety.com/2020/music/news/republic-records-urban-term-black-music-1234626400/"
     relevance: "Industry-specific institutional shift away from 'urban' as a coded racial marker. The music industry was one of the most-visible places where 'urban' had ossified as a Black-music-without-saying-Black-music shorthand; the 2020 changes reflect the broader scrutiny of the euphemism pattern in the post-George-Floyd window."
 
 audience_notes:

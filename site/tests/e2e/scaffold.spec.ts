@@ -36,18 +36,16 @@ for (const path of representative) {
   }
 }
 
-for (const [path, heading] of [
-  ["/privacy/", "Privacy"],
-  ["/terms-of-use/", "Terms of use"],
-  ["/accessibility/", "Accessibility"],
+for (const [path, heading, dated] of [
+  ["/privacy/", "Privacy", "In effect from December 13, 2026."],
+  ["/terms-of-use/", "Terms of use", "In effect from November 22, 2026."],
+  ["/accessibility/", "Accessibility", "Last checked December 13, 2026. Next review by June 2027."],
 ]) {
   test(`${path} is a real policy page, not a fallback`, async ({ page }) => {
     expect((await page.goto(path))?.status()).toBe(200);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(heading);
     await expect(page).toHaveTitle(`${heading}: Equity Language Commons`);
-    await expect(page.locator("main")).toContainText(
-      "Last updated November 22, 2026.",
-    );
+    await expect(page.locator("main")).toContainText(dated);
   });
 }
 

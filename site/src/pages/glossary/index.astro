@@ -297,6 +297,15 @@ const navLetters = [...A_TO_Z, "#"];
     if (initial) {
       applyFilter(initial.dataset.filter || "all");
     }
+
+    // Keep focused links and #letter jumps clear of the sticky letter bar (WCAG 2.4.11).
+    // Its height changes with width (one row on desktop, several on a phone), so track it.
+    const letters = document.querySelector(".letters");
+    if (letters && "ResizeObserver" in window) {
+      new ResizeObserver(() => {
+        root.style.scrollPaddingTop = `${letters.offsetHeight + 16}px`;
+      }).observe(letters);
+    }
   })();
 </script>
 

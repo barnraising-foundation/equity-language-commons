@@ -20,6 +20,8 @@ const fullTitle =
   Astro.props.fullTitle ??
   (title === "Equity Language Commons" ? title : `${title}: Equity Language Commons`);
 const canonical = new URL(Astro.url.pathname, Astro.site);
+// The 404 page is served at every missing address, so it gets no canonical of its own.
+const notFound = Astro.url.pathname.startsWith("/404");
 
 // Social preview card. The absolute URL matters — Slack, LinkedIn, Bluesky and
 // iMessage all drop a relative og:image. Pages may pass their own; the default
@@ -41,12 +43,12 @@ const ogImageAlt =
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{fullTitle}</title>
     {description && <meta name="description" content={description} />}
-    <link rel="canonical" href={canonical} />
+    {notFound ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Equity Language Commons" />
     <meta property="og:title" content={fullTitle} />
     {description && <meta property="og:description" content={description} />}
-    <meta property="og:url" content={canonical} />
+    {!notFound && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -58,8 +60,9 @@ const ogImageAlt =
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <SiteHeader />
-    <main class={mainClass} data-pagefind-body={pagefind ? true : undefined}>
+    <main id="main" tabindex="-1" class={mainClass} data-pagefind-body={pagefind ? true : undefined}>
       <slot />
     </main>
     <SiteFooter />

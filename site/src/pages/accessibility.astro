@@ -10,10 +10,10 @@ import Breadcrumb from "../components/Breadcrumb.astro";
   <p>We want this site to work for everyone, including people who use a screen reader, a keyboard or screen magnification.</p>
 
   <h2>What we aim for</h2>
-  <p>This page covers equitylanguagecommons.org. We aim to meet the Web Content Accessibility Guidelines (WCAG) 2 at level AA. That means enough text contrast, a clear outline on whatever has keyboard focus, and pages that work zoomed to 200% and on a phone.</p>
+  <p>This page covers equitylanguagecommons.org. We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA. That means enough text contrast in light and dark mode and a clear outline on whatever has keyboard focus. Pages should also work zoomed to 200% and on a phone.</p>
 
   <h2>How we check</h2>
-  <p>Every change runs through automated tests before it goes live. The tests run in three browsers, at desktop and phone widths. They check every page with axe, a tool that finds common accessibility problems. The site follows your device's light or dark setting, and the tests check both.</p>
+  <p>Every change runs through automated tests before it goes live. The tests run in three browsers, at desktop and phone widths. They check every page with axe, a tool that finds common accessibility problems. The site follows your device&rsquo;s light or dark setting, and the tests check both. The tests also walk each kind of page with the keyboard alone, checking that whatever has focus shows a visible outline. Before the December 2026 redesign went live, we checked each kind of page with Lighthouse as well, and every one scored 100 for accessibility.</p>
 
   <h2>Known problems</h2>
   <p>Links to source guides go to outside sites and PDFs. Some of those may not be accessible, and we can't fix them.</p>
@@ -21,5 +21,5 @@ import Breadcrumb from "../components/Breadcrumb.astro";
   <h2>Tell us about a problem</h2>
   <p>If something here is hard to use, write to <Fragment set:html="<!--email_off-->" /><a href="mailto:hello@equitylanguagecommons.org">hello@equitylanguagecommons.org</a><Fragment set:html="<!--/email_off-->" />. Tell us which page it was and what went wrong, and we'll work on a fix.</p>
 
-  <p>Last updated November 22, 2026.</p>
+  <p>Last checked December 13, 2026. Next review by June 2027.</p>
 </BaseLayout>

@@ -17,6 +17,7 @@ export const representative = [
   "/sources/sierra-club/",
   "/terms/latinx/",
   "/terms-of-use/",
+  "/404.html",
 ];
 
 // Every built page, read from dist/ at run time (the web server builds it first).

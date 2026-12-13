@@ -83,7 +83,7 @@ guidance:
 context_data:
   - label: "Gallup race-preference polling (1991–2019)"
     claim: "Across multiple polls, roughly half to two-thirds of Black / African American respondents reported no preference between the two terms. In the 2019 poll, those with a preference split evenly between the two."
-    url: "https://news.gallup.com/poll/315566/black-americans-no-preference-black-african-american.aspx"
+    url: "https://news.gallup.com/vault/315566/gallup-vault-black-americans-preferred-racial-label.aspx"
     relevance: "Same data underpinning the Black entry. Confirms that neither term can be defaulted-to without sometimes mis-identifying: the most-with-no-preference makes either acceptable; the evenly-split-with-preference makes neither the safe default."
 
 audience_notes:
