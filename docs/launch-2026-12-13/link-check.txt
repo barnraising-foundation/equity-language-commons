@@ -1,16 +1,10 @@
-internal: 196 pages checked, 1 broken
-BROKEN /404.html: https://equitylanguagecommons.org/404/ (no such page or file)
-external: 211 URLs checked, 21 not 200
+internal: 196 pages checked, 0 broken
+external: 209 URLs checked, 14 not 200
 EXTERNAL 403 https://github.com/signup (first seen on /contribute/)
 EXTERNAL 403 https://laws.justice.gc.ca/eng/acts/I-5/FullText.html (first seen on /terms/indian/)
-EXTERNAL 404 https://news.gallup.com/poll/315566/black-americans-no-preference-black-african-american.aspx (first seen on /terms/black/)
 EXTERNAL 403 https://publications.iom.int/books/international-migration-law-ndeg34-glossary-migration (first seen on /sources/iom/)
 EXTERNAL 403 https://social.desa.un.org/issues/indigenous-peoples/publications/martinez-cobo-study (first seen on /sources/un-cobo-1972/)
-EXTERNAL 404 https://www.archives.gov/research/hispanic/chicano-movement (first seen on /terms/chicanx/)
-EXTERNAL 404 https://www.billboard.com/pro/republic-records-urban-music-genre-language-statement/ (first seen on /terms/urban/)
-EXTERNAL 404 https://www.census.gov/library/stories/2018/03/jokes-aside-serious-implications-of-changing-demographics.html (first seen on /terms/minority/)
 EXTERNAL 403 https://www.congress.gov/bill/114th-congress/house-bill/4238 (first seen on /terms/indigenous/)
-EXTERNAL 404 https://www.latimes.com/about/sm-la-times-style-and-usage-guide-20180227-story.html (first seen on /terms/latino/)
 EXTERNAL URLError https://www.law.cornell.edu/uscode/text/18/1151 (first seen on /terms/indian-country/)
 EXTERNAL 403 https://www.nabj.org/news/512370/NABJ-Style-Guide-Update.htm (first seen on /terms/white/)
 EXTERNAL 403 https://www.nabj.org/page/styleguide (first seen on /terms/brown/)
@@ -18,7 +12,5 @@ EXTERNAL 403 https://www.npr.org/sections/codeswitch/2013/07/19/203306999/who-ex
 EXTERNAL 403 https://www.npr.org/sections/codeswitch/2014/12/08/369298401/the-journey-from-colored-to-minorities-to-people-of-color (first seen on /terms/urban/)
 EXTERNAL 403 https://www.npr.org/sections/codeswitch/2020/09/30/918418367/is-it-time-to-say-r-i-p-to-poc (first seen on /terms/people-of-color/)
 EXTERNAL 403 https://www.nytimes.com/2020/06/17/style/bipoc-acronym-black-indigenous-people-of-color.html (first seen on /terms/bipoc/)
-EXTERNAL 302 https://www.sierraclub.org/contact-us (first seen on /sources/sierra-club/)
-EXTERNAL 302 https://www.sierraclub.org/sites/default/files/sce-authors/u12332/Equity%20Language%20Guide%20Sierra%20Club%202021.pdf (first seen on /terms/indian/)
 EXTERNAL 401 https://www.thebipocproject.org/ (first seen on /terms/bipoc/)
 EXTERNAL TimeoutError https://www.washingtonpost.com/pr/2020/07/29/washington-post-announces-writing-style-changes-racial-ethnic-identifiers/ (first seen on /terms/white/)

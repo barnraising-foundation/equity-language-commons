@@ -59,8 +59,8 @@ guidance:
 
 context_data:
   - label: "U.S. demographic shift"
-    claim: "The U.S. Census Bureau projects that by approximately 2045, non-Hispanic White Americans will no longer constitute a majority of the U.S. population. Several states (California, Texas, Hawaii, New Mexico) and many large metro areas are already 'majority-minority.'"
-    url: "https://www.census.gov/library/stories/2018/03/jokes-aside-serious-implications-of-changing-demographics.html"
+    claim: "U.S. Census Bureau projections released in 2018 project that the nation will become 'minority white' in 2045."
+    url: "https://www.brookings.edu/articles/the-us-will-become-minority-white-in-2045-census-projects/"
     relevance: "The numerical premise that 'minority' originally encoded is no longer reliably true. In California, Texas, NM, Hawaii, and dozens of major metros, the demographic situation makes 'racial minority' factually inaccurate even setting aside the connotation concerns."
 
   - label: "Race Forward framing"
