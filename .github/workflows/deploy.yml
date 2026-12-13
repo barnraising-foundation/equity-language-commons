@@ -55,13 +55,6 @@ jobs:
         working-directory: site
         run: npm ci
 
-      - name: Build site
-        working-directory: site
-        env:
-          # Browser error reporting to GlitchTip; no secret = no reporting.
-          PUBLIC_GLITCHTIP_DSN: ${{ secrets.PUBLIC_GLITCHTIP_DSN }}
-        run: npm run build
-
       # --- Tests: nothing deploys unless these pass ---
       - name: Typecheck
         working-directory: site
@@ -76,6 +69,19 @@ jobs:
       - name: End-to-end and accessibility tests
         working-directory: site
         run: npm run test:e2e
+
+      # The test step's web server rebuilds dist without the DSN, so the build that
+      # ships runs last. (Before 2026-12-13 the DSN-less test build was deployed.)
+      - name: Build site
+        working-directory: site
+        env:
+          # Browser error reporting to GlitchTip; no secret = no reporting.
+          PUBLIC_GLITCHTIP_DSN: ${{ secrets.PUBLIC_GLITCHTIP_DSN }}
+        run: npm run build
+
+      - name: Check error reporting is in the build
+        working-directory: site
+        run: grep -rlq errors.memoryalpha.net dist/_astro
 
       # --- Deploy ---
       - name: Deploy to Cloudflare Pages
