@@ -1,0 +1,194 @@
+path,status,in_sitemap,title,description
+/,200,yes,Equity Language Commons,"Cross-referenced omnibus of progressive equity-language guidance. Per term, every source organization's rule side-by-side."
+/about/,200,yes,About: Equity Language Commons,About the Equity Language Commons.
+/chapters/,200,yes,Chapters: Equity Language Commons,Browse the commons by chapter.
+/chapters/age-and-generations/,200,yes,Age & Generations: Equity Language Commons,"Ageism, elderly, aging: how source guides handle the language of age and older adults. The chapter is small but consistent: name the structure (ageism) as the parallel to racism and sexism, default to 'older adults' over 'the elderly,' and treat aging as a lifelong process rather than a synonym for decline. The longest single treatment is the American Psychological Association's Age section."
+/chapters/class-and-economic-status/,200,yes,Class & Economic Status: Equity Language Commons,"Classism, ghetto, disadvantaged, the poor: how source guides handle the language of poverty, social class, and economic status. The dominant move is to name the system rather than a deficit in the person: classism is structural, the coded place names are euphemisms for race, and the charity descriptors shift blame away from the actors actually causing harm. The deepest single treatment is the American Psychological Association's Socioeconomic Status section."
+/chapters/criminal-justice-and-incarceration/,200,yes,Criminal Justice & Incarceration: Equity Language Commons,"Convict, felon, inmate, offender: how source guides handle the language of incarceration. This is one of the most consistent chapters in the commons: nearly every guide rejects crime-as-identity nouns in favor of people-first language ('incarcerated person,' 'person with a felony conviction'). The shared touchstone is The Marshall Project's people-first style, which several guides cite directly."
+/chapters/disability-and-mental-health/,200,yes,Disability & Mental Health: Equity Language Commons,"Disability, deaf, mental illness, addiction, handicapped, victim: how source guides handle disability and Deaf identity, mental health, addiction, and the language of trauma and illness. The dominant thread is procedural: ask the person, name a condition only when it's relevant, use the people-first or identity-first form the person prefers, and don't borrow this vocabulary as metaphor or as a label for a person. The dedicated source is the National Center on Disability and Journalism's Disability Language Style Guide."
+/chapters/faith-and-religious-identity/,200,yes,Faith & Religious Identity: Equity Language Commons,"Antisemitism, Islamophobia, Muslim: how source guides handle the language of faith, religious identity, and the prejudices that target it. The corpus's strongest coverage here is of the two structural prejudices (antisemitism, anti-Muslim bias), defined the same way as racism and ageism; the identity terms turn on a single rule: be specific, and don't let a faith stand in for an ethnicity. Dedicated pages for Jewish identity, Islam, interfaith families, and the Nation of Islam round out the chapter, drawing on religion-desk and community sources rather than general equity guides."
+/chapters/immigration-and-citizenship/,200,yes,Immigration & Citizenship: Equity Language Commons,"Immigrant, refugee, undocumented immigrant, illegal immigrant, alien: how source guides name people by immigration status, and why the same population draws both the corpus's most-prescribed term and its most-rejected ones. The dominant thread is that status is a legal circumstance, not an identity or a crime: 'undocumented' is the settled preferred term, 'illegal' and 'alien' are near-unanimously rejected, and the precise legal category matters because it determines a person's rights. The dedicated sources are Define American's media reference guide and the Immigrant Defense Project's journalist guides."
+/chapters/indigenous-identity-and-sovereignty/,200,yes,Indigenous Identity & Sovereignty: Equity Language Commons,"Indigenous, Native American, American Indian, First Nations, Tribal, reservation: how source guides frame Indigenous peoples through identity, sovereignty, and political relationship. The chapter sits apart from Race & Ethnicity because most sources here frame Indigenous identity through sovereignty rather than race."
+/chapters/race-ethnicity/,200,yes,Race & Ethnicity: Equity Language Commons,"Terminology across racial and ethnic identity. How source guides frame race, where they agree, where community self-identification changes what the ""default"" term should be, how the ground has shifted since the mid-2010s, and how the corpus names the systems (systemic racism, colonialism, discrimination, stereotypes, enslavement) behind the labels."
+/chapters/sexuality-and-gender-identity/,200,yes,Sexuality & Gender Identity: Equity Language Commons,"Transgender, gay, queer, bisexual, lesbian, cisgender, intersex, sexual orientation, pronouns, homophobia: how source guides handle LGBTQ+ identity, language, and journalistic practice. The strongest convergences in this chapter are grammatical (adjective-not-noun, drop 'preferred pronouns') and the central rule is universal: defer to how the subject identifies, then write accordingly."
+/contribute/,200,yes,Contribute: Equity Language Commons,"How to contribute to the Equity Language Commons: suggest a term, propose a source, flag an error, or join a discussion."
+/glossary/,200,yes,Glossary index: Equity Language Commons,"Every term found in any source guide, A-Z. Cross-references the full corpus including the long-tail of single-source entries."
+/methodology/,200,yes,Methodology: Equity Language Commons,"How the Equity Language Commons is built and verified: sources, AI-assisted compilation, verification layers, and human editorial review."
+/search/,200,no,Search: Equity Language Commons,"Search the Equity Language Commons by term, chapter, source, or glossary entry."
+/sources/,200,yes,Sources: Equity Language Commons,Every source organization cited in the Equity Language Commons.
+/sources/18doors/,200,yes,18Doors: Equity Language Commons,18Doors: source works cited in the Equity Language Commons.
+/sources/aecf/,200,yes,Annie E. Casey Foundation: Equity Language Commons,Annie E. Casey Foundation: source works cited in the Equity Language Commons.
+/sources/ap-stylebook/,200,yes,Associated Press: Equity Language Commons,Associated Press: source works cited in the Equity Language Commons.
+/sources/apa/,200,yes,American Psychological Association: Equity Language Commons,American Psychological Association: source works cited in the Equity Language Commons.
+/sources/cair/,200,yes,CAIR: Equity Language Commons,CAIR: source works cited in the Equity Language Commons.
+/sources/color-of-change/,200,yes,Color of Change: Equity Language Commons,Color of Change: source works cited in the Equity Language Commons.
+/sources/dcfpi/,200,yes,DC Fiscal Policy Institute: Equity Language Commons,DC Fiscal Policy Institute: source works cited in the Equity Language Commons.
+/sources/define-american/,200,yes,Define American: Equity Language Commons,Define American: source works cited in the Equity Language Commons.
+/sources/diversity-style-guide/,200,yes,Diversity Style Guide: Equity Language Commons,Diversity Style Guide: source works cited in the Equity Language Commons.
+/sources/elements-of-indigenous-style/,200,yes,Gregory Younging / Brush Education: Equity Language Commons,Gregory Younging / Brush Education: source works cited in the Equity Language Commons.
+/sources/gcjt/,200,yes,Global Center for Journalism & Trauma: Equity Language Commons,Global Center for Journalism & Trauma: source works cited in the Equity Language Commons.
+/sources/hrc/,200,yes,Human Rights Campaign: Equity Language Commons,Human Rights Campaign: source works cited in the Equity Language Commons.
+/sources/hrw/,200,yes,Human Rights Watch: Equity Language Commons,Human Rights Watch: source works cited in the Equity Language Commons.
+/sources/idp/,200,yes,Immigrant Defense Project: Equity Language Commons,Immigrant Defense Project: source works cited in the Equity Language Commons.
+/sources/interact/,200,yes,interACT Advocates for Intersex Youth: Equity Language Commons,interACT Advocates for Intersex Youth: source works cited in the Equity Language Commons.
+/sources/iom/,200,yes,International Organization for Migration: Equity Language Commons,International Organization for Migration: source works cited in the Equity Language Commons.
+/sources/movement/,200,yes,Movement Strategy Center: Equity Language Commons,Movement Strategy Center: source works cited in the Equity Language Commons.
+/sources/nabj/,200,yes,NABJ: Equity Language Commons,NABJ: source works cited in the Equity Language Commons.
+/sources/naja/,200,yes,Indigenous Journalists Association (formerly NAJA): Equity Language Commons,Indigenous Journalists Association (formerly NAJA): source works cited in the Equity Language Commons.
+/sources/ncdj/,200,yes,National Center on Disability and Journalism: Equity Language Commons,National Center on Disability and Journalism: source works cited in the Equity Language Commons.
+/sources/ngc/,200,yes,Native Governance Center: Equity Language Commons,Native Governance Center: source works cited in the Equity Language Commons.
+/sources/nlgja/,200,yes,NLGJA: The Association of LGBTQ+ Journalists: Equity Language Commons,NLGJA: The Association of LGBTQ+ Journalists: source works cited in the Equity Language Commons.
+/sources/opportunity/,200,yes,The Opportunity Agenda: Equity Language Commons,The Opportunity Agenda: source works cited in the Equity Language Commons.
+/sources/pew-research-center/,200,yes,Pew Research Center: Equity Language Commons,Pew Research Center: source works cited in the Equity Language Commons.
+/sources/picum/,200,yes,PICUM: Equity Language Commons,PICUM: source works cited in the Equity Language Commons.
+/sources/racial-equity-tools/,200,yes,Racial Equity Tools: Equity Language Commons,Racial Equity Tools: source works cited in the Equity Language Commons.
+/sources/radical-copyeditor/,200,yes,Radical Copyeditor (Alex Kapitan): Equity Language Commons,Radical Copyeditor (Alex Kapitan): source works cited in the Equity Language Commons.
+/sources/religion/,200,yes,Religion News Association: Equity Language Commons,Religion News Association: source works cited in the Equity Language Commons.
+/sources/seiu/,200,yes,SEIU: Equity Language Commons,SEIU: source works cited in the Equity Language Commons.
+/sources/sierra-club/,200,yes,Sierra Club: Equity Language Commons,Sierra Club: source works cited in the Equity Language Commons.
+/sources/sumofus/,200,yes,SumOfUs: Equity Language Commons,SumOfUs: source works cited in the Equity Language Commons.
+/sources/tja/,200,yes,Trans Journalists Association: Equity Language Commons,Trans Journalists Association: source works cited in the Equity Language Commons.
+/sources/un-cobo-1972/,200,yes,United Nations (Martínez Cobo report): Equity Language Commons,United Nations (Martínez Cobo report): source works cited in the Equity Language Commons.
+/sources/unhcr/,200,yes,UNHCR: Equity Language Commons,UNHCR: source works cited in the Equity Language Commons.
+/sources/us-census-bureau/,200,yes,U.S. Census Bureau: Equity Language Commons,U.S. Census Bureau: source works cited in the Equity Language Commons.
+/sources/wfpusa/,200,yes,WFP USA: Equity Language Commons,WFP USA: source works cited in the Equity Language Commons.
+/sources/wordsaboutwar/,200,yes,David Vine / American University: Equity Language Commons,David Vine / American University: source works cited in the Equity Language Commons.
+/terms/ableism/,200,yes,Ableism Meaning: What Equity Style Guides Say,"Compare style guides on ableism meaning: disability discrimination, prejudice, and structural oppression, plus advice on explaining the term and labeling people."
+/terms/abnormal/,200,yes,Abnormal: Equity Language Commons,"How 3 equity style guides rate ""Abnormal"": 3 avoid. Compare each guide's exact wording side by side."
+/terms/accessible/,200,yes,Accessible: Equity Language Commons,"How 4 equity style guides rate ""Accessible"": 4 use. Compare each guide's exact wording side by side."
+/terms/addict/,200,yes,Addict: Equity Language Commons,"How 4 equity style guides rate ""Addict"": 4 avoid. Compare each guide's exact wording side by side."
+/terms/addiction/,200,yes,Addiction: Equity Language Commons,"How 3 equity style guides rate ""Addiction"": 2 use with care, 1 use. Compare each guide's exact wording side by side."
+/terms/african-american/,200,yes,African American: Equity Language Commons,"How 5 equity style guides rate ""African American"": 4 use, 1 evolving. Compare each guide's exact wording side by side."
+/terms/ageism/,200,yes,Ageism: Equity Language Commons,"How 5 equity style guides rate ""Ageism"": 5 use. Compare each guide's exact wording side by side."
+/terms/agender/,200,yes,Agender: Equity Language Commons,"How 4 equity style guides rate ""Agender"": 4 use. Compare each guide's exact wording side by side."
+/terms/aging/,200,yes,Aging: Equity Language Commons,"How 3 equity style guides rate ""Aging"": 2 use with care, 1 use. Compare each guide's exact wording side by side."
+/terms/alcoholic/,200,yes,Alcoholic: Equity Language Commons,"How 4 equity style guides rate ""Alcoholic"": 4 avoid. Compare each guide's exact wording side by side."
+/terms/alien/,200,yes,Alien: Equity Language Commons,"How 6 equity style guides rate ""Alien"": 6 avoid. Compare each guide's exact wording side by side."
+/terms/ally/,200,yes,Ally Meaning: What Equity Style Guides Say,"Compare equity style guides on ally meaning, LGBTQ+ and broader solidarity, allyship as action rather than a self-assigned label, and the contested A in LGBTQIA."
+/terms/american-indian/,200,yes,American Indian: Equity Language Commons,"How 5 equity style guides rate ""American Indian"": 2 use, 2 use with care, 1 evolving. Compare each guide's exact wording side by side."
+/terms/antisemitism/,200,yes,Antisemitism: Equity Language Commons,"How 3 equity style guides rate ""Antisemitism"": 3 use. Compare each guide's exact wording side by side."
+/terms/arab/,200,yes,Arab: Equity Language Commons,"How 3 equity style guides rate ""Arab"": 3 use. Compare each guide's exact wording side by side."
+/terms/asexual/,200,yes,Asexual: Equity Language Commons,"How 4 equity style guides rate ""Asexual"": 4 use. Compare each guide's exact wording side by side."
+/terms/asian-american/,200,yes,Asian American: Equity Language Commons,"How 5 equity style guides rate ""Asian American"": 5 use. Compare each guide's exact wording side by side."
+/terms/asian/,200,yes,Asian: Equity Language Commons,"How 5 equity style guides rate ""Asian"": 4 use, 1 use with care. Compare each guide's exact wording side by side."
+/terms/autism/,200,yes,Autism: Equity Language Commons,"How 5 equity style guides rate ""Autism"": 5 use. Compare each guide's exact wording side by side."
+/terms/bathroom-bill/,200,yes,Bathroom Bill: Equity Language Commons,"How 4 equity style guides rate ""Bathroom Bill"": 4 avoid. Compare each guide's exact wording side by side."
+/terms/biological-sex/,200,yes,Biological Sex: Equity Language Commons,"How 4 equity style guides rate ""Biological Sex"": 3 avoid, 1 use with care. Compare each guide's exact wording side by side."
+/terms/bipoc/,200,yes,BIPOC Meaning: How Equity Style Guides Rate the Term,"BIPOC means Black, Indigenous, and people of color. See how equity style guides rate the term, their reasons, and their advice on more specific terms."
+/terms/bisexual/,200,yes,Bisexual: Equity Language Commons,"How 5 equity style guides rate ""Bisexual"": 4 use, 1 use with care. Compare each guide's exact wording side by side."
+/terms/black-lives-matter/,200,yes,Black Lives Matter: Equity Language Commons,"How 4 equity style guides rate ""Black Lives Matter"": 4 use. Compare each guide's exact wording side by side."
+/terms/black/,200,yes,Black: Equity Language Commons,"How 6 equity style guides rate ""Black"": 6 use. Compare each guide's exact wording side by side."
+/terms/blind/,200,yes,Blind: Equity Language Commons,"How 3 equity style guides rate ""Blind"": 3 use with care. Compare each guide's exact wording side by side."
+/terms/brown/,200,yes,Brown: Equity Language Commons,"How 1 equity style guide rates ""Brown"": 1 use. Compare each guide's exact wording side by side."
+/terms/caucasian/,200,yes,Caucasian Meaning: Why Style Guides Advise Against It,"Caucasian meaning and its discredited racial origins: why style guides advise against it as a synonym for white, with a narrow exception for demographic data."
+/terms/chicanx/,200,yes,Chicanx: Equity Language Commons,"How 2 equity style guides rate ""Chicanx"": 1 non-preferred, 1 reclaimed in community. Compare each guide's exact wording side by side."
+/terms/cisgender/,200,yes,Cisgender: Equity Language Commons,"How 6 equity style guides rate ""Cisgender"": 5 use, 1 use with care. Compare each guide's exact wording side by side."
+/terms/classism/,200,yes,Classism: Equity Language Commons,"How 4 equity style guides rate ""Classism"": 4 use. Compare each guide's exact wording side by side."
+/terms/colonialism/,200,yes,Colonialism: Equity Language Commons,"How 3 equity style guides rate ""Colonialism"": 3 use. Compare each guide's exact wording side by side."
+/terms/colored/,200,yes,Colored: Equity Language Commons,"How 4 equity style guides rate ""Colored"": 4 avoid. Compare each guide's exact wording side by side."
+/terms/convict/,200,yes,Convict: Equity Language Commons,"How 5 equity style guides rate ""Convict"": 4 avoid, 1 use with care. Compare each guide's exact wording side by side."
+/terms/crazy/,200,yes,Crazy: Equity Language Commons,"How 5 equity style guides rate ""Crazy"": 5 avoid. Compare each guide's exact wording side by side."
+/terms/cripple/,200,yes,Cripple: Equity Language Commons,"How 4 equity style guides rate ""Cripple"": 2 reclaimed in community, 2 avoid. Compare each guide's exact wording side by side."
+/terms/deadname/,200,yes,Deadname: Equity Language Commons,"How 3 equity style guides rate ""Deadname"": 2 use with care, 1 avoid. Compare each guide's exact wording side by side."
+/terms/deaf/,200,yes,Deaf: Equity Language Commons,"How 5 equity style guides rate ""Deaf"": 4 use, 1 use with care. Compare each guide's exact wording side by side."
+/terms/depression/,200,yes,Depression: Equity Language Commons,"How 3 equity style guides rate ""Depression"": 3 use with care. Compare each guide's exact wording side by side."
+/terms/differently-abled/,200,yes,Differently Abled: Equity Language Commons,"How 5 equity style guides rate ""Differently Abled"": 5 avoid. Compare each guide's exact wording side by side."
+/terms/disability/,200,yes,Disability: Equity Language Commons,"How 5 equity style guides rate ""Disability"": 5 use with care. Compare each guide's exact wording side by side."
+/terms/disabled/,200,yes,Disabled: Equity Language Commons,"How 3 equity style guides rate ""Disabled"": 1 avoid, 1 use with care, 1 use. Compare each guide's exact wording side by side."
+/terms/disadvantaged/,200,yes,Disadvantaged: Equity Language Commons,"How 4 equity style guides rate ""Disadvantaged"": 3 avoid, 1 use with care. Compare each guide's exact wording side by side."
+/terms/discrimination/,200,yes,Discrimination: Equity Language Commons,"How 3 equity style guides rate ""Discrimination"": 2 use, 1 use with care. Compare each guide's exact wording side by side."
+/terms/diversity/,200,yes,Diversity: Equity Language Commons,"How 4 equity style guides rate ""Diversity"": 2 use with care, 1 use, 1 contested. Compare each guide's exact wording side by side."
+/terms/dreamer/,200,yes,Dreamer / DACA Recipient: Equity Language Commons,"How 5 equity style guides rate ""Dreamer / DACA Recipient"": 4 use, 1 use with care. Compare each guide's exact wording side by side."
+/terms/elderly/,200,yes,Elderly: Equity Language Commons,"How 4 equity style guides rate ""Elderly"": 2 use with care, 2 avoid. Compare each guide's exact wording side by side."
+/terms/equity/,200,yes,Equity: Equity Language Commons,"How 3 equity style guides rate ""Equity"": 2 use, 1 use with care. Compare each guide's exact wording side by side."
+/terms/ethnicity/,200,yes,Ethnicity: Equity Language Commons,"How 7 equity style guides rate ""Ethnicity"": 5 use with care, 2 use. Compare each guide's exact wording side by side."
+/terms/felon/,200,yes,Felon: Equity Language Commons,"How 4 equity style guides rate ""Felon"": 4 avoid. Compare each guide's exact wording side by side."
+/terms/female-to-male/,200,yes,Female To Male: Equity Language Commons,"How 3 equity style guides rate ""Female To Male"": 3 avoid. Compare each guide's exact wording side by side."
+/terms/first-nations/,200,yes,First Nations: Equity Language Commons,"How 4 equity style guides rate ""First Nations"": 3 use, 1 avoid. Compare each guide's exact wording side by side."
+/terms/gay/,200,yes,Gay: Equity Language Commons,"How 6 equity style guides rate ""Gay"": 4 use, 2 use with care. Compare each guide's exact wording side by side."
+/terms/gender-affirming-care/,200,yes,Gender Affirming Care: Equity Language Commons,"How 3 equity style guides rate ""Gender Affirming Care"": 2 use, 1 use with care. Compare each guide's exact wording side by side."
+/terms/gender-binary/,200,yes,Gender Binary: Equity Language Commons,"How 4 equity style guides rate ""Gender Binary"": 4 use with care. Compare each guide's exact wording side by side."
+/terms/gender-identity-disorder/,200,yes,Gender Identity Disorder: Equity Language Commons,"How 4 equity style guides rate ""Gender Identity Disorder"": 4 avoid. Compare each guide's exact wording side by side."
+/terms/gender-identity/,200,yes,Gender Identity: Equity Language Commons,"How 5 equity style guides rate ""Gender Identity"": 5 use. Compare each guide's exact wording side by side."
+/terms/gender-nonconforming/,200,yes,Gender Nonconforming: Equity Language Commons,"How 3 equity style guides rate ""Gender Nonconforming"": 3 use with care. Compare each guide's exact wording side by side."
+/terms/gender/,200,yes,Gender: Equity Language Commons,"How 3 equity style guides rate ""Gender"": 3 use with care. Compare each guide's exact wording side by side."
+/terms/genderqueer/,200,yes,Genderqueer: Equity Language Commons,"How 3 equity style guides rate ""Genderqueer"": 3 use with care. Compare each guide's exact wording side by side."
+/terms/ghetto/,200,yes,Ghetto: Equity Language Commons,"How 6 equity style guides rate ""Ghetto"": 6 avoid. Compare each guide's exact wording side by side."
+/terms/grooming/,200,yes,Grooming: Equity Language Commons,"How 3 equity style guides rate ""Grooming"": 2 use with care, 1 avoid. Compare each guide's exact wording side by side."
+/terms/handicapped/,200,yes,Handicapped: Equity Language Commons,"How 6 equity style guides rate ""Handicapped"": 6 avoid. Compare each guide's exact wording side by side."
+/terms/hermaphrodite/,200,yes,Hermaphrodite: Equity Language Commons,"How 7 equity style guides rate ""Hermaphrodite"": 7 avoid. Compare each guide's exact wording side by side."
+/terms/hispanic/,200,yes,Hispanic vs. Latino: What Equity Style Guides Say,"Hispanic vs. Latino: compare Spanish-language heritage and Latin American origin, regional preferences, and equity style guides' advice on self-identification."
+/terms/homophobia/,200,yes,Homophobia: Equity Language Commons,"How 5 equity style guides rate ""Homophobia"": 4 use with care, 1 use. Compare each guide's exact wording side by side."
+/terms/homosexual/,200,yes,Homosexual: Equity Language Commons,"How 5 equity style guides rate ""Homosexual"": 4 avoid, 1 use with care. Compare each guide's exact wording side by side."
+/terms/illegal-alien/,200,yes,Illegal Alien: Equity Language Commons,"How 4 equity style guides rate ""Illegal Alien"": 4 avoid. Compare each guide's exact wording side by side."
+/terms/illegal-immigrant/,200,yes,Illegal Immigrant: Equity Language Commons,"How 7 equity style guides rate ""Illegal Immigrant"": 7 avoid. Compare each guide's exact wording side by side."
+/terms/immigrant/,200,yes,Immigrant: Equity Language Commons,"How 4 equity style guides rate ""Immigrant"": 2 use with care, 2 use. Compare each guide's exact wording side by side."
+/terms/implicit-bias/,200,yes,Implicit Bias: Equity Language Commons,"How 5 equity style guides rate ""Implicit Bias"": 5 use with care. Compare each guide's exact wording side by side."
+/terms/indian-country/,200,yes,Indian Country: Equity Language Commons,"How 4 equity style guides rate ""Indian Country"": 4 use with care. Compare each guide's exact wording side by side."
+/terms/indian/,200,yes,Indian: Equity Language Commons,"How 4 equity style guides rate ""Indian"": 3 use with care, 1 avoid. Compare each guide's exact wording side by side."
+/terms/indigenous/,200,yes,Indigenous: Equity Language Commons,"How 11 equity style guides rate ""Indigenous"": 9 use, 1 use with care, 1 avoid. Compare each guide's exact wording side by side."
+/terms/injury/,200,yes,Injury: Equity Language Commons,"How 4 equity style guides rate ""Injury"": 4 avoid. Compare each guide's exact wording side by side."
+/terms/inmate/,200,yes,Inmate: Equity Language Commons,"How 5 equity style guides rate ""Inmate"": 3 avoid, 1 use, 1 use with care. Compare each guide's exact wording side by side."
+/terms/insane/,200,yes,Insane: Equity Language Commons,"How 4 equity style guides rate ""Insane"": 4 avoid. Compare each guide's exact wording side by side."
+/terms/institutional-racism/,200,yes,Institutional Racism: Equity Language Commons,"How 3 equity style guides rate ""Institutional Racism"": 3 use. Compare each guide's exact wording side by side."
+/terms/interfaith/,200,yes,Interfaith: Equity Language Commons,"How 3 equity style guides rate ""Interfaith"": 2 use with care, 1 use. Compare each guide's exact wording side by side."
+/terms/intersectionality/,200,yes,Intersectionality: Equity Language Commons,"How 3 equity style guides rate ""Intersectionality"": 3 use. Compare each guide's exact wording side by side."
+/terms/intersex/,200,yes,Intersex: Equity Language Commons,"How 5 equity style guides rate ""Intersex"": 4 use, 1 use with care. Compare each guide's exact wording side by side."
+/terms/islam/,200,yes,Islam: Equity Language Commons,"How 6 equity style guides rate ""Islam"": 4 use, 2 use with care. Compare each guide's exact wording side by side."
+/terms/islamophobia/,200,yes,Islamophobia: Equity Language Commons,"How 3 equity style guides rate ""Islamophobia"": 2 use, 1 use with care. Compare each guide's exact wording side by side."
+/terms/jew/,200,yes,Jew: Equity Language Commons,"How 4 equity style guides rate ""Jew"": 2 use, 2 use with care. Compare each guide's exact wording side by side."
+/terms/lame/,200,yes,Lame: Equity Language Commons,"How 5 equity style guides rate ""Lame"": 5 avoid. Compare each guide's exact wording side by side."
+/terms/latine/,200,yes,Latine: Equity Language Commons,"How 2 equity style guides rate ""Latine"": 2 use. Compare each guide's exact wording side by side."
+/terms/latino/,200,yes,Latino and Latina Meaning: What Equity Style Guides Say,"Latino and Latina meaning: how equity style guides use the terms, why regional preferences matter, and when they recommend gender-neutral alternatives."
+/terms/latinx/,200,yes,Latinx: Equity Language Commons,"How 8 equity style guides rate ""Latinx"": 3 use, 2 use with care, 2 evolving, 1 non-preferred. Compare each guide's exact wording side by side."
+/terms/lesbian/,200,yes,Lesbian: Equity Language Commons,"How 4 equity style guides rate ""Lesbian"": 4 use. Compare each guide's exact wording side by side."
+/terms/little-person/,200,yes,Little Person: Equity Language Commons,"How 5 equity style guides rate ""Little Person"": 4 use with care, 1 avoid. Compare each guide's exact wording side by side."
+/terms/mental-health/,200,yes,Mental Health: Equity Language Commons,"How 5 equity style guides rate ""Mental Health"": 5 use with care. Compare each guide's exact wording side by side."
+/terms/mental-illness/,200,yes,Mental Illness: Equity Language Commons,"How 4 equity style guides rate ""Mental Illness"": 3 use with care, 1 use. Compare each guide's exact wording side by side."
+/terms/minority/,200,yes,minority: Equity Language Commons,"How 3 equity style guides rate ""minority"": 3 non-preferred. Compare each guide's exact wording side by side."
+/terms/multiracial/,200,yes,multiracial: Equity Language Commons,"How 2 equity style guides rate ""multiracial"": 2 use. Compare each guide's exact wording side by side."
+/terms/muslim/,200,yes,Muslim vs. Islamic: What Equity Style Guides Say,"Muslim vs. Islamic: how style guides use Muslim as a noun for a person and Islamic as an adjective for the faith or world, without conflating faith and ethnicity."
+/terms/nation-of-islam/,200,yes,Nation of Islam: Equity Language Commons,"How 3 equity style guides rate ""Nation of Islam"": 3 use. Compare each guide's exact wording side by side."
+/terms/native-american/,200,yes,Native American: Equity Language Commons,"How 7 equity style guides rate ""Native American"": 4 use with care, 2 use, 1 evolving. Compare each guide's exact wording side by side."
+/terms/negro/,200,yes,Negro: Equity Language Commons,"How 3 equity style guides rate ""Negro"": 3 avoid. Compare each guide's exact wording side by side."
+/terms/nonbinary/,200,yes,Nonbinary: Equity Language Commons,"How 5 equity style guides rate ""Nonbinary"": 5 use. Compare each guide's exact wording side by side."
+/terms/offender/,200,yes,Offender: Equity Language Commons,"How 5 equity style guides rate ""Offender"": 5 avoid. Compare each guide's exact wording side by side."
+/terms/people-of-color/,200,yes,people of color: Equity Language Commons,"How 5 equity style guides rate ""people of color"": 2 use, 2 use with care, 1 non-preferred. Compare each guide's exact wording side by side."
+/terms/people-with-disabilities/,200,yes,People With Disabilities: Equity Language Commons,"How 4 equity style guides rate ""People With Disabilities"": 3 use with care, 1 use. Compare each guide's exact wording side by side."
+/terms/poor/,200,yes,Poor: Equity Language Commons,"How 6 equity style guides rate ""Poor"": 6 avoid. Compare each guide's exact wording side by side."
+/terms/pronouns/,200,yes,Pronouns: Equity Language Commons,"How 7 equity style guides rate ""Pronouns"": 6 use, 1 use with care. Compare each guide's exact wording side by side."
+/terms/prostitute/,200,yes,Prostitute: Equity Language Commons,"How 6 equity style guides rate ""Prostitute"": 6 avoid. Compare each guide's exact wording side by side."
+/terms/psychiatric-hospital/,200,yes,Psychiatric Hospital: Equity Language Commons,"How 3 equity style guides rate ""Psychiatric Hospital"": 3 use. Compare each guide's exact wording side by side."
+/terms/queer/,200,yes,Queer: Equity Language Commons,"How 5 equity style guides rate ""Queer"": 3 use with care, 2 reclaimed in community. Compare each guide's exact wording side by side."
+/terms/racism/,200,yes,Racism: Equity Language Commons,"How 7 equity style guides rate ""Racism"": 6 use with care, 1 contested. Compare each guide's exact wording side by side."
+/terms/refugees/,200,yes,Refugees: Equity Language Commons,"How 4 equity style guides rate ""Refugees"": 2 use with care, 2 use. Compare each guide's exact wording side by side."
+/terms/reservation/,200,yes,Reservation: Equity Language Commons,"How 6 equity style guides rate ""Reservation"": 5 use with care, 1 avoid. Compare each guide's exact wording side by side."
+/terms/retarded/,200,yes,Retarded: Equity Language Commons,"How 4 equity style guides rate ""Retarded"": 4 avoid. Compare each guide's exact wording side by side."
+/terms/reverse-racism/,200,yes,Reverse Racism: Equity Language Commons,"How 3 equity style guides rate ""Reverse Racism"": 2 use with care, 1 avoid. Compare each guide's exact wording side by side."
+/terms/schizophrenic/,200,yes,Schizophrenic: Equity Language Commons,"How 4 equity style guides rate ""Schizophrenic"": 4 avoid. Compare each guide's exact wording side by side."
+/terms/sex-change/,200,yes,Sex Change: Equity Language Commons,"How 6 equity style guides rate ""Sex Change"": 6 avoid. Compare each guide's exact wording side by side."
+/terms/sexual-orientation/,200,yes,Sexual Orientation: Equity Language Commons,"How 7 equity style guides rate ""Sexual Orientation"": 7 use. Compare each guide's exact wording side by side."
+/terms/sexual-preference/,200,yes,Sexual Preference: Equity Language Commons,"How 5 equity style guides rate ""Sexual Preference"": 5 avoid. Compare each guide's exact wording side by side."
+/terms/slavery/,200,yes,Slavery: Equity Language Commons,"How 3 equity style guides rate ""Slavery"": 3 use with care. Compare each guide's exact wording side by side."
+/terms/special-needs/,200,yes,Special Needs: Equity Language Commons,"How 4 equity style guides rate ""Special Needs"": 4 avoid. Compare each guide's exact wording side by side."
+/terms/stereotypes/,200,yes,Stereotypes: Equity Language Commons,"How 6 equity style guides rate ""Stereotypes"": 5 avoid, 1 use. Compare each guide's exact wording side by side."
+/terms/suicide/,200,yes,Suicide: Equity Language Commons,"How 5 equity style guides rate ""Suicide"": 5 use with care. Compare each guide's exact wording side by side."
+/terms/survivor/,200,yes,Survivor: Equity Language Commons,"How 5 equity style guides rate ""Survivor"": 3 use with care, 2 use. Compare each guide's exact wording side by side."
+/terms/systemic-racism/,200,yes,Systemic Racism: Equity Language Commons,"How 4 equity style guides rate ""Systemic Racism"": 4 use. Compare each guide's exact wording side by side."
+/terms/tranny/,200,yes,Tranny: Equity Language Commons,"How 5 equity style guides rate ""Tranny"": 3 avoid, 2 use with care. Compare each guide's exact wording side by side."
+/terms/trans-woman/,200,yes,Trans Woman: Equity Language Commons,"How 4 equity style guides rate ""Trans Woman"": 3 use, 1 use with care. Compare each guide's exact wording side by side."
+/terms/transgender/,200,yes,Transgender: Equity Language Commons,"How 10 equity style guides rate ""Transgender"": 5 use with care, 5 use. Compare each guide's exact wording side by side."
+/terms/transgendered/,200,yes,Transgendered: Equity Language Commons,"How 6 equity style guides rate ""Transgendered"": 6 avoid. Compare each guide's exact wording side by side."
+/terms/transition/,200,yes,Transition: Equity Language Commons,"How 3 equity style guides rate ""Transition"": 2 use, 1 use with care. Compare each guide's exact wording side by side."
+/terms/transsexual/,200,yes,Transsexual: Equity Language Commons,"How 4 equity style guides rate ""Transsexual"": 4 use with care. Compare each guide's exact wording side by side."
+/terms/transvestite/,200,yes,Transvestite: Equity Language Commons,"How 4 equity style guides rate ""Transvestite"": 3 avoid, 1 use with care. Compare each guide's exact wording side by side."
+/terms/tribe/,200,yes,Tribe: Equity Language Commons,"How 9 equity style guides rate ""Tribe"": 5 use with care, 3 avoid, 1 use. Compare each guide's exact wording side by side."
+/terms/two-spirit/,200,yes,Two Spirit: Equity Language Commons,"How 3 equity style guides rate ""Two Spirit"": 3 use with care. Compare each guide's exact wording side by side."
+/terms/undocumented-immigrant/,200,yes,Undocumented Immigrant: Equity Language Commons,"How 6 equity style guides rate ""Undocumented Immigrant"": 6 use. Compare each guide's exact wording side by side."
+/terms/unhoused-homeless/,200,yes,unhoused / homeless: Equity Language Commons,"How 4 equity style guides rate ""unhoused / homeless"": 2 use, 1 avoid, 1 use with care. Compare each guide's exact wording side by side."
+/terms/urban/,200,yes,urban: Equity Language Commons,"How 1 equity style guide rates ""urban"": 1 use with care. Compare each guide's exact wording side by side."
+/terms/victim/,200,yes,Victim: Equity Language Commons,"How 7 equity style guides rate ""Victim"": 4 avoid, 2 use with care, 1 contested. Compare each guide's exact wording side by side."
+/terms/wheelchair/,200,yes,Wheelchair: Equity Language Commons,"How 4 equity style guides rate ""Wheelchair"": 4 avoid. Compare each guide's exact wording side by side."
+/terms/white-supremacy/,200,yes,White Supremacy: Equity Language Commons,"How 6 equity style guides rate ""White Supremacy"": 6 use. Compare each guide's exact wording side by side."
+/terms/white/,200,yes,white: Equity Language Commons,"How 5 equity style guides rate ""white"": 5 use. Compare each guide's exact wording side by side."
+/terms/working-class/,200,yes,Working class: Equity Language Commons,"How 2 equity style guides rate ""Working class"": 1 use with care, 1 use. Compare each guide's exact wording side by side."

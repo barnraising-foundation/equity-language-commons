@@ -1,0 +1,3 @@
+[918/918] [webkit-landscape] › tests/e2e/a11y.spec.ts:30:5 › /404.html has no WCAG 2 A/AA axe violations in dark mode
+  93 skipped
+  825 passed (2.0m)

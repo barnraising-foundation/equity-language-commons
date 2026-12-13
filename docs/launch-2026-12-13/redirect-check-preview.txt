@@ -1,0 +1,1 @@
+PASS 196/196 redirect-map rows as planned against https://elc-preview.equity-language-commons.pages.dev
