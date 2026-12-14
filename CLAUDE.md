@@ -19,7 +19,7 @@ posture. Precedent: `side-hustle/progressives-for-ai/`.
 **License:** CC-BY 4.0 for Jordan's cross-reference layer. Source guides
 handled in tiers — see `ROADMAP.md` and `source-guides/MANIFEST.md`.
 
-**Error reporting (2026-12-11):** `site/src/lib/error-reporting.js`, started from `BaseLayout.astro`, sends browser errors to the personal GlitchTip (errors.memoryalpha.net, project equitylanguagecommons.org). The Sentry SDK (`@sentry/browser`, errors only, no user data, URLs without query) loads only after the first error. DSN comes from the GitHub Actions secret `PUBLIC_GLITCHTIP_DSN`, passed to the "Build site" step in `deploy.yml`; no secret = no reporting. The site has no CSP and no privacy page. Self-check: `node scripts/check-error-reporting.mjs`.
+**Error reporting (2026-12-11):** `site/src/lib/error-reporting.js`, started from `BaseLayout.astro`, sends browser errors to the personal GlitchTip (errors.memoryalpha.net, project equitylanguagecommons.org). The Sentry SDK (`@sentry/browser`, errors only, no user data, URLs without query) loads only after the first error. DSN comes from the GitHub Actions secret `PUBLIC_GLITCHTIP_DSN`, passed to the "Build site" step in `deploy.yml`; no secret = no reporting. The site has no CSP; the Privacy page covers error reports. `deploy.yml` builds the deployed copy only after the e2e tests (the test server's own rebuild has no DSN) and fails if the DSN is missing from `dist/_astro` (fixed 2026-12-13, PR #23; deploys before that shipped without reporting). Self-check: `node scripts/check-error-reporting.mjs`.
 
 ## Phase
 
@@ -265,13 +265,20 @@ to frame issues*. Not brand identity (logos/fonts) or general editorial
 - `verify-content.py` V3 now says OK / MOVED / BOT-PROTECTED / DEAD. `BOT_PROTECTED` holds `www.sierraclub.org` (Imperva wall: scripts get a 302 to the same URL, then a 403) and `gcjt.org` (Cloudflare challenge, 403); both were checked by hand in a browser on 2026-11-22 and load normally. The 7 redirected guides were updated to their final addresses on 2026-11-22 (NCDJ, NLGJA, GCJT, TJA, NGC, DSG intersex, Words about War). WFP USA now points at the article itself (`wfpusa.org/news/writing-with-dignity-...`).
 - **Summary archives can't verify quotes (2026-11-22).** Some archive files are our own 2026-04-23 research summaries, not source text. They're listed in `notes/verification/summary-archives.txt` (or carry `archive_kind: summary` in their header), and V1 reports a quote checked against one as SUMMARY-ONLY, ahead of any human-verified override. Tests: `python3 scripts/test_summary_archive.py`. WFP USA's real article text replaced its summary (summary kept as `wfpusa-writing-with-dignity-2022-research-summary.md`). Radical Copyeditor's guide got the same fix (real text archived, Biological Sex quote now the guide's own words from rule 2.1).
 
-## Barnraising reskin (branch `elc-reskin`, 2026-11-22)
+## Barnraising reskin (live 2026-12-13)
+
+- Launched 2026-12-13: PR #22 (reskin), #23 (deploy fix), #24 (launch-day evidence). `site-checklist: PASS before-launch 0 0` and `PASS launch-day 0 0`; redesign label `elc-reskin` in `LAUNCH-CHECKLIST.md`. Barnraising footer, Privacy, Terms of use, Accessibility and a real 404 are on the site. 196/196 old addresses redirect in one hop.
+- Zone changes 2026-12-13 (personal Cloudflare, backups in `claude-management/backups/cloudflare/equitylanguagecommons-*-20261213*`): Free Managed Ruleset on, minimum TLS 1.2, Page Shield on, email obfuscation off, DMARC `p=reject`. DNSSEC enabled but pending at the registrar (Notion check task due 2026-12-15).
+- Live e2e: `BASE_URL=https://equitylanguagecommons.org npx playwright test`. `tests/e2e/fixtures.ts` ignores Cloudflare's injected Web Analytics beacon and Page Shield reports.
+- Open (not Critical): www and the pages.dev address serve the site instead of redirecting to the apex (row L4). The minority and chicanx page text still makes points whose dead citations were trimmed; Jordan has not decided whether to trim the text too.
+
+Design notes (from the 2026-11-22 build):
+
 
 - Concept A of three, picked by Jordan: Edward H. Potthast's *In the Surf* (Cleveland Museum of Art 2001.41.a, CC0, credited under the home hero) with the name on a card over it; `TallyBar.astro` on term pages (one segment per position, built from the guidance entries); raised source cards; round ELC letter seal (`Seal.astro`, `public/favicon.svg`).
 - Family parts in `src/styles/global.css`: self-hosted Figtree, Source Serif 4 and IBM Plex Mono (`public/fonts/`, OFL), civic neutrals with a dark mode, pill buttons with an ink primary. Old variable names (`--bg`, `--rule`, `--ink-soft` ...) are kept and remapped, so page styles did not need rewriting. Every text and badge pair is 4.5:1 or better in both themes.
 - Phones get a Menu button (`<details>` in `SiteHeader.astro`; the wide nav is hidden under 700px).
 - The launch video was re-rendered from the Hyperframes composition in `brag-output/composition/` (gitignored; the cream original is `index-cream-2026-09.html` there). Same timing as `launch.en.vtt`. Poster = its 13.6s frame. `scripts/og-card.html` now draws the share card from `site/public` fonts and the painting.
-- Not pushed: the repo is public and pushing to main deploys production. Private preview: https://launch-preview.equity-language-commons.pages.dev/ (Barnraising Access login).
 
 ## Deploy
 
