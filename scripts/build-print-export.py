@@ -19,6 +19,7 @@ which shells out to Chrome with --user-data-dir=/tmp/chrome-pdf-render
 (required; without it Chrome can emit a 1.2KB stub).
 """
 
+import os
 import argparse
 import re
 import subprocess
@@ -29,7 +30,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parent.parent
-CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+CHROME = os.path.expanduser("~/ClaudeCode/claude-management/tools/headless-browser")
 
 PRINT_CSS = """
 @page { size: letter; margin: 0.8in 0.9in; }
